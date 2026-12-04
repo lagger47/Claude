@@ -1,0 +1,11 @@
+[1/5] Checking Python and the tool's packages...
+Python 3.13.6
+[2/5] Checking PyInstaller...
+  PyInstaller is installed. Starting it:
+ERROR: The 'pathlib' package is an obsolete backport of a standard library package and is incompatible with PyInstaller. Please remove this package (located in C:\Users\u308023\AppData\Roaming\Python\Python313\site-packages) using
+    "C:\Program Files\Python313\python.exe" -m pip uninstall pathlib
+then try again.
+
+PyInstaller is installed but would not start - the error is shown above.
+Copy everything from "[2/5]" down and send it.
+Press any key to continue . . .
