@@ -1,0 +1,26 @@
+[1/5] Checking Python and the tool's packages...
+Python 3.13.6
+[2/5] Checking PyInstaller...
+  PyInstaller is not installed. Trying to install it - this needs pypi.org access...
+Requirement already satisfied: pyinstaller in C:\Users\u308023\AppData\Roaming\Python\Python313\site-packages (6.16.0)
+Requirement already satisfied: altgraph in C:\Users\u308023\AppData\Roaming\Python\Python313\site-packages (from pyinstaller) (0.17.4)
+Requirement already satisfied: packaging>=22.0 in C:\Users\u308023\AppData\Roaming\Python\Python313\site-packages (from pyinstaller) (25.0)
+Requirement already satisfied: pefile!=2024.8.26,>=2022.5.30 in C:\Users\u308023\AppData\Roaming\Python\Python313\site-packages (from pyinstaller) (2023.2.7)
+Requirement already satisfied: pyinstaller-hooks-contrib>=2025.8 in C:\Users\u308023\AppData\Roaming\Python\Python313\site-packages (from pyinstaller) (2025.9)
+Requirement already satisfied: pywin32-ctypes>=0.2.1 in C:\Users\u308023\AppData\Roaming\Python\Python313\site-packages (from pyinstaller) (0.2.3)
+Requirement already satisfied: setuptools>=42.0.0 in C:\Users\u308023\AppData\Roaming\Python\Python313\site-packages (from pyinstaller) (80.9.0)
+
+[notice] A new release of pip is available: 26.1.2 -> 26.3
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+PyInstaller could not be installed - this machine cannot reach pypi.org.
+Options (pick one):
+  A. Company package mirror / proxy: ask IT for the pip index URL or proxy, then run
+       python -m pip install --user pyinstaller --index-url <URL from IT>
+    or python -m pip install --user pyinstaller --proxy http://<proxy:port>
+  B. Offline: on a PC with internet and the SAME Python version, run
+       python -m pip download pyinstaller -d pyinstaller_wheels
+     copy the pyinstaller_wheels folder here, then run
+       python -m pip install --user --no-index --find-links pyinstaller_wheels pyinstaller
+  Then run this file again.
+Press any key to continue . . .
