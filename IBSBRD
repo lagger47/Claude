@@ -1,0 +1,12 @@
+S. No.	Process Steps												
+1	Roll forward files from previous month												
+2	Download GL, IBS AP report in Base Currency and USD _RPT, AP_Aging Report  & Voucher Extract Report from Psoft												
+3	Paste Gl extract to  GL Extract Sheet (exlcude future period data), IBS Base report, IBS USD RPT, AP Aging and Voucher Extract report in respective sheets												
+4	Update period, preparer name  and Day 0 date in BS Rec Cover sheet and Rec Summary Sheet												
+5	Insert 2 columns before Column A  and paste all the Invoice details and Affiliates of each invoices in IBS Base report sheet												
+6	Filter the payment date as blank to get the list of all open IBS Invoices												
+7	"and paste the data to rec Summary Sheet such as invoice no.  invoice date, affiliate, amounts in base currency, transaction currency and amount in transaction currencyh. Fx rate is to be taken from Fx rate file. 
+All the amounts to be pasted with change in sign"												
+8	Identify and enter class of open item, aging based on day0 and risk non risk item												
+9	Now navigate to open Item summary to match Affiliate level comparison between GL and IBS REPORT IN BASE CURRENCY AND USD RPT Along with comparision of Aging report at affiliate level along with list of open invoices from IBS Report and AP Aging report (Note:- Any invoice that is open in IBS Report and aging report is to be considered only once) All other details are fetched automatically as it is formulated)												
+10	review the invoices, enter appropirate remarks to each invoice and close.												
