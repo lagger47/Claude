@@ -1,0 +1,533 @@
+import os
+import pandas as pd
+import traceback
+from tkinter import Tk, Label, Frame, LEFT, Text, Scrollbar, END, filedialog, messagebox
+from tkinter.ttk import Button, Progressbar, Style
+from openpyxl import load_workbook
+from threading import Thread
+from time import time
+from ttkthemes import ThemedStyle
+from datetime import datetime
+
+# Folder to store segregated files
+output_folder = 'Segregated_Units'
+os.makedirs(output_folder, exist_ok=True)
+
+# Global variables for file paths
+gl_file_path = None
+ibs_lc_file_path = None
+ibs_doc_file_path = None
+save_location = None
+
+
+def standardize_affiliate_number(affiliate):
+    """Convert affiliate to clean 5-digit string (e.g., 91 → '00091')"""
+    affiliate = str(affiliate).strip()
+    affiliate = ''.join(char for char in affiliate if char.isprintable())
+    if '.' in affiliate:
+        affiliate = affiliate.split('.')[0]
+    return affiliate.zfill(5)
+
+
+def auto_adjust_column_width(ws):
+    for col in ws.columns:
+        max_length = 0
+        column = col[0].column_letter
+        for cell in col:
+            try:
+                if cell.value:
+                    max_length = max(max_length, len(str(cell.value)))
+            except:
+                pass
+        adjusted_width = (max_length + 2)
+        ws.column_dimensions[column].width = min(adjusted_width, 50)
+
+
+class ReconciliationApp:
+    def __init__(self, root):
+        self.root = root
+        self.root.title("AP/AR IBS Reconciliation Tool")
+        self.root.geometry("800x600")
+        self.root.configure(bg="#d0e7f9")
+        
+        self.style = ThemedStyle(self.root)
+        self.style.set_theme("clam")
+        self.apply_custom_styles()
+
+        # App Title
+        self.title_label = Label(root, text="AP/AR IBS Reconciliation Tool",
+                                 font=("Segoe UI", 12, "bold"), bg="#d0e7f9")
+        self.title_label.pack(pady=(5, 2))
+
+        # Log Area
+        self.log_text = Text(self.root, wrap="word", height=8, width=80, bd=2,
+                             relief="sunken", font=("Consolas", 10), padx=5, pady=5)
+        self.scrollbar = Scrollbar(self.root, command=self.log_text.yview)
+        self.log_text.configure(yscrollcommand=self.scrollbar.set)
+        self.log_text.pack(padx=10, pady=5, fill='both', expand=True)
+        self.scrollbar.place(relx=1, rely=0.5, relheight=0.3, anchor='ne')
+
+        # Buttons Top Row
+        button_frame_top = Frame(self.root, bg="#d0e7f9")
+        button_frame_top.pack(pady=5)
+        self.upload_gl_btn = Button(button_frame_top, text="Upload GL File", width=18,
+                                    command=self.upload_gl, style='Primary.TButton')
+        self.upload_ibs_lc_btn = Button(button_frame_top, text="Upload IBS LC File", width=18,
+                                        command=self.upload_ibs_lc, style='Primary.TButton')
+        self.upload_ibs_doc_btn = Button(button_frame_top, text="Upload IBS DOC File", width=18,
+                                         command=self.upload_ibs_doc, style='Primary.TButton')
+        self.select_save_btn = Button(button_frame_top, text="Select Output Folder", width=18,
+                                      command=self.select_save, style='Primary.TButton')
+        self.upload_gl_btn.pack(side=LEFT, padx=5)
+        self.upload_ibs_lc_btn.pack(side=LEFT, padx=5)
+        self.upload_ibs_doc_btn.pack(side=LEFT, padx=5)
+        self.select_save_btn.pack(side=LEFT, padx=5)
+
+        # Buttons Bottom Row
+        button_frame_bottom = Frame(self.root, bg="#d0e7f9")
+        button_frame_bottom.pack(pady=5)
+        self.run_btn = Button(button_frame_bottom, text="Run Process", width=18,
+                              command=self.run_process, style='Run.TButton')
+        self.exit_btn = Button(button_frame_bottom, text="Exit", width=18,
+                               command=self.root.destroy, style='Exit.TButton')
+        self.save_log_btn = Button(button_frame_bottom, text="Save Log", width=18,
+                                   command=self.save_log, style='Primary.TButton')
+        self.run_btn.pack(side=LEFT, padx=5)
+        self.exit_btn.pack(side=LEFT, padx=5)
+        self.save_log_btn.pack(side=LEFT, padx=5)
+
+        # Progress Bar
+        self.progress = Progressbar(self.root, orient="horizontal", length=500,
+                                    mode='determinate', style='green.Horizontal.TProgressbar')
+        self.progress.pack(pady=5)
+
+        # Labels
+        label_frame = Frame(self.root, bg="#d0e7f9")
+        label_frame.pack(pady=2)
+        self.percent_label = Label(label_frame, text="Processing 0% Complete",
+                                   font=("Segoe UI", 9), fg="#34495e", bg="#d0e7f9")
+        self.timer_label = Label(label_frame, text="Elapsed Time: 0s",
+                                 font=("Segoe UI", 9), fg="#2c3e50", bg="#d0e7f9")
+        self.estimated_time_label = Label(label_frame, text="Estimated Time Remaining: Calculating",
+                                          font=("Segoe UI", 9), fg="#27ae60", bg="#d0e7f9")
+        self.percent_label.pack(side=LEFT, padx=5)
+        self.timer_label.pack(side=LEFT, padx=5)
+        self.estimated_time_label.pack(side=LEFT, padx=5)
+
+        self.start_time = None
+        self.running = False
+        self.file_times = []
+
+    def apply_custom_styles(self):
+        style = self.style
+        style.configure('Primary.TButton',
+                        font=('Segoe UI', 10),
+                        padding=6,
+                        relief="flat",
+                        background="#1e3a5f",
+                        foreground="white",
+                        borderwidth=0,
+                        focuscolor='none')
+        style.map('Primary.TButton',
+                  background=[('pressed', '#162e4d'), ('active', '#2a4b7c')],
+                  foreground=[('pressed', 'white'), ('active', 'white')])
+        style.configure('Run.TButton',
+                        font=('Segoe UI', 10, 'bold'),
+                        background='green',
+                        foreground='white')
+        style.map('Run.TButton',
+                  background=[('pressed', '#2e8b57'), ('active', '#3cb371')],
+                  foreground=[('pressed', 'white'), ('active', 'white')])
+        style.configure('Exit.TButton',
+                        font=('Segoe UI', 10, 'bold'),
+                        background='red',
+                        foreground='white')
+        style.map('Exit.TButton',
+                  background=[('pressed', '#c2294e'), ('active', '#e99695')],
+                  foreground=[('pressed', 'white'), ('active', 'white')])
+        style.configure("green.Horizontal.TProgressbar",
+                        troughcolor='#a0d8ef',
+                        background='green',
+                        thickness=10)
+        style.configure('TFrame', background="#d0e7f9")
+
+    def log(self, msg):
+        self.log_text.insert(END, msg + "\n")
+        self.log_text.see(END)
+
+    def disable_buttons(self, disabled=True):
+        state = 'disabled' if disabled else 'normal'
+        self.upload_gl_btn.config(state=state)
+        self.upload_ibs_lc_btn.config(state=state)
+        self.upload_ibs_doc_btn.config(state=state)
+        self.select_save_btn.config(state=state)
+        self.run_btn.config(state=state)
+        self.exit_btn.config(state=state)
+        self.save_log_btn.config(state=state)
+
+    def upload_gl(self):
+        global gl_file_path
+        gl_file_path = filedialog.askopenfilename(title="Select GL File", filetypes=[("Excel Files", "*.xlsx")])
+        self.log(f"Uploaded GL File: {gl_file_path}")
+
+    def upload_ibs_lc(self):
+        global ibs_lc_file_path
+        ibs_lc_file_path = filedialog.askopenfilename(title="Select IBS LC File", filetypes=[("Excel Files", "*.xlsx")])
+        self.log(f"Uploaded IBS LC File: {ibs_lc_file_path}")
+
+    def upload_ibs_doc(self):
+        global ibs_doc_file_path
+        ibs_doc_file_path = filedialog.askopenfilename(title="Select IBS DOC File", filetypes=[("Excel Files", "*.xlsx")])
+        self.log(f"Uploaded IBS DOC File: {ibs_doc_file_path}")
+
+    def select_save(self):
+        global save_location
+        save_location = filedialog.askdirectory(title="Select Output Folder")
+        self.log(f"Selected Save Location: {save_location}")
+
+    def run_process(self):
+        if not all([gl_file_path, ibs_lc_file_path, ibs_doc_file_path, save_location]):
+            messagebox.showerror("Missing Input", "Please upload all files and select output folder.")
+            return
+        global output_folder
+        output_folder = save_location
+        self.disable_buttons(True)
+        self.progress['value'] = 0
+        self.start_time = time()
+        self.running = True
+        self.update_timer()
+        thread = Thread(target=self.process_files)
+        thread.start()
+
+    def update_timer(self):
+        if self.running:
+            elapsed = int(time() - self.start_time)
+            self.timer_label.config(text=f"Elapsed Time: {elapsed}s")
+            self.root.after(1000, self.update_timer)
+
+    def update_progress(self, processed_count, total_files):
+        progress = (processed_count / total_files) * 100
+        self.progress['value'] = progress
+        self.percent_label.config(text=f"Processing {round(progress)}% Complete")
+        if processed_count > 0 and self.file_times:
+            avg_time_per_file = sum(self.file_times) / len(self.file_times)
+            remaining_files = total_files - processed_count
+            estimated_remaining = int(avg_time_per_file * remaining_files)
+            self.estimated_time_label.config(text=f"Estimated Time Remaining: {estimated_remaining}s")
+        else:
+            self.estimated_time_label.config(text="Estimated Time Remaining: Calculating...")
+        self.root.update_idletasks()
+
+    def save_log(self):
+        log_content = self.log_text.get("1.0", END)
+        file_path = filedialog.asksaveasfilename(
+            defaultextension=".txt",
+            filetypes=[("Text Files", "*.txt"), ("All Files", "*.*")],
+            title="Save Log As"
+        )
+        if file_path:
+            try:
+                with open(file_path, 'w') as f:
+                    f.write(log_content)
+                messagebox.showinfo("Log Saved", "The log has been saved successfully!")
+            except Exception as e:
+                messagebox.showerror("Error", f"Could not save log: {e}")
+
+    def process_files(self):
+        try:
+            segregate_gl_data(gl_file_path, self.log)
+            map_and_add_ibs_sheets(ibs_lc_file_path, 'LC', self.log)
+            map_and_add_ibs_sheets(ibs_doc_file_path, 'DOC', self.log)
+
+            total_files = len([f for f in os.listdir(output_folder) if f.endswith('.xlsx')])
+            processed_count = 0
+            unprocessed = []
+            summary_data = []
+            all_je_entries = []
+            for file in os.listdir(output_folder):
+                if file.endswith('.xlsx'):
+                    file_path = os.path.join(output_folder, file)
+                    start_time = time()
+                    success, je_data = process_segregated_file(file_path, self.log)
+                    end_time = time()
+                    self.file_times.append(end_time - start_time)
+                    if success:
+                        unit_number = file.replace("Unit_", "").replace(".xlsx", "")
+                        try:
+                            final_output = pd.read_excel(file_path, sheet_name='Final_Output')
+                            total_row = final_output.iloc[-1]
+                            summary_data.append({
+                                'BU (Unit)': f"Unit_{unit_number}",
+                                'Total Variance LC': round(float(total_row.get('Variance LC', 0)), 2),
+                                'Total Variance DOC': round(float(total_row.get('Variance DOC', 0)), 2)
+                            })
+                        except Exception as e:
+                            self.log(f"Could not extract variance from {file}: {e}")
+                        if je_data:
+                            all_je_entries.extend(je_data)
+                    else:
+                        unprocessed.append(file)
+                    processed_count += 1
+                    self.root.after(0, lambda pc=processed_count: self.update_progress(pc, total_files))
+            
+            # Generate summary file
+            summary_df = pd.DataFrame(summary_data)
+            summary_path = os.path.join(save_location, "Variance_Summary.xlsx")
+            with pd.ExcelWriter(summary_path, engine='xlsxwriter') as writer:
+                summary_df.to_excel(writer, sheet_name='Summary', index=False)
+                workbook = writer.book
+                worksheet = writer.sheets['Summary']
+                number_format = workbook.add_format({'num_format': '0.00'})
+                worksheet.set_column('B:C', 18, number_format)
+                highlight_format = workbook.add_format({'bg_color': '#FFD700'})
+                for row_num, row_data in summary_df.iterrows():
+                    if abs(row_data['Total Variance LC']) > 0.50 or abs(row_data['Total Variance DOC']) > 0.50:
+                        worksheet.set_row(row_num + 1, None, highlight_format)
+            
+            # Generate JE file
+            if all_je_entries:
+                je_df = pd.DataFrame(all_je_entries)
+                je_file = os.path.join(save_location, "All_Units_JE.xlsx")
+                je_df.to_excel(je_file, index=False)
+                self.log(f"✅ Combined JE file saved at: {je_file}")
+            else:
+                self.log("ℹ️ No variances found. No JE file generated.")
+            self.log(f"✅ Summary file saved at: {summary_path}")
+            if unprocessed:
+                self.log("Some files could not be processed:")
+                for f in unprocessed:
+                    self.log(f"- {f}")
+            else:
+                self.log("All files processed successfully!")
+            self.log("✅ Final processing complete.")
+        except Exception as e:
+            self.root.after(0, lambda: messagebox.showerror("Error", str(e)))
+            self.log(f"❌ Error occurred: {e}\n{traceback.format_exc()}")
+        finally:
+            end_time = time()
+            total_time = round(end_time - self.start_time, 2)
+            self.log(f"Total Processing Time: {total_time} seconds")
+            self.running = False
+            self.root.after(0, lambda: self.disable_buttons(False))
+            self.root.after(0, lambda: self.timer_label.config(text="Processing completed."))
+            self.root.after(0, lambda: self.estimated_time_label.config(text=""))
+
+
+# --- CORE FUNCTIONS ---
+
+def segregate_gl_data(gl_file_path, log_callback):
+    log_callback("Segregating GL data...")
+    gl_data = pd.read_excel(gl_file_path, sheet_name='Sheet1', header=1)
+    
+    required = {'Unit', 'Affiliate', 'Amount', 'Currency'}
+    if not required.issubset(gl_data.columns):
+        missing = required - set(gl_data.columns)
+        raise ValueError(f"GL file missing columns: {missing}. Found: {list(gl_data.columns)}")
+    
+    gl_data = gl_data.copy()
+    gl_data['Unit'] = gl_data['Unit'].astype(str).str.zfill(5)
+    gl_data['Affiliate'] = gl_data['Affiliate'].apply(standardize_affiliate_number)
+    gl_data = gl_data[gl_data['Amount'].notna() & (gl_data['Amount'] != 0)]
+
+    unique_units = gl_data['Unit'].unique()
+    for unit in unique_units:
+        unit_data = gl_data[gl_data['Unit'] == unit]
+        unit_file_name = f'Unit_{unit}.xlsx'
+        unit_file_path = os.path.join(output_folder, unit_file_name)
+        unit_data.to_excel(unit_file_path, index=False)
+        log_callback(f"Created {unit_file_name}")
+    log_callback("GL data segregation completed.")
+
+
+def map_and_add_ibs_sheets(ibs_file_path, sheet_type, log_callback):
+    log_callback(f"Mapping and adding {sheet_type} sheets...")
+    ibs_sheets = pd.ExcelFile(ibs_file_path).sheet_names
+    for sheet_name in ibs_sheets:
+        ibs_data = pd.read_excel(ibs_file_path, sheet_name=sheet_name, header=None)
+        cell_a4_value = ibs_data.iloc[3, 0]
+        if pd.isna(cell_a4_value):
+            continue
+        unit_str = str(cell_a4_value).strip()
+        if not unit_str:
+            continue
+        try:
+            unit_number = unit_str.split()[0].zfill(5)
+        except Exception as e:
+            log_callback(f"⚠️ Failed to parse unit from A4='{cell_a4_value}' in {sheet_name}: {e}")
+            continue
+
+        gl_file_name = f'Unit_{unit_number}.xlsx'
+        gl_file_path = os.path.join(output_folder, gl_file_name)
+        if os.path.exists(gl_file_path):
+            with pd.ExcelWriter(gl_file_path, engine='openpyxl', mode='a', if_sheet_exists='replace') as writer:
+                ibs_data.to_excel(writer, sheet_name=f'IBS_{sheet_type}', index=False, header=False)
+            log_callback(f"Added/Replaced IBS_{sheet_type} to {gl_file_name}")
+
+
+def extract_entity_rows(df, col_a_index, label):
+    pattern = r'Entity\s+(\d{5})\s+Total'
+    filtered_df = df[df.iloc[:, col_a_index].astype(str).str.contains(pattern, na=False, regex=True)]
+    if filtered_df.empty:
+        return pd.DataFrame(columns=['Affiliate Number', label])
+    filtered_df['Affiliate Number'] = (
+        filtered_df.iloc[:, col_a_index]
+        .astype(str)
+        .str.extract(pattern, expand=False)
+        .apply(standardize_affiliate_number)
+    )
+    sample_text = filtered_df.iloc[0, col_a_index]
+    if '    ' in sample_text:
+        value_col = 18
+        flip_sign = False
+    else:
+        value_col = 17
+        flip_sign = True
+    filtered_df[label] = filtered_df.iloc[:, value_col]
+    if flip_sign:
+        filtered_df[label] = -filtered_df[label]
+    return filtered_df[['Affiliate Number', label]].drop_duplicates()
+
+
+def generate_combined_je_entries(gl_data, merged_data, unit_number, gl_currencies, log_callback, threshold=0.50):
+    je_entries = []
+    je_date = datetime.today().strftime('%Y-%m-%d')
+    affiliate_account_map = gl_data[['Affiliate', 'Account']].drop_duplicates()
+    affiliate_account_map['Affiliate'] = affiliate_account_map['Affiliate'].apply(standardize_affiliate_number)
+    variance_rows = merged_data[
+        (merged_data['Affiliate Number'] != 'Total') &
+        ((abs(merged_data['Variance LC']) > threshold) |
+         (len(gl_currencies) >= 2 and abs(merged_data['Variance DOC']) > threshold))
+    ]
+    for _, row in variance_rows.iterrows():
+        affiliate = row['Affiliate Number']
+        account_row = affiliate_account_map[affiliate_account_map['Affiliate'] == affiliate]
+        account = account_row.iloc[0]['Account'] if not account_row.empty else 'Unknown'
+        lc_variance = row.get('Variance LC', 0)
+        if abs(lc_variance) > threshold:
+            amount = round(abs(float(lc_variance)), 2)
+            debit = amount if lc_variance < 0 else 0
+            credit = amount if lc_variance > 0 else 0
+            je_currency = gl_currencies[0] if len(gl_currencies) >= 1 else ''
+            je_entries.append({
+                'JE Date': je_date,
+                'Unit': unit_number,
+                'Affiliate': affiliate,
+                'Account': str(account),
+                'Affiliate Currency': je_currency,
+                'Debit': debit,
+                'Credit': credit,
+                'Description': f"Variance correction LC for {affiliate}"
+            })
+        if len(gl_currencies) >= 2:
+            doc_variance = row.get('Variance DOC', 0)
+            if abs(doc_variance) > threshold:
+                amount_doc = round(abs(float(doc_variance)), 2)
+                debit_doc = amount_doc if doc_variance < 0 else 0
+                credit_doc = amount_doc if doc_variance > 0 else 0
+                je_currency_doc = gl_currencies[1]
+                je_entries.append({
+                    'JE Date': je_date,
+                    'Unit': unit_number,
+                    'Affiliate': affiliate,
+                    'Account': str(account),
+                    'Affiliate Currency': je_currency_doc,
+                    'Debit': debit_doc,
+                    'Credit': credit_doc,
+                    'Description': f"Variance correction DOC for {affiliate}"
+                })
+    return je_entries
+
+
+def process_segregated_file(file_path, log_callback):
+    try:
+        unit_number = os.path.basename(file_path).split('_')[1].split('.')[0]
+        gl_data = pd.read_excel(file_path, sheet_name='Sheet1', header=0)
+        
+        required = {'Affiliate', 'Amount', 'Currency'}
+        if not required.issubset(gl_data.columns):
+            log_callback(f"❌ Missing columns in {os.path.basename(file_path)}: {required - set(gl_data.columns)}")
+            log_callback(f"   Available: {list(gl_data.columns)}")
+            return False, []
+
+        gl_data['Affiliate'] = gl_data['Affiliate'].apply(standardize_affiliate_number)
+        gl_data = gl_data[gl_data['Amount'].notna() & (gl_data['Amount'] != 0)]
+        gl_currencies = sorted(set(gl_data['Currency'].astype(str).str.strip().unique()))
+
+        pivot_table_gl = pd.pivot_table(
+            gl_data, values='Amount', index='Affiliate', columns='Currency',
+            aggfunc='sum', fill_value=0).reset_index()
+        pivot_table_gl.rename(columns={'Affiliate': 'Affiliate Number'}, inplace=True)
+        pivot_table_gl = pivot_table_gl[['Affiliate Number'] + list(gl_currencies)]
+
+        lc_data = pd.DataFrame(columns=['Affiliate Number', 'IBS LC'])
+        doc_data = pd.DataFrame(columns=['Affiliate Number', 'IBS DOC'])
+
+        try:
+            lc_df = pd.read_excel(file_path, sheet_name='IBS_LC', skiprows=4)
+            lc_data = extract_entity_rows(lc_df, 0, 'IBS LC')
+        except Exception as e:
+            log_callback(f"⚠️ IBS_LC sheet NOT found in {os.path.basename(file_path)}.")
+
+        try:
+            doc_df = pd.read_excel(file_path, sheet_name='IBS_DOC', skiprows=4)
+            doc_data = extract_entity_rows(doc_df, 0, 'IBS DOC')
+        except Exception as e:
+            log_callback(f"⚠️ IBS_DOC sheet NOT found in {os.path.basename(file_path)}.")
+
+        merged = pivot_table_gl.merge(lc_data, on='Affiliate Number', how='left').fillna(0)
+        merged = merged.merge(doc_data, on='Affiliate Number', how='left').fillna(0)
+        merged = merged[merged['Affiliate Number'] != unit_number.zfill(5)]
+
+        merged['Variance LC'] = 0
+        merged['Variance DOC'] = 0
+        if 'IBS LC' in merged.columns and len(gl_currencies) >= 1:
+            merged['Variance LC'] = merged['IBS LC'] - merged[gl_currencies[0]]
+        if 'IBS DOC' in merged.columns and len(gl_currencies) >= 2:
+            merged['Variance DOC'] = merged['IBS DOC'] - merged[gl_currencies[1]]
+
+        total_row = {
+            'Affiliate Number': 'Total',
+            'Variance LC': merged['Variance LC'].sum(),
+            'Variance DOC': merged['Variance DOC'].sum()
+        }
+        for currency in gl_currencies:
+            total_row[currency] = merged[currency].sum()
+        if 'IBS LC' in merged.columns:
+            total_row['IBS LC'] = merged['IBS LC'].sum()
+        if 'IBS DOC' in merged.columns:
+            total_row['IBS DOC'] = merged['IBS DOC'].sum()
+
+        final_columns = ['Affiliate Number']
+        if len(gl_currencies) >= 1:
+            final_columns += [gl_currencies[0], 'IBS LC', 'Variance LC']
+        if len(gl_currencies) >= 2:
+            final_columns += [gl_currencies[1], 'IBS DOC', 'Variance DOC']
+
+        final_output = pd.concat([merged, pd.DataFrame([total_row])], ignore_index=True)[final_columns]
+
+        with pd.ExcelWriter(file_path, engine='openpyxl', mode='a', if_sheet_exists='replace') as writer:
+            final_output.to_excel(writer, sheet_name='Final_Output', index=False)
+
+        wb = load_workbook(file_path)
+        ws = wb['Final_Output']
+        for row in ws.iter_rows(min_row=2, max_row=ws.max_row, min_col=2, max_col=ws.max_column):
+            for cell in row:
+                if isinstance(cell.value, (int, float)) and not isinstance(cell.value, bool):
+                    cell.number_format = '0.00'
+        auto_adjust_column_width(ws)
+        wb.save(file_path)
+
+        log_callback(f"✅ Processed: {os.path.basename(file_path)}")
+        je_data = generate_combined_je_entries(gl_data, merged, unit_number, gl_currencies, log_callback)
+        return True, je_data
+
+    except Exception as e:
+        error_detail = f"❌ Error in {os.path.basename(file_path)}:\n{traceback.format_exc()}"
+        log_callback(error_detail)
+        return False, []
+
+
+if __name__ == "__main__":
+    root = Tk()
+    app = ReconciliationApp(root)
+    root.mainloop()
