@@ -1,0 +1,2282 @@
+ERP System	Region	Responsible AR Person	BU	Product Group	Location Name	G/L Account	Company Code	Business Area	Plant	Account	Name 1	Customer Group	Document Number	Document Type	Document Type Name	Reference key 3	From FBL5N What stills open	Assignment	Document Date	Net Due Date	Aging Bucket	Overdue / Current-Future	Amount in USD	Text	Status	SMALL TIER ACCOUNTS	FBL5N / previous file	Area Owner	Responsible	Collectable Y/N	Reason Code	Reason Code Description	Special GL Indicator	Reference	Billing Document	Dunning Block	User name	Posting Key	Posting Date	Terms of Payment	Debit/Credit Ind.	Amount in doc. curr.	Document Currency	Amount in local curr.	Adjusted Net Due Date	Clearing Document	Clearing Date	Accts rble pled.ind.	Transaction Code	Transaction Type	Reference key 1	Reference key 2	Ref.key (header) 1	Ref.key (header) 2	Payment Week	Year	Age	FX Rates	Amount in $Millions	RC Category	Days Deliquent	New Category	BU Split	Country	Customer Group (Global Level)	Factoring Yes/No	Category of Deductions	Teams Responsible for Action	Portfolio Finance Leader	Final status	Timeline
+
+
+
+analyst mapping below 
+Customer	Business Area	Credit Analyst	Dispute Analyst	Analyst Email
+19000000	FREUDENBERG NOK GEN P	Ashique Ahmed	Ashique Ahmed	
+19000000	FREUDENBERG NOK GEN P	Ashique Ahmed	Ashique Ahmed	
+19000006	JASPER ENGINE EXCHANGE	Tuhin Ghosh	Tuhin Ghosh	
+19000009	MOTION IND SOUTH INC	Ankit Sharma	Ankit Sharma	
+19000010	ARROW SPECIALTY	Subhadip Mukherjee	Subhadip Mukherjee	
+19000011	A E R MANUFACTURING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000011	A E R MANUFACTURING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000011	A E R MANUFACTURING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000011	A E R MANUFACTURING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000011	A E R MANUFACTURING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000011	A E R MANUFACTURING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000011	A E R MANUFACTURING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000017	GARDNER DENVER	Ashique Ahmed	Ashique Ahmed	
+19000022	OSHKOSH TRUCK CORP	Subhadip Mukherjee	Subhadip Mukherjee	
+19000022	OSHKOSH TRUCK CORP	Subhadip Mukherjee	Subhadip Mukherjee	
+19000024	TWIN DISC INC	Ankit Sharma	Ankit Sharma	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000038	MERITOR INC	Ankit Sharma	Ankit Sharma	
+19000038	MERITOR INC	Ankit Sharma	Ankit Sharma	
+19000038	MERITOR INC	Ankit Sharma	Ankit Sharma	
+19000038	MERITOR INC	Ankit Sharma	Ankit Sharma	
+19000050	DETROIT DIESEL CORP	Moumita Dey	Moumita Dey	
+19000051	OKLAHOMA TRANSMISSION	Moumita Dey	Moumita Dey	
+19000059	KOHLER CO	Ashique Ahmed	Ashique Ahmed	
+19000059	KOHLER CO	Ashique Ahmed	Ashique Ahmed	
+19000061	NTN ENTERPRISES INC	Ankit Sharma	Ankit Sharma	
+19000062	PAI AUTOMOTIVE	Ashique Ahmed	Ashique Ahmed	
+19000062	PAI AUTOMOTIVE	Ashique Ahmed	Ashique Ahmed	
+19000064	TIMKEN CO *THE	Rima Paul	Rima Paul	
+19000064	TIMKEN CO *THE	Rima Paul	Rima Paul	
+19000075	FEDERAL MOGUL OE	Somenath Saha	Somenath Saha	
+19000075	FEDERAL MOGUL OE	Somenath Saha	Somenath Saha	
+19000078	COLUMBIA GEAR CORP	Tuhin Ghosh	Tuhin Ghosh	
+19000078	COLUMBIA GEAR CORP	Tuhin Ghosh	Tuhin Ghosh	
+19000086	PACCAR	Ashique Ahmed	Ashique Ahmed	
+19000088	SPRINGFIELD REMANUFACTURI	Moumita Dey	Moumita Dey	
+19000088	SPRINGFIELD REMANUFACTURI	Moumita Dey	Moumita Dey	
+19000088	SPRINGFIELD REMANUFACTURI	Moumita Dey	Moumita Dey	
+19000088	SPRINGFIELD REMANUFACTURI	Moumita Dey	Moumita Dey	
+19000091	ATC DRIVETRAIN INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000091	ATC DRIVETRAIN INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000091	ATC DRIVETRAIN INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000091	ATC DRIVETRAIN INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000091	ATC DRIVETRAIN INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000091	ATC DRIVETRAIN INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000103	MERCURY MARINE  29620	Ankit Sharma	Ankit Sharma	
+19000103	MERCURY MARINE  29620	Ankit Sharma	Ankit Sharma	
+19000103	MERCURY MARINE  29620	Ankit Sharma	Ankit Sharma	
+19000103	MERCURY MARINE  29620	Ankit Sharma	Ankit Sharma	
+19000106	INTERSTATE MCBEE LLC	Ashique Ahmed	Ashique Ahmed	
+19000106	INTERSTATE MCBEE LLC	Ashique Ahmed	Ashique Ahmed	
+19000110	HY CAPACITY INC	Tuhin Ghosh	Tuhin Ghosh	
+19000120	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19000120	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19000120	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19000120	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19000120	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000123	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000123	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000123	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000123	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000123	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000123	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000123	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000123	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000123	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000123	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000125	HYSTER YALE MATERIALS HANDLING INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000125	HYSTER YALE MATERIALS HANDLING INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000125	HYSTER YALE MATERIALS HANDLING INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000125	HYSTER YALE MATERIALS HANDLING INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000125	HYSTER YALE MATERIALS HANDLING INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000132	A M GENERAL CORP	Subhadip Mukherjee	Subhadip Mukherjee	
+19000132	A M GENERAL CORP	Subhadip Mukherjee	Subhadip Mukherjee	
+19000132	A M GENERAL CORP	Subhadip Mukherjee	Subhadip Mukherjee	
+19000132	A M GENERAL CORP	Subhadip Mukherjee	Subhadip Mukherjee	
+19000133	EATON CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19000133	EATON CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19000133	EATON CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19000133	EATON CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19000133	EATON CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19000137	WABASH NATIONAL	Ankit Sharma	Ankit Sharma	
+19000144	B LINE FILTER & SUPPLY	Loveleen Komal	Loveleen Komal	
+19000146	AGCO CORP	Tuhin Ghosh	Tuhin Ghosh	
+19000153	CARRIER CARLYLE COMPRESSO	Subhadip Mukherjee	Subhadip Mukherjee	
+19000157	LINAMAR	Sayantani Biswas	Saloni	
+19000157	LINAMAR	Sayantani Biswas	Saloni	
+19000157	LINAMAR	Sayantani Biswas	Saloni	
+19000157	LINAMAR	Sayantani Biswas	Saloni	
+19000157	LINAMAR	Sayantani Biswas	Saloni	
+19000157	LINAMAR	Sayantani Biswas	Saloni	
+19000157	LINAMAR	Sayantani Biswas	Saloni	
+19000157	LINAMAR	Sayantani Biswas	Saloni	
+19000157	LINAMAR	Sayantani Biswas	Saloni	
+19000157	LINAMAR	Sayantani Biswas	Saloni	
+19000157	LINAMAR	Sayantani Biswas	Saloni	
+19000157	LINAMAR	Sayantani Biswas	Saloni	
+19000157	LINAMAR	Sayantani Biswas	Saloni	
+19000160	NEWSTREAM ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19000160	NEWSTREAM ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19000160	NEWSTREAM ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19000160	NEWSTREAM ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19000160	NEWSTREAM ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19000160	NEWSTREAM ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19000160	NEWSTREAM ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19000162	TOYOTA MOTOR MFG USA	Moumita Dey	Moumita Dey	
+19000162	TOYOTA MOTOR MFG USA	Moumita Dey	Moumita Dey	
+19000162	TOYOTA MOTOR MFG USA	Moumita Dey	Moumita Dey	
+19000166	ENGINEERED MACHINED	Moumita Dey	Moumita Dey	
+19000189	HOLLINGSWORTH LOGISTICS	Ashique Ahmed	Ashique Ahmed	
+19000189	HOLLINGSWORTH LOGISTICS	Ashique Ahmed	Ashique Ahmed	
+19000189	HOLLINGSWORTH LOGISTICS	Ashique Ahmed	Ashique Ahmed	
+19000189	HOLLINGSWORTH LOGISTICS	Ashique Ahmed	Ashique Ahmed	
+19000189	HOLLINGSWORTH LOGISTICS	Ashique Ahmed	Ashique Ahmed	
+19000193	TRANSFORM AUTOMOTIVE	Ashique Ahmed	Ashique Ahmed	
+19000194	AMERICAN AXLE & MFG	Ashique Ahmed	Ashique Ahmed	
+19000194	AMERICAN AXLE & MFG	Ashique Ahmed	Ashique Ahmed	
+19000194	AMERICAN AXLE & MFG	Ashique Ahmed	Ashique Ahmed	
+19000194	AMERICAN AXLE & MFG	Ashique Ahmed	Ashique Ahmed	
+19000194	AMERICAN AXLE & MFG	Ashique Ahmed	Ashique Ahmed	
+19000194	AMERICAN AXLE & MFG	Ashique Ahmed	Ashique Ahmed	
+19000194	AMERICAN AXLE & MFG	Ashique Ahmed	Ashique Ahmed	
+19000194	AMERICAN AXLE & MFG	Ashique Ahmed	Ashique Ahmed	
+19000194	AMERICAN AXLE & MFG	Ashique Ahmed	Ashique Ahmed	
+19000194	AMERICAN AXLE & MFG	Ashique Ahmed	Ashique Ahmed	
+19000194	AMERICAN AXLE & MFG	Ashique Ahmed	Ashique Ahmed	
+19000195	CATERPILLAR REMAN	Pousali Mukherjee	Sunandita	
+19000197	WORLD CLASS INDUSTRIES IN	Tuhin Ghosh	Tuhin Ghosh	
+19000197	WORLD CLASS INDUSTRIES IN	Tuhin Ghosh	Tuhin Ghosh	
+19000198	KEMP MFG	Tuhin Ghosh	Tuhin Ghosh	
+19000201	EXCEL MANUFACTURING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000213	GENERAC CORPORATION	Moumita Dey	Moumita Dey	
+19000216	ESCO INDUSTRIES INC	Tuhin Ghosh	Tuhin Ghosh	
+19000220	GROUP O INC	Moumita Dey	Moumita Dey	
+19000221	SRC AUTOMOTIVE DIVISION	Moumita Dey	Moumita Dey	
+19000221	SRC AUTOMOTIVE DIVISION	Moumita Dey	Moumita Dey	
+19000221	SRC AUTOMOTIVE DIVISION	Moumita Dey	Moumita Dey	
+19000222	INTERNATIONAL INDUSTRIA AUTOMOTIVA	Tuhin Ghosh	Tuhin Ghosh	
+19000244	MAHOMED SALES & WAREHOUSI	Moumita Dey	Moumita Dey	
+19000244	MAHOMED SALES & WAREHOUSI	Moumita Dey	Moumita Dey	
+19000244	MAHOMED SALES & WAREHOUSI	Moumita Dey	Moumita Dey	
+19000244	MAHOMED SALES & WAREHOUSI	Moumita Dey	Moumita Dey	
+19000249	ELRINGKLINGER CANADA INC.	Subhadip Mukherjee	Subhadip Mukherjee	
+19000253	LOGISTICS PROCUREMENT &	Tuhin Ghosh	Tuhin Ghosh	
+19000255	GENERAL ENGINE PRODUCTS I	Subhadip Mukherjee	Subhadip Mukherjee	
+19000257	PHB MACHINING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000272	WEILER INC	Tuhin Ghosh	Tuhin Ghosh	
+19000275	SAIC	Ankit Sharma	Ankit Sharma	
+19000276	BRP INC  BOMBARDIER	Subhadip Mukherjee	Subhadip Mukherjee	
+19000278	MANCOR PA INC	Ashique Ahmed	Ashique Ahmed	
+19000279	CHAMPION AEROSPACE	Moumita Dey	Moumita Dey	
+19000300	INGERSOLL MACHINE TOOL	Moumita Dey	Moumita Dey	
+19000305	CTB INC	Tuhin Ghosh	Tuhin Ghosh	
+19000316	MANAC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000322	HYPRO L L C	Ashique Ahmed	Ashique Ahmed	
+19000325	ENGINEERED SEAL PRODUCTS	Subhadip Mukherjee	Subhadip Mukherjee	
+19000325	ENGINEERED SEAL PRODUCTS	Subhadip Mukherjee	Subhadip Mukherjee	
+19000325	ENGINEERED SEAL PRODUCTS	Subhadip Mukherjee	Subhadip Mukherjee	
+19000326	SEAL AFTERMARKET PRODUCTS	Moumita Dey	Moumita Dey	
+19000330	NATIONAL TRANSMISSION PRODUCTS LLC	Ashique Ahmed	Ashique Ahmed	
+19000334	STELLAR GROUP	Ankit Sharma	Ankit Sharma	
+19000340	DYNAMIC MANUFACTURING CO	Tuhin Ghosh	Tuhin Ghosh	
+19000340	DYNAMIC MANUFACTURING CO	Tuhin Ghosh	Tuhin Ghosh	
+19000340	DYNAMIC MANUFACTURING CO	Tuhin Ghosh	Tuhin Ghosh	
+19000352	MERITOR INDUSTRIAL PRODUCTS	Ankit Sharma	Ankit Sharma	
+19000359	CLEVELAND CLIFFS	Tuhin Ghosh	Tuhin Ghosh	
+19000366	MSM TESMA	Loveleen Komal	Loveleen Komal	
+19000369	SKYWAY PRECISION INC	Tuhin Ghosh	Tuhin Ghosh	
+19000371	ACTON TECHNOLOGIES	Ashique Ahmed	Ashique Ahmed	
+19000376	CUMMINS INC	Pousali Mukherjee	Sunandita	
+19000401	MECHANICAL DEVICES COMPAN	Tuhin Ghosh	Tuhin Ghosh	
+19000404	AURORA PARTS & ACCESSORIE	Moumita Dey	Moumita Dey	
+19000411	HDT VEHICLE COMPONENT	Tuhin Ghosh	Tuhin Ghosh	
+19000417	KEM KREST	Tuhin Ghosh	Tuhin Ghosh	
+19000417	KEM KREST	Tuhin Ghosh	Tuhin Ghosh	
+19000417	KEM KREST	Tuhin Ghosh	Tuhin Ghosh	
+19000422	AEROSTAR MANUFACTURING	Tuhin Ghosh	Tuhin Ghosh	
+19000422	AEROSTAR MANUFACTURING	Tuhin Ghosh	Tuhin Ghosh	
+19000426	FEDERAL MOGUL TP LINERS INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000438	PASLODE CORP	Tuhin Ghosh	Tuhin Ghosh	
+19000447	WHIPPLE IND INC	Tuhin Ghosh	Tuhin Ghosh	
+19000452	JNB MACHINING COMPANY	Tuhin Ghosh	Tuhin Ghosh	
+19000457	T & T AUTOMATION CONTROLS	Tuhin Ghosh	Tuhin Ghosh	
+19000464	HYUNDAI TRANSLEAD	Ashique Ahmed	Ashique Ahmed	
+19000486	DANA HOLDING CORPORATION	Loveleen Komal	Loveleen Komal	
+19000486	DANA HOLDING CORPORATION	Loveleen Komal	Loveleen Komal	
+19000486	DANA HOLDING CORPORATION	Loveleen Komal	Loveleen Komal	
+19000486	DANA HOLDING CORPORATION	Loveleen Komal	Loveleen Komal	
+19000486	DANA HOLDING CORPORATION	Loveleen Komal	Loveleen Komal	
+19000486	DANA HOLDING CORPORATION	Loveleen Komal	Loveleen Komal	
+19000486	DANA HOLDING CORPORATION	Loveleen Komal	Loveleen Komal	
+19000486	DANA HOLDING CORPORATION	Loveleen Komal	Loveleen Komal	
+19000495	DY PISTON USA INC	Ashique Ahmed	Ashique Ahmed	
+19000505	WATLOW ELECTRIC	Moumita Dey	Moumita Dey	
+19000514	THE PHOENIX GROUP LLC	Ashique Ahmed	Ashique Ahmed	
+19000514	THE PHOENIX GROUP LLC	Ashique Ahmed	Ashique Ahmed	
+19000514	THE PHOENIX GROUP LLC	Ashique Ahmed	Ashique Ahmed	
+19000514	THE PHOENIX GROUP LLC	Ashique Ahmed	Ashique Ahmed	
+19000515	WSI INDUSTRIES	Ankit Sharma	Ankit Sharma	
+19000532	VANGUARD NATIONAL TRAILER	Ankit Sharma	Ankit Sharma	
+19000540	DMAX LTD	Rikshit Ghosh	Sayan	
+19000540	DMAX LTD	Rikshit Ghosh	Sayan	
+19000540	DMAX LTD	Rikshit Ghosh	Sayan	
+19000540	DMAX LTD	Rikshit Ghosh	Sayan	
+19000541	WATSON & CHALIN MFG	Ankit Sharma	Ankit Sharma	
+19000550	PRECISION RESOURCE CANADA	Ashique Ahmed	Ashique Ahmed	
+19000552	ALLISON TRANSMISSION INC	Tuhin Ghosh	Tuhin Ghosh	
+19000552	ALLISON TRANSMISSION INC	Tuhin Ghosh	Tuhin Ghosh	
+19000553	NICHIRIN COUPLER TEC USA	Tuhin Ghosh	Tuhin Ghosh	
+19000554	COUPLED PRODUCTS LLC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000555	APROTECH POWERTRAIN LLC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000558	PHILLIPS COMPANY INC THE	Tuhin Ghosh	Tuhin Ghosh	
+19000565	INVESTMENT GROUP INC *THE	Subhadip Mukherjee	Subhadip Mukherjee	
+19000582	SKILLED MANUFACTURING INC	Ashique Ahmed	Ashique Ahmed	
+19000584	MAGNA POWERTRAIN	Loveleen Komal	Loveleen Komal	
+19000584	MAGNA POWERTRAIN	Loveleen Komal	Loveleen Komal	
+19000584	MAGNA POWERTRAIN	Loveleen Komal	Loveleen Komal	
+19000589	PIERCE MANUFACTURING	Ankit Sharma	Ankit Sharma	
+19000595	MPI INTERNATIONAL LLC	Ankit Sharma	Ankit Sharma	
+19000616	ACCURCAST INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000638	METALDYNE	Moumita Dey	Moumita Dey	
+19000638	METALDYNE	Moumita Dey	Moumita Dey	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000658	MAGNA POWERTRAIN PULLMATI	Loveleen Komal	Loveleen Komal	
+19000671	COOPER STANDARD AUTOMOTIV	Subhadip Mukherjee	Subhadip Mukherjee	
+19000683	POWER SOLUTION	Ashique Ahmed	Ashique Ahmed	
+19000683	POWER SOLUTION	Ashique Ahmed	Ashique Ahmed	
+19000684	JBE INCORPORATED	Moumita Dey	Moumita Dey	
+19000684	JBE INCORPORATED	Moumita Dey	Moumita Dey	
+19000697	HANON SYSTEMS EFP CANADA LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19000709	RYAN INDUSTRIES	Tuhin Ghosh	Tuhin Ghosh	
+19000710	PUREM NOVI INC	Tuhin Ghosh	Tuhin Ghosh	
+19000714	NEMAK USA INC	Moumita Dey	Moumita Dey	
+19000795	CONSOLIDATED METCO INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000808	BOLEY TOOL & MACHINE WORK	Subhadip Mukherjee	Subhadip Mukherjee	
+19000820	ILJIN USA CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19000859	FACULTATIEVE TECHNOLOGIES	Subhadip Mukherjee	Subhadip Mukherjee	
+19000861	HARLEY DAVIDSON MOTOR CO	Ankit Sharma	Ankit Sharma	
+19000861	HARLEY DAVIDSON MOTOR CO	Ankit Sharma	Ankit Sharma	
+19000861	HARLEY DAVIDSON MOTOR CO	Ankit Sharma	Ankit Sharma	
+19000861	HARLEY DAVIDSON MOTOR CO	Ankit Sharma	Ankit Sharma	
+19000861	HARLEY DAVIDSON MOTOR CO	Ankit Sharma	Ankit Sharma	
+19000864	PRECISION INTERNATIONAL	Ashique Ahmed	Ashique Ahmed	
+19000864	PRECISION INTERNATIONAL	Ashique Ahmed	Ashique Ahmed	
+19000869	JACOBS VEHICLE EQUIPMENT	Tuhin Ghosh	Tuhin Ghosh	
+19000877	INNIO WAUKESHA GAS ENGINES INC	Moumita Dey	Moumita Dey	
+19000877	INNIO WAUKESHA GAS ENGINES INC	Moumita Dey	Moumita Dey	
+19000884	KAWASAKI MOTOR MANUFACTURING	Subhadip Mukherjee	Subhadip Mukherjee	
+19000884	KAWASAKI MOTOR MANUFACTURING	Subhadip Mukherjee	Subhadip Mukherjee	
+19000885	MAHLE INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000886	NISSAN MOTOR	Rima Paul	Rima Paul	
+19000886	NISSAN MOTOR	Rima Paul	Rima Paul	
+19000886	NISSAN MOTOR	Rima Paul	Rima Paul	
+19000886	NISSAN MOTOR	Rima Paul	Rima Paul	
+19000899	ENGINE SERVICE & SUPPLY	Subhadip Mukherjee	Subhadip Mukherjee	
+19000908	WAUKESHA PEARCE IND INC	Moumita Dey	Moumita Dey	
+19000909	DOWNINS   EAST TEXAS INC	Moumita Dey	Moumita Dey	
+19000910	GLOBAL COMPRESSION SERVICES	Loveleen Komal	Loveleen Komal	
+19000912	E S GALLAGHER SALES LIMI	Subhadip Mukherjee	Subhadip Mukherjee	
+19000915	FULTON BOILER WORKS	Tuhin Ghosh	Tuhin Ghosh	
+19000916	MAXON CORPORATION	Tuhin Ghosh	Tuhin Ghosh	
+19000918	FIVES NORTH AMERICAN	Tuhin Ghosh	Tuhin Ghosh	
+19000920	CROWN ENGINEERING CORPORA	Tuhin Ghosh	Tuhin Ghosh	
+19000921	AMETEK AUTOMATION & PROCE	Tuhin Ghosh	Tuhin Ghosh	
+19000922	BLOOM ENGINEERING CO IN	Tuhin Ghosh	Tuhin Ghosh	
+19000924	JOHN ZINK COMPANY	Tuhin Ghosh	Tuhin Ghosh	
+19000926	CHICAGO DRYER	Tuhin Ghosh	Tuhin Ghosh	
+19000927	CLEAVER BROOKS	Moumita Dey	Moumita Dey	
+19000929	N W L TRANSFORMERS	Moumita Dey	Moumita Dey	
+19000932	BG SERVICE CO INC *THE	Tuhin Ghosh	Tuhin Ghosh	
+19000935	MARSHALL W NELSON ASSOC	Tuhin Ghosh	Tuhin Ghosh	
+19000938	STROMQUIST & CO INC	Tuhin Ghosh	Tuhin Ghosh	
+19000945	R J MANN & ASSOCIATES	Ankit Sharma	Ankit Sharma	
+19000951	SELLERS MANUFACTURING	Moumita Dey	Moumita Dey	
+19000953	DOUGLAS MACHINES	Moumita Dey	Moumita Dey	
+19000958	FIREYE INC	Tuhin Ghosh	Tuhin Ghosh	
+19000965	ABB POWER T & D CO INC	Loveleen Komal	Loveleen Komal	
+19000965	ABB POWER T & D CO INC	Loveleen Komal	Loveleen Komal	
+19000966	TURCK INC	Tuhin Ghosh	Tuhin Ghosh	
+19000971	HARTZELL AIR MOVEMENT	Tuhin Ghosh	Tuhin Ghosh	
+19000980	AFC HOLCROFT	Tuhin Ghosh	Tuhin Ghosh	
+19000986	SCHULTZ INSTALLATION & SE	Tuhin Ghosh	Tuhin Ghosh	
+19000998	Spartan Controls Ltd	Loveleen Komal	Loveleen Komal	
+19001046	ROLLS-ROYCE SOLUTIONS AMERICA INC	Loveleen Komal	Loveleen Komal	
+19001046	ROLLS-ROYCE SOLUTIONS AMERICA INC	Loveleen Komal	Loveleen Komal	
+19001046	ROLLS-ROYCE SOLUTIONS AMERICA INC	Loveleen Komal	Loveleen Komal	
+19001046	ROLLS-ROYCE SOLUTIONS AMERICA INC	Loveleen Komal	Loveleen Komal	
+19001046	ROLLS-ROYCE SOLUTIONS AMERICA INC	Loveleen Komal	Loveleen Komal	
+19001046	ROLLS-ROYCE SOLUTIONS AMERICA INC	Loveleen Komal	Loveleen Komal	
+19001049	GSI	Tuhin Ghosh	Tuhin Ghosh	
+19001050	CAMBRIDGE ENGINEERING	Moumita Dey	Moumita Dey	
+19001067	TE CONNECTIVITY	Ankit Sharma	Ankit Sharma	
+19001172	CONTITECH NORTH AMERICA INC	Ashique Ahmed	Ashique Ahmed	
+19001198	WORLD CLASS INDUSTRIES INC	Tuhin Ghosh	Tuhin Ghosh	
+19001210	WACKER NEUSON CORP	Tuhin Ghosh	Tuhin Ghosh	
+19001236	SKF USA INC	Ankit Sharma	Ankit Sharma	
+19001236	SKF USA INC	Ankit Sharma	Ankit Sharma	
+19001236	SKF USA INC	Ankit Sharma	Ankit Sharma	
+19001238	DEXTER AXLE	Ashique Ahmed	Ashique Ahmed	
+19001239	HENDRICKSON TRAILER	Subhadip Mukherjee	Subhadip Mukherjee	
+19001239	HENDRICKSON TRAILER	Subhadip Mukherjee	Subhadip Mukherjee	
+19001248	POWERTRAIN ROCKFORD INC	Ankit Sharma	Ankit Sharma	
+19001254	S & S CYCLE INC	Ankit Sharma	Ankit Sharma	
+19001256	MOODYS ENGINE SERVICE	Ankit Sharma	Ankit Sharma	
+19001388	SCHAEFFLER GROUP USA INC	Ankit Sharma	Ankit Sharma	
+19001490	GEISLER COMPANY	Subhadip Mukherjee	Subhadip Mukherjee	
+19001497	KS KOLBENSCHMIDT US INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19001558	UTILITY TRAILER MANUFACTURING	Ankit Sharma	Ankit Sharma	
+19001560	HONEYWELL INTERNATIONAL	Tuhin Ghosh	Tuhin Ghosh	
+19001567	POLARIS INDUSTRIES INC	Ankit Sharma	Ankit Sharma	
+19001579	WILSON TRAILER COMPANY	Subhadip Mukherjee	Subhadip Mukherjee	
+19001580	BENDIX SPICER	Ashique Ahmed	Ashique Ahmed	
+19001580	BENDIX SPICER	Ashique Ahmed	Ashique Ahmed	
+19001587	EPPLER COMPANY	Tuhin Ghosh	Tuhin Ghosh	
+19001669	SKF AUSTRALIA PTY LTD	Ankit Sharma	Ankit Sharma	
+19001670	GEISLINGER GMBH	Subhadip Mukherjee	Subhadip Mukherjee	
+19001672	TWIN DISC INTERNATIONAL	Subhadip Mukherjee	Subhadip Mukherjee	
+19001676	THYSSENKRUPP METALURGICA	Moumita Dey	Moumita Dey	
+19001688	BRIGGS & STRATTON (CHONGQING) ENGIN	Moumita Dey	Moumita Dey	
+19001688	BRIGGS & STRATTON (CHONGQING) ENGIN	Moumita Dey	Moumita Dey	
+19001690	CHONGQING ZHICHENG	Subhadip Mukherjee	Subhadip Mukherjee	
+19001695	GUANGDONG HONGTEO TECHNOLOGY	Subhadip Mukherjee	Subhadip Mukherjee	
+19001695	GUANGDONG HONGTEO TECHNOLOGY	Subhadip Mukherjee	Subhadip Mukherjee	
+19001695	GUANGDONG HONGTEO TECHNOLOGY	Subhadip Mukherjee	Subhadip Mukherjee	
+19001697	HUNAN OIL PUMP CO LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19001697	HUNAN OIL PUMP CO LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19001699	JINAN QINGQI KR MOTORCYCLE CO LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19001707	SAIC GENERAL MOTORS CORP LTD	Rikshit Ghosh	Sayan	
+19001715	XUZHOU MERITOR AXLE CO LT	Ankit Sharma	Ankit Sharma	
+19001716	SCHAEFFLER CO LTD	Ankit Sharma	Ankit Sharma	
+19001722	ROLLS-ROYCE SOLUTIONS GmbH	Loveleen Komal	Loveleen Komal	
+19001733	OPEL AUTOMOBILE GMBH	Rima Paul	Rima Paul	
+19001736	SCHAEFFLER KG	Subhadip Mukherjee	Subhadip Mukherjee	
+19001745	SOMECAB	Moumita Dey	Moumita Dey	
+19001753	PUNCH POWERGLIDE STRASBOURG S.A.S	Ankit Sharma	Ankit Sharma	
+19001754	SPIT SAS	Ankit Sharma	Ankit Sharma	
+19001755	PARKER HANNIFIN SWISS SAR	Ashique Ahmed	Ashique Ahmed	
+19001763	FORD MOTOR CO EXPORT	Sayantani Biswas	Saloni	
+19001763	FORD MOTOR CO EXPORT	Sayantani Biswas	Saloni	
+19001763	FORD MOTOR CO EXPORT	Sayantani Biswas	Saloni	
+19001763	FORD MOTOR CO EXPORT	Sayantani Biswas	Saloni	
+19001763	FORD MOTOR CO EXPORT	Sayantani Biswas	Saloni	
+19001763	FORD MOTOR CO EXPORT	Sayantani Biswas	Saloni	
+19001763	FORD MOTOR CO EXPORT	Sayantani Biswas	Saloni	
+19001763	FORD MOTOR CO EXPORT	Sayantani Biswas	Saloni	
+19001763	FORD MOTOR CO EXPORT	Sayantani Biswas	Saloni	
+19001763	FORD MOTOR CO EXPORT	Sayantani Biswas	Saloni	
+19001763	FORD MOTOR CO EXPORT	Sayantani Biswas	Saloni	
+19001763	FORD MOTOR CO EXPORT	Sayantani Biswas	Saloni	
+19001766	HYSTER YALE UK LIMITED	Subhadip Mukherjee	Subhadip Mukherjee	
+19001781	CATERPILLAR MARINE POWER	Pousali Mukherjee	Sunandita	
+19001790	SCHAEFFLER INDIA LIMITED	Ankit Sharma	Ankit Sharma	
+19001792	AUTOMOTIVE AXLES LIMITED	Subhadip Mukherjee	Subhadip Mukherjee	
+19001795	DYNAMATIC TECHNOLOGIES LT	Subhadip Mukherjee	Subhadip Mukherjee	
+19001804	MERITOR HVS CAMERI SPA	Ankit Sharma	Ankit Sharma	
+19001804	MERITOR HVS CAMERI SPA	Ankit Sharma	Ankit Sharma	
+19001815	MITSUBISHI CABLE INDUSTRI	Ankit Sharma	Ankit Sharma	
+19001815	MITSUBISHI CABLE INDUSTRI	Ankit Sharma	Ankit Sharma	
+19001824	HYUNDAI MOTOR COMPANY	Ashique Ahmed	Ashique Ahmed	
+19001832	NISSAN MEXICANA S A DE C	Rima Paul	Rima Paul	
+19001832	NISSAN MEXICANA S A DE C	Rima Paul	Rima Paul	
+19001849	VOLKSWAGEN DE MEXICO SA D	Rima Paul	Rima Paul	
+19001868	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19001883	MOTORES JOHN DEERE SA DE	Loveleen Komal	Loveleen Komal	
+19001883	MOTORES JOHN DEERE SA DE	Loveleen Komal	Loveleen Komal	
+19001883	MOTORES JOHN DEERE SA DE	Loveleen Komal	Loveleen Komal	
+19001883	MOTORES JOHN DEERE SA DE	Loveleen Komal	Loveleen Komal	
+19001883	MOTORES JOHN DEERE SA DE	Loveleen Komal	Loveleen Komal	
+19001883	MOTORES JOHN DEERE SA DE	Loveleen Komal	Loveleen Komal	
+19001890	HATRACO TECHNISCHE	Subhadip Mukherjee	Subhadip Mukherjee	
+19001911	AB VOLVO	Loveleen Komal	Loveleen Komal	
+19001911	AB VOLVO	Loveleen Komal	Loveleen Komal	
+19001911	AB VOLVO	Loveleen Komal	Loveleen Komal	
+19001911	AB VOLVO	Loveleen Komal	Loveleen Komal	
+19001911	AB VOLVO	Loveleen Komal	Loveleen Komal	
+19001911	AB VOLVO	Loveleen Komal	Loveleen Komal	
+19001911	AB VOLVO	Loveleen Komal	Loveleen Komal	
+19001911	AB VOLVO	Loveleen Komal	Loveleen Komal	
+19001911	AB VOLVO	Loveleen Komal	Loveleen Komal	
+19001911	AB VOLVO	Loveleen Komal	Loveleen Komal	
+19001911	AB VOLVO	Loveleen Komal	Loveleen Komal	
+19001911	AB VOLVO	Loveleen Komal	Loveleen Komal	
+19001911	AB VOLVO	Loveleen Komal	Loveleen Komal	
+19001911	AB VOLVO	Loveleen Komal	Loveleen Komal	
+19001915	HUSQVARNA A B	Moumita Dey	Moumita Dey	
+19001953	DAIMLER AG	Moumita Dey	Moumita Dey	
+19001953	DAIMLER AG	Moumita Dey	Moumita Dey	
+19001953	DAIMLER AG	Moumita Dey	Moumita Dey	
+19001953	DAIMLER AG	Moumita Dey	Moumita Dey	
+19001953	DAIMLER AG	Moumita Dey	Moumita Dey	
+19001953	DAIMLER AG	Moumita Dey	Moumita Dey	
+19001953	DAIMLER AG	Moumita Dey	Moumita Dey	
+19001953	DAIMLER AG	Moumita Dey	Moumita Dey	
+19001953	DAIMLER AG	Moumita Dey	Moumita Dey	
+19001953	DAIMLER AG	Moumita Dey	Moumita Dey	
+19001953	DAIMLER AG	Moumita Dey	Moumita Dey	
+19001953	DAIMLER AG	Moumita Dey	Moumita Dey	
+19001953	DAIMLER AG	Moumita Dey	Moumita Dey	
+19001997	MERITOR HVS INDIA LIMITED	Ankit Sharma	Ankit Sharma	
+19002015	GENERAL MOTORS DO BRASIL	Rikshit Ghosh	Sayan	
+19002027	GM POWERTRAIN UZBEKISTAN	Rikshit Ghosh	Sayan	
+19002437	PACCAR OF CANADA	Ashique Ahmed	Ashique Ahmed	
+19002442	TIG DISTRIBUTING	Ankit Sharma	Ankit Sharma	
+19002442	TIG DISTRIBUTING	Ankit Sharma	Ankit Sharma	
+19002442	TIG DISTRIBUTING	Ankit Sharma	Ankit Sharma	
+19002442	TIG DISTRIBUTING	Ankit Sharma	Ankit Sharma	
+19002442	TIG DISTRIBUTING	Ankit Sharma	Ankit Sharma	
+19002442	TIG DISTRIBUTING	Ankit Sharma	Ankit Sharma	
+19002459	FCC ADAMS LLC	Subhadip Mukherjee	Subhadip Mukherjee	
+19002465	REAGAN EQUIPMENT	Ankit Sharma	Ankit Sharma	
+19002467	ADVANCED GAS ENGINE SOLUTIONS	Subhadip Mukherjee	Subhadip Mukherjee	
+19002493	CAMTAC MANUFACTURING	Tuhin Ghosh	Tuhin Ghosh	
+19002493	CAMTAC MANUFACTURING	Tuhin Ghosh	Tuhin Ghosh	
+19002498	Stackpole International	Ankit Sharma	Ankit Sharma	
+19002498	Stackpole International	Ankit Sharma	Ankit Sharma	
+19002505	BLUE OCEAN CAPITAL VENTURES	Subhadip Mukherjee	Subhadip Mukherjee	
+19002511	Pak Rite Industries	Ankit Sharma	Ankit Sharma	
+19002511	Pak Rite Industries	Ankit Sharma	Ankit Sharma	
+19002511	Pak Rite Industries	Ankit Sharma	Ankit Sharma	
+19002511	Pak Rite Industries	Ankit Sharma	Ankit Sharma	
+19002511	Pak Rite Industries	Ankit Sharma	Ankit Sharma	
+19002514	NEMAK MONTERRAY CDT	Moumita Dey	Moumita Dey	
+19002544	PROGRESS RAIL SERVICES	Ankit Sharma	Ankit Sharma	
+19002606	CUMMINS LTD	Pousali Mukherjee	Sunandita	
+19002609	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19002623	MOTORES JOHN DEERE	Loveleen Komal	Loveleen Komal	
+19002623	MOTORES JOHN DEERE	Loveleen Komal	Loveleen Komal	
+19002630	DEERE & COMPANY	Loveleen Komal	Loveleen Komal	
+19002630	DEERE & COMPANY	Loveleen Komal	Loveleen Komal	
+19002678	CUMMINS   INC. (SEYMOUR)	Pousali Mukherjee	Sunandita	
+19002692	ENGINEERED MACHINE PRODUCTS  INC.	Ashique Ahmed	Ashique Ahmed	
+19002697	FMC TECHNOLOGIES	Tuhin Ghosh	Tuhin Ghosh	
+19002735	John Deere GmbH & Co. KG	Loveleen Komal	Loveleen Komal	
+19002764	OLSEN ENGINEERING  L.P.	Ashique Ahmed	Ashique Ahmed	
+19002772	JOHN DEERE REMAN-SPRINGFIELD	Loveleen Komal	Loveleen Komal	
+19002778	SCHAFER GEAR WORKS ROCKFORD  LLC	Ankit Sharma	Ankit Sharma	
+19002810	FCA US LLC	Rima Paul	Rima Paul	
+19002828	RPM WHOLESALE DISTRIBUTING  INC.	Ankit Sharma	Ankit Sharma	
+19002828	RPM WHOLESALE DISTRIBUTING  INC.	Ankit Sharma	Ankit Sharma	
+19002835	VOLKSWAGEN DE MEXICO	Rima Paul	Rima Paul	
+19002835	VOLKSWAGEN DE MEXICO	Rima Paul	Rima Paul	
+19002847	DAIMLER TRUCKS NORTH AMERICA	Moumita Dey	Moumita Dey	
+19002852	SRC. AUTOMOTIVE INC.	Moumita Dey	Moumita Dey	
+19002931	Spinic Mfg Co Ltd	Tuhin Ghosh	Tuhin Ghosh	
+19002937	ATC DRIVETRAIN	Subhadip Mukherjee	Subhadip Mukherjee	
+19002937	ATC DRIVETRAIN	Subhadip Mukherjee	Subhadip Mukherjee	
+19002944	INDUSTRIAS JOHN DEERE	Loveleen Komal	Loveleen Komal	
+19002963	ROLLS-ROYCE SOLUTIONS GmbH	Loveleen Komal	Loveleen Komal	
+19002986	DANFOSS POWER SOLUTIONS II LLC	Subhadip Mukherjee	Subhadip Mukherjee	
+19003018	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19003030	WOODS EQUIPMENT COMPANY	Ashique Ahmed	Ashique Ahmed	
+19003038	BRIGHTON NC MACHINE CORPORATION	Tuhin Ghosh	Tuhin Ghosh	
+19003041	FORD MOTOR CO.	Sayantani Biswas	Saloni	
+19003058	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19003058	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19003058	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19003058	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19003060	LINAMAR DE MEXICO SA DE CV	Sayantani Biswas	Saloni	
+19003074	NEWSTREAM  ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19003099	TRANE TECHNOLOGIES S.R.O.	Ashique Ahmed	Ashique Ahmed	
+19003118	JOHN DEERE PDC DEPT 001  GATE 001.	Loveleen Komal	Loveleen Komal	
+19003133	ESTON MFG.	Tuhin Ghosh	Tuhin Ghosh	
+19003139	THYSSENKRUPP METALURGICA DE MEXICO	Moumita Dey	Moumita Dey	
+19003150	CATERPILLAR MEXICO	Pousali Mukherjee	Sunandita	
+19003155	DYNAMIC MANUFACTURING  INC	Tuhin Ghosh	Tuhin Ghosh	
+19003161	LINAMAR PERFORMANCE CENTRE	Sayantani Biswas	Saloni	
+19003177	JOHN DEERE ENGINE WORKS PO BOX  880	Loveleen Komal	Loveleen Komal	
+19003179	JOHN DEERE DES MOINES WORKS PO BOX	Loveleen Komal	Loveleen Komal	
+19003189	JOHN  DEERE LOGISTICS SUPPORT CENTE	Loveleen Komal	Loveleen Komal	
+19003205	CATERPILLAR INC.	Pousali Mukherjee	Sunandita	
+19003207	AGCO PARTS DIVISION BATAVIA KIT ASS	Tuhin Ghosh	Tuhin Ghosh	
+19003208	AER MFG.  INC	Tuhin Ghosh	Tuhin Ghosh	
+19003208	AER MFG.  INC	Tuhin Ghosh	Tuhin Ghosh	
+19003212	CEVA Logistics/Cummnins JV kitting	Pousali Mukherjee	Sunandita	
+19003213	FCA US LLC	Rima Paul	Rima Paul	
+19003215	FORD MOTOR CO.	Sayantani Biswas	Saloni	
+19003220	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19003222	CUMMINS	Pousali Mukherjee	Sunandita	
+19003224	GM CUSTOMER CARE AND AFTERSALES	Rikshit Ghosh	Sayan	
+19003226	NISSAN MEXICANA	Rima Paul	Rima Paul	
+19003226	NISSAN MEXICANA	Rima Paul	Rima Paul	
+19003230	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19003236	BENDIX COMMERCIAL VEHICLE	Ashique Ahmed	Ashique Ahmed	
+19003242	AM GENERAL CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19003248	DYNAMIC MFG	Tuhin Ghosh	Tuhin Ghosh	
+19003249	FREIGHTLINER CORP	Loveleen Komal	Loveleen Komal	
+19003251	MERCURY MARINE	Ankit Sharma	Ankit Sharma	
+19003270	ROCTEL MANUFACTURING	Tuhin Ghosh	Tuhin Ghosh	
+19003284	LUK TRANSMISSION SYSTEMS LLC	Ashique Ahmed	Ashique Ahmed	
+19003300	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19003302	R & B GRINDING CO.  INC.	Tuhin Ghosh	Tuhin Ghosh	
+19003314	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19003314	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19003317	FORD RACING TECHNOLOGY	Sayantani Biswas	Saloni	
+19003319	FCC (ADAMS)  LLC C/O FCC (INDIANA)	Subhadip Mukherjee	Subhadip Mukherjee	
+19003320	CATERPILLAR INDIA PRIVATE LIMITED P	Pousali Mukherjee	Sunandita	
+19003322	POLARIS INDUSTRIES	Ankit Sharma	Ankit Sharma	
+19003329	FUSION INC	Ashique Ahmed	Ashique Ahmed	
+19003348	NATIONAL OILWELL VARCO	Ashique Ahmed	Ashique Ahmed	
+19003349	ZF  STANKOV  S.R.O.	Ashique Ahmed	Ashique Ahmed	
+19003350	SHANGHAI DONG FENG MOTOR	Ankit Sharma	Ankit Sharma	
+19003359	TRANE TECHNOLOGIES INTERNATIONAL LI	Ashique Ahmed	Ashique Ahmed	
+19003363	Camtac Mfg	Tuhin Ghosh	Tuhin Ghosh	
+19003366	ZHEJIANG SHUANGHUAN	Ashique Ahmed	Ashique Ahmed	
+19003369	THE HI-TECH GEARS LTD	Ashique Ahmed	Ashique Ahmed	
+19003376	XPAC EXPORT PACKAGING CO.	Loveleen Komal	Loveleen Komal	
+19003386	CATERPILLAR MEXICO	Pousali Mukherjee	Sunandita	
+19003391	HOLLINGSWORTH LOGISTICS	Ashique Ahmed	Ashique Ahmed	
+19003392	SOMASCHINI SPA	Ankit Sharma	Ankit Sharma	
+19003396	GREEN INDUSTRIAL SUPPLY  INC.	Tuhin Ghosh	Tuhin Ghosh	
+19003401	CUMMINS	Pousali Mukherjee	Sunandita	
+19003404	INGERSOLL RAND(CHINA) INDUSTRIAL	Subhadip Mukherjee	Subhadip Mukherjee	
+19003407	CROWN EQUIPMENT CORPORATION	Ashique Ahmed	Ashique Ahmed	
+19003412	DANFOSS (Tianjin) Ltd.	Subhadip Mukherjee	Subhadip Mukherjee	
+19003415	LINAMAR GEAR	Sayantani Biswas	Saloni	
+19003416	AUTOCOM MANUFACTURING	Tuhin Ghosh	Tuhin Ghosh	
+19003417	BORGWARNER  INC.	Subhadip Mukherjee	Subhadip Mukherjee	
+19003418	NEMAK USA Inc.	Moumita Dey	Moumita Dey	
+19003425	ZF POWERTRAIN MODULES SALTILLO	Ashique Ahmed	Ashique Ahmed	
+19003434	VOLKSWAGEN DO BRASIL LTDA	Rima Paul	Rima Paul	
+19003437	CUMMINS BRASIL LTDA	Pousali Mukherjee	Sunandita	
+19003454	MERITOR  INC	Ankit Sharma	Ankit Sharma	
+19003456	JOHN DEERE IBERICA  S.A.	Loveleen Komal	Loveleen Komal	
+19003458	COLUMBUS MCKINNON CORP A/P	Tuhin Ghosh	Tuhin Ghosh	
+19003463	JOHN DEERE USINE DE SARAN.	Loveleen Komal	Loveleen Komal	
+19003463	JOHN DEERE USINE DE SARAN.	Loveleen Komal	Loveleen Komal	
+19003463	JOHN DEERE USINE DE SARAN.	Loveleen Komal	Loveleen Komal	
+19003465	MOTORENFABRIK HATZ GMBH	Ankit Sharma	Ankit Sharma	
+19003473	RIGHT WAY IND.CO. LTD	Ankit Sharma	Ankit Sharma	
+19003483	SCHULZ S.A	Tuhin Ghosh	Tuhin Ghosh	
+19003485	HI TECH ENGINEERING SYSTEMS	Subhadip Mukherjee	Subhadip Mukherjee	
+19003486	PACCAR PARTS	Ashique Ahmed	Ashique Ahmed	
+19003487	PACCAR PARTS DIVISION	Ashique Ahmed	Ashique Ahmed	
+19003491	GENERAL MOTORS DE  MEXICO	Rikshit Ghosh	Sayan	
+19003493	CATERPILLAR INC.	Pousali Mukherjee	Sunandita	
+19003493	CATERPILLAR INC.	Pousali Mukherjee	Sunandita	
+19003501	Pankl Engine Systems GmbH & Co KG	Ankit Sharma	Ankit Sharma	
+19003509	OSHKOSH TRUCK CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19003510	VOLVO CONSTRUCTION EQUIPMENT	Loveleen Komal	Loveleen Komal	
+19003511	VOLVO TRUCKS NORTH AMERICA  IN	Loveleen Komal	Loveleen Komal	
+19003515	GARDNER DENVER INC	Ashique Ahmed	Ashique Ahmed	
+19003517	VCST IP MEXICAN BRANCH	Ankit Sharma	Ankit Sharma	
+19003543	OSHKOSH TRUCK CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19003563	AGCO PARTS DIVISION	Tuhin Ghosh	Tuhin Ghosh	
+19003570	ARVINMERITOR AUTOMOTIVE  INC.	Ankit Sharma	Ankit Sharma	
+19003570	ARVINMERITOR AUTOMOTIVE  INC.	Ankit Sharma	Ankit Sharma	
+19003575	PRECISION INTERNATIONAL AUTOMOTIVE	Ashique Ahmed	Ashique Ahmed	
+19003595	CHRYSLER MOTORS CORP.	Rima Paul	Rima Paul	
+19003600	DANA CORPORATION	Loveleen Komal	Loveleen Komal	
+19003606	DANA HOLDING COMPANY	Loveleen Komal	Loveleen Komal	
+19003608	DANA  CORPORATION	Loveleen Komal	Loveleen Komal	
+19003614	DEXTER AXLE	Ashique Ahmed	Ashique Ahmed	
+19003623	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19003626	FREUDENBERG-NOK G.P.	Ashique Ahmed	Ashique Ahmed	
+19003652	HYSTER YALE UK LIMITED	Subhadip Mukherjee	Subhadip Mukherjee	
+19003653	HYSTER YALE MATERIALS HANDLING INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19003660	P.A.I. INDUSTRIES  INC.	Ashique Ahmed	Ashique Ahmed	
+19003677	TRANSMISIONES Y EQUIPOS MECANICOS	Ashique Ahmed	Ashique Ahmed	
+19003686	AXLETECH INTERNATIONAL	Tuhin Ghosh	Tuhin Ghosh	
+19003688	GARDNER DENVER  INC.	Ashique Ahmed	Ashique Ahmed	
+19003689	STELLAR GROUP  INC.	Ankit Sharma	Ankit Sharma	
+19003708	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19003758	INTL TRUCK & ENGINE CORP	Subhadip Mukherjee	Subhadip Mukherjee	
+19003779	HYSTER YALE MATERIALS HANDLING INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19003790	NAVISTAR INTL. TRANSP. CORP	Tuhin Ghosh	Tuhin Ghosh	
+19003801	SKF USA INC.	Ankit Sharma	Ankit Sharma	
+19003840	MACK TRUCKS INC.	Loveleen Komal	Loveleen Komal	
+19003854	HDT VEHICLE COMPONENT SALES INC.	Tuhin Ghosh	Tuhin Ghosh	
+19003895	NTN-BOWER CORP	Ankit Sharma	Ankit Sharma	
+19003915	THE TIMKEN COMPANY	Rima Paul	Rima Paul	
+19003921	TWIN DISC INCORPORATED	Ankit Sharma	Ankit Sharma	
+19003928	PROGRESS RAIL INTERNATIONAL	Ankit Sharma	Ankit Sharma	
+19003931	VIKING PUMP INC	Tuhin Ghosh	Tuhin Ghosh	
+19003934	CUMMINS POWER GENERATION	Pousali Mukherjee	Sunandita	
+19003941	WHIRLPOOL COORPORATION	Ashique Ahmed	Ashique Ahmed	
+19003949	CATERPILLAR INC	Pousali Mukherjee	Sunandita	
+19003962	CATERPILLAR INC BRAZIL DEST:DT1128	Pousali Mukherjee	Sunandita	
+19003964	TRANSTAR INDUSTRIES INC	Tuhin Ghosh	Tuhin Ghosh	
+19003978	OSHKOSH TRUCK CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19003987	INTERNATIONAL TRADE WINDS	Ashique Ahmed	Ashique Ahmed	
+19004016	MAGNA DRIVETRAIN OF AMERICA  INC. /	Loveleen Komal	Loveleen Komal	
+19004019	PARKER-SEAL AFTERMARKET PRODUCTS	Ashique Ahmed	Ashique Ahmed	
+19004029	CATERPILLAR PAVING PRODUCTS	Pousali Mukherjee	Sunandita	
+19004031	TECNOLOGIA MODIFICADA  SA DE CV	Subhadip Mukherjee	Subhadip Mukherjee	
+19004037	PARKER HANNIFIN CORPORATION	Ashique Ahmed	Ashique Ahmed	
+19004038	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19004046	GENERAL FASTENERS COMPANY	Ashique Ahmed	Ashique Ahmed	
+19004047	ALLISON TRANSMISSION BUSINESS PROCE	Tuhin Ghosh	Tuhin Ghosh	
+19004050	ARVINMERITOR AUTOMOTIVE  INC.	Ankit Sharma	Ankit Sharma	
+19004050	ARVINMERITOR AUTOMOTIVE  INC.	Ankit Sharma	Ankit Sharma	
+19004052	FORD PARTS & SERVICE OPERATION	Sayantani Biswas	Saloni	
+19004053	INTERSTATE-MCBEE  LLC	Ashique Ahmed	Ashique Ahmed	
+19004071	SOLAR TURBINES INCORPORATED /	Tuhin Ghosh	Tuhin Ghosh	
+19004073	MCNEILUS COMPANIES	Subhadip Mukherjee	Subhadip Mukherjee	
+19004076	ROLLS-ROYCE SOLUTIONS AMERICA INC	Loveleen Komal	Loveleen Komal	
+19004078	NAVISTAR MEXICO	Tuhin Ghosh	Tuhin Ghosh	
+19004081	EATON LTDA	Subhadip Mukherjee	Subhadip Mukherjee	
+19004083	FORD MOTOR CO.	Sayantani Biswas	Saloni	
+19004091	CATERPILLAR (CHINA) MACHINERY	Pousali Mukherjee	Sunandita	
+19004098	BORG WARNER	Subhadip Mukherjee	Subhadip Mukherjee	
+19004109	CURRIE ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19004116	DETROIT DIESEL CORPORATION	Moumita Dey	Moumita Dey	
+19004124	GM SERVICE PARTS OPERATION	Rikshit Ghosh	Sayan	
+19004125	CATERPILLAR INC	Pousali Mukherjee	Sunandita	
+19004134	CATERPILLAR REMANUFACTURING	Pousali Mukherjee	Sunandita	
+19004136	ARVINMERITOR  XMAL	Ankit Sharma	Ankit Sharma	
+19004136	ARVINMERITOR  XMAL	Ankit Sharma	Ankit Sharma	
+19004139	TELAMON CORPORATION	Ashique Ahmed	Ashique Ahmed	
+19004142	GREEN INDUSTRIAL SUPPLY  INC	Tuhin Ghosh	Tuhin Ghosh	
+19004143	LINAMAR AUTOMOTIVE SYSTEMS	Sayantani Biswas	Saloni	
+19004151	PIERCE MANUFACTURING INC	Ankit Sharma	Ankit Sharma	
+19004158	DEXTER AXLE	Ashique Ahmed	Ashique Ahmed	
+19004162	DANA LIGHT AXLE MANUFACTURING	Loveleen Komal	Loveleen Komal	
+19004163	DANA GLOBAL PRODUCTS	Loveleen Komal	Loveleen Komal	
+19004166	ESP INTERNATIONAL	Tuhin Ghosh	Tuhin Ghosh	
+19004168	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19004173	PACCAR PARTS DIVISION	Ashique Ahmed	Ashique Ahmed	
+19004174	FCA US LLC	Rima Paul	Rima Paul	
+19004178	DEXTER AXLE	Ashique Ahmed	Ashique Ahmed	
+19004191	NISSAN MEXICANA	Rima Paul	Rima Paul	
+19004244	CATERPILLAR INC. MOSSVILLE	Pousali Mukherjee	Sunandita	
+19004274	GM FLINT PC	Rikshit Ghosh	Sayan	
+19004295	FORD FIELD ACCOUNTING	Sayantani Biswas	Saloni	
+19004308	AER MFG.  INC	Tuhin Ghosh	Tuhin Ghosh	
+19004325	NISSAN MEXICANA	Rima Paul	Rima Paul	
+19004326	BMW AG	Tuhin Ghosh	Tuhin Ghosh	
+19004331	TWIN DISC INTERNATIONAL  SA	Ankit Sharma	Ankit Sharma	
+19004337	FORD MOTOR  COMPANY LTD	Sayantani Biswas	Saloni	
+19004348	EATON CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19004350	HOLLINGSWORTH LOGISTICS	Ashique Ahmed	Ashique Ahmed	
+19004355	HANS & GRACE PARTNERS CO LTD	Loveleen Komal	Loveleen Komal	
+19004370	Hollingsworth Logistics	Ashique Ahmed	Ashique Ahmed	
+19004377	BOCAR LERMA	Ashique Ahmed	Ashique Ahmed	
+19004377	BOCAR LERMA	Ashique Ahmed	Ashique Ahmed	
+19004380	FCA US LLC	Rima Paul	Rima Paul	
+19004380	FCA US LLC	Rima Paul	Rima Paul	
+19004381	FCA US LLC	Rima Paul	Rima Paul	
+19004382	STELLANTIS MEXICO	Rima Paul	Rima Paul	
+19004389	PUREM NOVI INC	Tuhin Ghosh	Tuhin Ghosh	
+19004390	FAURECIA  LLC  (DEXTER)	Ashique Ahmed	Ashique Ahmed	
+19004391	FAURECIA LLC	Ashique Ahmed	Ashique Ahmed	
+19004396	FORD MOTOR CO LTD	Sayantani Biswas	Saloni	
+19004400	FORD MOTOR COMPANY  LIMITED	Sayantani Biswas	Saloni	
+19004410	GENERAL MOTORS DE MEXICO	Rikshit Ghosh	Sayan	
+19004426	MAGNA POWERTRAIN DE MEXICO	Loveleen Komal	Loveleen Komal	
+19004428	NISSAN MEXICANA	Rima Paul	Rima Paul	
+19004451	ATC DRIVETRAIN	Subhadip Mukherjee	Subhadip Mukherjee	
+19004452	CUMMINS INC.	Pousali Mukherjee	Sunandita	
+19004456	FORD COMPONENTS SALES LLC	Sayantani Biswas	Saloni	
+19004457	FORD MOTOR COMPANY (U.S.)	Sayantani Biswas	Saloni	
+19004458	FORD MOTOR COMPANY FCSD	Sayantani Biswas	Saloni	
+19004460	GENERAL MOTORS DE MEXICO	Rikshit Ghosh	Sayan	
+19004461	GM SERVICE PARTS OPERATIONS	Rikshit Ghosh	Sayan	
+19004464	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19004467	NISSAN-SMYRNA	Rima Paul	Rima Paul	
+19004478	MELLING AUTOMOTIVE PRODUCTS	Ashique Ahmed	Ashique Ahmed	
+19004479	GUANGDONG HONGTU TECHNOLOGY	Subhadip Mukherjee	Subhadip Mukherjee	
+19004484	General Motors LLC	Rikshit Ghosh	Sayan	
+19004484	General Motors LLC	Rikshit Ghosh	Sayan	
+19004491	MERCEDES BENZ U.S. INTERNATIONAL  I	Loveleen Komal	Loveleen Komal	
+19004495	CUMMINS INC	Pousali Mukherjee	Sunandita	
+19004497	NISSAN PARTS RE-DISTRIBUTION CENTER	Rima Paul	Rima Paul	
+19004501	FORD ESPANA SL	Sayantani Biswas	Saloni	
+19004501	FORD ESPANA SL	Sayantani Biswas	Saloni	
+19004506	AER MFG.  INC	Tuhin Ghosh	Tuhin Ghosh	
+19004507	JAGUAR LAND ROVER LIMITED	Ashique Ahmed	Ashique Ahmed	
+19004522	HWASUNG ENGINEERING CO LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19004527	BLUE DIAMOND TRUCK	Subhadip Mukherjee	Subhadip Mukherjee	
+19004533	WHATEVER IT TAKES TRANSMISSION	Ankit Sharma	Ankit Sharma	
+19004539	PERKINS ENGINES CO LIMITED	Pousali Mukherjee	Sunandita	
+19004541	UD TRUCKS CORPORATION	Loveleen Komal	Loveleen Komal	
+19004555	STELLANTIS MEXICO	Rima Paul	Rima Paul	
+19004563	SANDVIK LOGISTICS	Ankit Sharma	Ankit Sharma	
+19004569	RANGER BEARINGS	Ankit Sharma	Ankit Sharma	
+19004578	BAXY ENGINEERING LIMITED	Subhadip Mukherjee	Subhadip Mukherjee	
+19004600	PGI MFG LLC	Ashique Ahmed	Ashique Ahmed	
+19004606	DIVERSIFIED MACHINE INC DIP	Tuhin Ghosh	Tuhin Ghosh	
+19004609	TSM CORPORATION	Moumita Dey	Moumita Dey	
+19004609	TSM CORPORATION	Moumita Dey	Moumita Dey	
+19004609	TSM CORPORATION	Moumita Dey	Moumita Dey	
+19004611	TOYOTA MOTOR SALES USA INC	Moumita Dey	Moumita Dey	
+19004613	PURVIS INDUSTRIES	Tuhin Ghosh	Tuhin Ghosh	
+19004621	ANDERTON MACHINING, LLC	Subhadip Mukherjee	Subhadip Mukherjee	
+19004641	OPTIMAS OE SOLUTIONS LLC	Tuhin Ghosh	Tuhin Ghosh	
+19004641	OPTIMAS OE SOLUTIONS LLC	Tuhin Ghosh	Tuhin Ghosh	
+19004641	OPTIMAS OE SOLUTIONS LLC	Tuhin Ghosh	Tuhin Ghosh	
+19004642	BORGWARNER PDS IRAPUATO	Subhadip Mukherjee	Subhadip Mukherjee	
+19004643	SISTEMAS AUTOMOTRICES DE MEXICO	Rima Paul	Rima Paul	
+19004653	ZF DO BRASIL LTDA	Ashique Ahmed	Ashique Ahmed	
+19004667	HYUNDAI WIA MEXICO	Ashique Ahmed	Ashique Ahmed	
+19004668	ENERFLEX LTD	Loveleen Komal	Loveleen Komal	
+19004694	POWERCOR MANUFACTURING	Tuhin Ghosh	Tuhin Ghosh	
+19004696	Husqvarna Zenoah Changzhou Machiner	Moumita Dey	Moumita Dey	
+19004697	ACCURCAST INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19004698	RIDEWELL SUSPENSIONS	Subhadip Mukherjee	Subhadip Mukherjee	
+19004708	CAPITAL CORE INC	Moumita Dey	Moumita Dey	
+19004710	GENERAL MOTORS INDONESIA	Rikshit Ghosh	Sayan	
+19004725	HENDRICKSON AUXILLARY AXLE SYSTEMS	Subhadip Mukherjee	Subhadip Mukherjee	
+19004727	HD CONSTRUCTION EQUIPMENT CO LTD	Ashique Ahmed	Ashique Ahmed	
+19004743	FORD OF EUROPE INS	Sayantani Biswas	Saloni	
+19004755	HENDRICKSON	Subhadip Mukherjee	Subhadip Mukherjee	
+19004771	EVERGREEN PACKAGING EQUIPMENT	Subhadip Mukherjee	Subhadip Mukherjee	
+19004773	DR MOBILITY	Subhadip Mukherjee	Subhadip Mukherjee	
+19004775	KEM KREST	Tuhin Ghosh	Tuhin Ghosh	
+19004792	RENAULT TRUCKS	Loveleen Komal	Loveleen Komal	
+19004798	FCSD EUROPE	Sayantani Biswas	Saloni	
+19004820	CP CARRILLO INC	Tuhin Ghosh	Tuhin Ghosh	
+19004821	MERRIT TRAILERS	Ankit Sharma	Ankit Sharma	
+19004822	CATERPILLAR INC	Pousali Mukherjee	Sunandita	
+19004824	HII MISSION TECHNOLOGIES	Subhadip Mukherjee	Subhadip Mukherjee	
+19004825	MERIDIAN LIGHTWEIGHT TECHNOLOGI	Ankit Sharma	Ankit Sharma	
+19004829	HANJOO METAL CO LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19004838	INDUSTRIAL HORSEPOWER	Tuhin Ghosh	Tuhin Ghosh	
+19004840	KRAFT POWER	Tuhin Ghosh	Tuhin Ghosh	
+19004846	TRANSTAR INDUSTRIES	Tuhin Ghosh	Tuhin Ghosh	
+19004848	KEM KREST CO TELAMON	Tuhin Ghosh	Tuhin Ghosh	
+19004868	BATESVILLE TOOL & DIE INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19004949	HASTECH MANUFACTURING	Tuhin Ghosh	Tuhin Ghosh	
+19004950	CINCINNATI GEARING SYSTEMS	Tuhin Ghosh	Tuhin Ghosh	
+19004961	DANA WUXI TECHNOLOGY CO LTD	Loveleen Komal	Loveleen Komal	
+19004967	CONSOLIDATED METCO INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19004970	XIAN FC INTELLIGENCE TRANSMISSION	Pousali Mukherjee	Sunandita	
+19004972	YASUNAGA MEXICO SA DE CV	Moumita Dey	Moumita Dey	
+19004974	METALDYNE EUROPE	Ankit Sharma	Ankit Sharma	
+19004978	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19004984	FSX RECONDITIONING INC	Tuhin Ghosh	Tuhin Ghosh	
+19004988	VE COMMERCIAL VEHICLES LTD	Ankit Sharma	Ankit Sharma	
+19004989	HENDRICKSON TRUCK SUSPENSION	Subhadip Mukherjee	Subhadip Mukherjee	
+19005000	HART ACQUISITION COMPANY LLC	Tuhin Ghosh	Tuhin Ghosh	
+19005005	TECHNOCAST	Rima Paul	Rima Paul	
+19005010	MERITOR HEAVY VEHICLE SYSTEMS	Ankit Sharma	Ankit Sharma	
+19005017	DEEPAK INDUSTRIES LIMITED	Subhadip Mukherjee	Subhadip Mukherjee	
+19005020	GENERAL MOTORS COMPONENTS	Rikshit Ghosh	Sayan	
+19005027	KOHLER TRADING MEXICO	Ashique Ahmed	Ashique Ahmed	
+19005038	ELGIN INDUSTRIES INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19005041	FLORIDA ORDNANCE CORPORATION	Tuhin Ghosh	Tuhin Ghosh	
+19005044	INTERNATIONAL INDUSTRIA	Tuhin Ghosh	Tuhin Ghosh	
+19005049	MITSUBISHI HEAVY INDUSTRIES	Ankit Sharma	Ankit Sharma	
+19005050	SB INTERNATIONAL INC	Moumita Dey	Moumita Dey	
+19005053	INNIO WAUKESHA GAS ENGINES INC	Moumita Dey	Moumita Dey	
+19005066	RENAULT KOREA MOTORS LTD	Loveleen Komal	Loveleen Komal	
+19005067	STECKER MACHINE COMPANY	Ankit Sharma	Ankit Sharma	
+19005071	GUANGDONG HONGTU (NANTONG)	Subhadip Mukherjee	Subhadip Mukherjee	
+19005073	PRICOL LIMITED	Ankit Sharma	Ankit Sharma	
+19005074	GKN WHEELS AND STRUCTURES	Subhadip Mukherjee	Subhadip Mukherjee	
+19005076	GENERAL MOTORS LLC	Rikshit Ghosh	Sayan	
+19005096	FORD MOTOR CO BRASIL LTDA	Sayantani Biswas	Saloni	
+19005107	LINAMAR LINERGY	Sayantani Biswas	Saloni	
+19005112	BBI SPARTA MAIN	Tuhin Ghosh	Tuhin Ghosh	
+19005112	BBI SPARTA MAIN	Tuhin Ghosh	Tuhin Ghosh	
+19005118	NISSAN MEXICANA	Rima Paul	Rima Paul	
+19005122	GENERAL MOTORS DE ARGENTINA SRL	Rikshit Ghosh	Sayan	
+19005132	MOBIS ALABAMA LLC	Ankit Sharma	Ankit Sharma	
+19005132	MOBIS ALABAMA LLC	Ankit Sharma	Ankit Sharma	
+19005134	MAHINDRA & MAHINDRA LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19005134	MAHINDRA & MAHINDRA LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19005140	GENERAL MOTORS LLC CUSTOMER CARE	Rikshit Ghosh	Sayan	
+19005140	GENERAL MOTORS LLC CUSTOMER CARE	Rikshit Ghosh	Sayan	
+19005140	GENERAL MOTORS LLC CUSTOMER CARE	Rikshit Ghosh	Sayan	
+19005155	PT MULTI PRIMA SEJAHTERA Tbk	Subhadip Mukherjee	Subhadip Mukherjee	
+19005157	HYUNDAI WIA MEXICO S DE RL DE CV	Ashique Ahmed	Ashique Ahmed	
+19005168	INNIO WAUKESHA CANADA CORPORATION	Moumita Dey	Moumita Dey	
+19005168	INNIO WAUKESHA CANADA CORPORATION	Moumita Dey	Moumita Dey	
+19005168	INNIO WAUKESHA CANADA CORPORATION	Moumita Dey	Moumita Dey	
+19005175	GM KOREA COMPANY	Rikshit Ghosh	Sayan	
+19005183	FORD MOTOR COMPANY OF CANADA	Sayantani Biswas	Saloni	
+19005183	FORD MOTOR COMPANY OF CANADA	Sayantani Biswas	Saloni	
+19005283	Mack Trucks Inc.	Loveleen Komal	Loveleen Komal	
+19005283	Mack Trucks Inc.	Loveleen Komal	Loveleen Komal	
+19005293	GENERAL MOTORS OF CANADA	Rikshit Ghosh	Sayan	
+19005329	DEUTZ AKTIENGESELLCHAFT	Ashique Ahmed	Ashique Ahmed	
+19005589	DEUTZ SPAIN S.A.	Ashique Ahmed	Ashique Ahmed	
+19005685	AUTO TRANSTECH INC	Tuhin Ghosh	Tuhin Ghosh	
+19005703	HANON SYSTEMS EFP CANADA LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19005708	MARSHALL ENGINES	Tuhin Ghosh	Tuhin Ghosh	
+19005709	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19005709	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19005794	Ford Otosan A S	Sayantani Biswas	Saloni	
+19005815	CHONGQING JAITAI PRECISION	Subhadip Mukherjee	Subhadip Mukherjee	
+19005828	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19008402	PERKINS ENGINES CO LIMITED	Pousali Mukherjee	Sunandita	
+19008633	CATERPILLAR MEXICO,S.A. de C.V.	Pousali Mukherjee	Sunandita	
+19008644	SANSERA ENGINEERING PVT LTD	Ankit Sharma	Ankit Sharma	
+19008679	ERIKS SEALING AND POLYMER	Tuhin Ghosh	Tuhin Ghosh	
+19008684	NTN EUROPE	Ankit Sharma	Ankit Sharma	
+19008687	MARVAL S.P.A.	Subhadip Mukherjee	Subhadip Mukherjee	
+19008695	FORD MOTOR COMPANY - HPFLA	Sayantani Biswas	Saloni	
+19008703	PROLEC GE USA LLC	Ankit Sharma	Ankit Sharma	
+19008704	WASCO (AUSTRALIA) PTY LTD	Moumita Dey	Moumita Dey	
+19008708	VALMEC SERVICES PTY LTD	Ankit Sharma	Ankit Sharma	
+19008716	BRIGGS & STRATTON LLC	Moumita Dey	Moumita Dey	
+19008716	BRIGGS & STRATTON LLC	Moumita Dey	Moumita Dey	
+19008716	BRIGGS & STRATTON LLC	Moumita Dey	Moumita Dey	
+19008716	BRIGGS & STRATTON LLC	Moumita Dey	Moumita Dey	
+19008716	BRIGGS & STRATTON LLC	Moumita Dey	Moumita Dey	
+19008720	B & J TECH	Tuhin Ghosh	Tuhin Ghosh	
+19008721	MARELLI AUTOMOTIVE LIGHTING	Moumita Dey	Moumita Dey	
+19008978	PERKINS INDIA PRIVATE LTD	Pousali Mukherjee	Sunandita	
+19008978	PERKINS INDIA PRIVATE LTD	Pousali Mukherjee	Sunandita	
+19008978	PERKINS INDIA PRIVATE LTD	Pousali Mukherjee	Sunandita	
+19008978	PERKINS INDIA PRIVATE LTD	Pousali Mukherjee	Sunandita	
+19008978	PERKINS INDIA PRIVATE LTD	Pousali Mukherjee	Sunandita	
+19009014	COOPER MACHINERY SERVICES	Subhadip Mukherjee	Subhadip Mukherjee	
+19009025	ADVANCE DIE CAST LLC	Ashique Ahmed	Ashique Ahmed	
+19009039	VALEO KAPEC NORTH AMERICA INC	Rima Paul	Rima Paul	
+19009049	R W BECKETT CORPORATION	Loveleen Komal	Loveleen Komal	
+19009090	SULZER TURBO SERVICES NEW ORLEANS	Loveleen Komal	Loveleen Komal	
+19009091	ABOVE & BEYOND COMPRESSION INC	Loveleen Komal	Loveleen Komal	
+19009108	VGV S.R.L.	Moumita Dey	Moumita Dey	
+19009119	KSUS INTERNATIONAL LLCK	Subhadip Mukherjee	Subhadip Mukherjee	
+19009307	CIE CELAYA	Ashique Ahmed	Ashique Ahmed	
+19009314	WIPRO ENTERPRISES (P) LTD	Ashique Ahmed	Ashique Ahmed	
+19009323	GMPT OEM SALES & ENGINE DRESS	Rikshit Ghosh	Sayan	
+19009329	NEMAK MEXICO	Moumita Dey	Moumita Dey	
+19009331	GPC ASIA PACIFIC PTY LTD	Tuhin Ghosh	Tuhin Ghosh	
+19009336	HUSQVARNA DO BRASIL LTDA	Moumita Dey	Moumita Dey	
+19009340	HUSQVARNA CONSTRUCTION PRODUCTS	Moumita Dey	Moumita Dey	
+19009355	NIGNBO SPEY TECHNOLOGIES CO LTD	Ankit Sharma	Ankit Sharma	
+19009361	HUSQVARNA AB	Moumita Dey	Moumita Dey	
+19009362	WABTEC CORPORATION	Ankit Sharma	Ankit Sharma	
+19009363	TRANE TECHNOLOGIES	Ashique Ahmed	Ashique Ahmed	
+19009364	GENERAL MOTORS OVERSEAS	Rikshit Ghosh	Sayan	
+19009389	MODERN ENGINEERING SOLUTIONS	Ankit Sharma	Ankit Sharma	
+19009399	GIBSON ACCUMULATOR LLC	Tuhin Ghosh	Tuhin Ghosh	
+19009411	MEXALLOYS	Ashique Ahmed	Ashique Ahmed	
+19009425	STELLANTIS MEXICO	Rima Paul	Rima Paul	
+19009437	ALPHA PRECISION GROUP	Subhadip Mukherjee	Subhadip Mukherjee	
+19009438	GEN MAR SOLUTIONS LLC	Tuhin Ghosh	Tuhin Ghosh	
+19009442	MAGNA PT POWERTRAIN (JIANGXI) CO LT	Loveleen Komal	Loveleen Komal	
+19009443	BOCAR GROUP	Ashique Ahmed	Ashique Ahmed	
+19009462	G W LISK COMPANY	Tuhin Ghosh	Tuhin Ghosh	
+19009465	AHRESTY MEXICANA	Tuhin Ghosh	Tuhin Ghosh	
+19009473	STECKER MACHINE CO INC	Ankit Sharma	Ankit Sharma	
+19009474	VOLVO CAR USA LLC	Loveleen Komal	Loveleen Komal	
+19009495	AAM GERMANY GmbH	Moumita Dey	Moumita Dey	
+19009496	DAIMLER TRUCK NORTH AMERCIA LLC	Moumita Dey	Moumita Dey	
+19009496	DAIMLER TRUCK NORTH AMERCIA LLC	Moumita Dey	Moumita Dey	
+19009496	DAIMLER TRUCK NORTH AMERCIA LLC	Moumita Dey	Moumita Dey	
+19009496	DAIMLER TRUCK NORTH AMERCIA LLC	Moumita Dey	Moumita Dey	
+19009496	DAIMLER TRUCK NORTH AMERCIA LLC	Moumita Dey	Moumita Dey	
+19009497	FORD MOTOR CO LTD GN06A	Sayantani Biswas	Saloni	
+19009499	CATERPILLAR INDIA PRIVATE LIMITED	Pousali Mukherjee	Sunandita	
+19009499	CATERPILLAR INDIA PRIVATE LIMITED	Pousali Mukherjee	Sunandita	
+19009507	MESTEK INDIA	Ankit Sharma	Ankit Sharma	
+19009513	INNOVATIVE MACHINING LLC	Tuhin Ghosh	Tuhin Ghosh	
+19009516	INDUSTRIAL TECHNOLOGIES AND SERVICE	Tuhin Ghosh	Tuhin Ghosh	
+19009526	SUNDARAM CLAYTON LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19009536	TRANE TECHNOLOGIES LATIN AMERICA BV	Ashique Ahmed	Ashique Ahmed	
+19009541	GKN SINTER METALS LLC	Subhadip Mukherjee	Subhadip Mukherjee	
+19009552	PT SCHAEFFLER SOLUTIONS INDONESIA	Subhadip Mukherjee	Subhadip Mukherjee	
+19009553	HENDRICKSON DISTRIBUTION	Subhadip Mukherjee	Subhadip Mukherjee	
+19009555	TESLA INC	Ashique Ahmed	Ashique Ahmed	
+19009575	PERKINS ENGINES COMPANY LTD	Pousali Mukherjee	Sunandita	
+19009581	GARDNER DENVER INC	Ashique Ahmed	Ashique Ahmed	
+19009585	FLUID TRANSFER TECHNOLOGY INC	Tuhin Ghosh	Tuhin Ghosh	
+19009589	CUMMINS INC	Pousali Mukherjee	Sunandita	
+19009590	GENERAL MOTORS LLC	Rikshit Ghosh	Sayan	
+19009590	GENERAL MOTORS LLC	Rikshit Ghosh	Sayan	
+19009592	GENERAL MOTORS LLC BAY CITY	Rikshit Ghosh	Sayan	
+19009592	GENERAL MOTORS LLC BAY CITY	Rikshit Ghosh	Sayan	
+19009593	DMAX BROOKVILLE	Rikshit Ghosh	Sayan	
+19009601	FALCON MANUFACTURING LLC	Tuhin Ghosh	Tuhin Ghosh	
+19009603	GHATGE PATIL INDUSTRIES LTD.	Moumita Dey	Moumita Dey	
+19009605	HYDRABLAST TECHNOLOGIES INC	Tuhin Ghosh	Tuhin Ghosh	
+19009609	DEXTER AXLE P04	Ashique Ahmed	Ashique Ahmed	
+19009614	FEDERAL MOGUL POWERTRAIN	Somenath Saha	Somenath Saha	
+19009617	JOHN DEERE MEXICO SARL	Loveleen Komal	Loveleen Komal	
+19009621	HEMA ENDUSTRI AS	Ashique Ahmed	Ashique Ahmed	
+19009623	TEMPEST AERO GROUP	Moumita Dey	Moumita Dey	
+19009637	CUMMINS BRASIL LTDA	Pousali Mukherjee	Sunandita	
+19009638	CUMMINS LTD (DAR)	Pousali Mukherjee	Sunandita	
+19009648	CRAFTSMAN AUTOMATION LIMITED	Ashique Ahmed	Ashique Ahmed	
+19009649	RENAULT MEXICO SA DE CV	Loveleen Komal	Loveleen Komal	
+19009653	SCHAEFFLER MANUFACTURING THAILAND C	Ankit Sharma	Ankit Sharma	
+19009656	ITOCHU INTERNATIONAL INC	Ashique Ahmed	Ashique Ahmed	
+19009656	ITOCHU INTERNATIONAL INC	Ashique Ahmed	Ashique Ahmed	
+19009657	YOKOHAMA TWS NORTH AMERICA INC	Ankit Sharma	Ankit Sharma	
+19009658	ITOCHU INTERNATIONAL INC	Ashique Ahmed	Ashique Ahmed	
+19009676	PERKINS INDIA PRIVATE LIMITED	Pousali Mukherjee	Sunandita	
+19009676	PERKINS INDIA PRIVATE LIMITED	Pousali Mukherjee	Sunandita	
+19009679	UAV ENGINES LIMITED	Subhadip Mukherjee	Subhadip Mukherjee	
+19009680	PHOENIX ASSEMBLY LLC	Ashique Ahmed	Ashique Ahmed	
+19009680	PHOENIX ASSEMBLY LLC	Ashique Ahmed	Ashique Ahmed	
+19009680	PHOENIX ASSEMBLY LLC	Ashique Ahmed	Ashique Ahmed	
+19009681	JBE INC	Moumita Dey	Moumita Dey	
+19009682	FAIRFIELD MANUFACTURING COMPANY INC	Ankit Sharma	Ankit Sharma	
+19009686	CATERPILLAR INDIA PRIVATE LIMITED	Pousali Mukherjee	Sunandita	
+19009697	MERITOR INDUSTRIAL PRODUCTS LLC	Ankit Sharma	Ankit Sharma	
+19009701	PHOENIX ASSEMBLY LLC	Ashique Ahmed	Ashique Ahmed	
+19009701	PHOENIX ASSEMBLY LLC	Ashique Ahmed	Ashique Ahmed	
+19009721	ANCHOR HARVEY	Subhadip Mukherjee	Subhadip Mukherjee	
+19009723	FORD FIELD ACCOUNTING DEPARTMENT	Sayantani Biswas	Saloni	
+19009723	FORD FIELD ACCOUNTING DEPARTMENT	Sayantani Biswas	Saloni	
+19009728	CUMMINS INC	Pousali Mukherjee	Sunandita	
+19000000	FREUDENBERG NOK GEN P	Ashique Ahmed	Ashique Ahmed	
+19000000	FREUDENBERG NOK GEN P	Ashique Ahmed	Ashique Ahmed	
+19000006	JASPER ENGINE EXCHANGE	Tuhin Ghosh	Tuhin Ghosh	
+19000009	MOTION IND SOUTH INC	Ankit Sharma	Ankit Sharma	
+19000010	ARROW SPECIALTY	Subhadip Mukherjee	Subhadip Mukherjee	
+19000011	A E R MANUFACTURING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000011	A E R MANUFACTURING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000011	A E R MANUFACTURING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000011	A E R MANUFACTURING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000011	A E R MANUFACTURING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000011	A E R MANUFACTURING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000011	A E R MANUFACTURING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000017	GARDNER DENVER	Ashique Ahmed	Ashique Ahmed	
+19000022	OSHKOSH TRUCK CORP	Subhadip Mukherjee	Subhadip Mukherjee	
+19000044	MCNEILUS MANUFACTURING IN	Subhadip Mukherjee	Subhadip Mukherjee	
+19000024	TWIN DISC INC	Ankit Sharma	Ankit Sharma	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000026	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000081	CUMMINS ROCKY MOUNTAIN	Pousali Mukherjee	Sunandita	
+19000081	CUMMINS ROCKY MOUNTAIN	Pousali Mukherjee	Sunandita	
+19000081	CUMMINS ROCKY MOUNTAIN	Pousali Mukherjee	Sunandita	
+19000081	CUMMINS ROCKY MOUNTAIN	Pousali Mukherjee	Sunandita	
+19000168	DIESEL RECON - EL PASO	Pousali Mukherjee	Sunandita	
+19000168	DIESEL RECON - EL PASO	Pousali Mukherjee	Sunandita	
+19000374	CUMMINS ENGINE CO  INC	Pousali Mukherjee	Sunandita	
+19000374	CUMMINS ENGINE CO  INC	Pousali Mukherjee	Sunandita	
+19000374	CUMMINS ENGINE CO  INC	Pousali Mukherjee	Sunandita	
+19000374	CUMMINS ENGINE CO  INC	Pousali Mukherjee	Sunandita	
+19000374	CUMMINS ENGINE CO  INC	Pousali Mukherjee	Sunandita	
+19000375	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000375	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000376	CUMMINS INC	Pousali Mukherjee	Sunandita	
+19000376	CUMMINS INC	Pousali Mukherjee	Sunandita	
+19000376	CUMMINS INC	Pousali Mukherjee	Sunandita	
+19000376	CUMMINS INC	Pousali Mukherjee	Sunandita	
+19000376	CUMMINS INC	Pousali Mukherjee	Sunandita	
+19000377	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000377	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19000396	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19001677	CUMMINS BRAZIL LTDA	Pousali Mukherjee	Sunandita	
+19001677	CUMMINS BRAZIL LTDA	Pousali Mukherjee	Sunandita	
+19001677	CUMMINS BRAZIL LTDA	Pousali Mukherjee	Sunandita	
+19001677	CUMMINS BRAZIL LTDA	Pousali Mukherjee	Sunandita	
+19001677	CUMMINS BRAZIL LTDA	Pousali Mukherjee	Sunandita	
+19001677	CUMMINS BRAZIL LTDA	Pousali Mukherjee	Sunandita	
+19001714	CUMMINS FUEL SYSTEM (WUHA	Pousali Mukherjee	Sunandita	
+19001778	CUMMINS ENGINE DAVENTRY	Pousali Mukherjee	Sunandita	
+19001778	CUMMINS ENGINE DAVENTRY	Pousali Mukherjee	Sunandita	
+19001778	CUMMINS ENGINE DAVENTRY	Pousali Mukherjee	Sunandita	
+19001778	CUMMINS ENGINE DAVENTRY	Pousali Mukherjee	Sunandita	
+19001778	CUMMINS ENGINE DAVENTRY	Pousali Mukherjee	Sunandita	
+19001778	CUMMINS ENGINE DAVENTRY	Pousali Mukherjee	Sunandita	
+19001778	CUMMINS ENGINE DAVENTRY	Pousali Mukherjee	Sunandita	
+19001778	CUMMINS ENGINE DAVENTRY	Pousali Mukherjee	Sunandita	
+19001779	CUMMINS ENGINE DARLINGTON	Pousali Mukherjee	Sunandita	
+19001779	CUMMINS ENGINE DARLINGTON	Pousali Mukherjee	Sunandita	
+19001779	CUMMINS ENGINE DARLINGTON	Pousali Mukherjee	Sunandita	
+19001779	CUMMINS ENGINE DARLINGTON	Pousali Mukherjee	Sunandita	
+19001779	CUMMINS ENGINE DARLINGTON	Pousali Mukherjee	Sunandita	
+19001779	CUMMINS ENGINE DARLINGTON	Pousali Mukherjee	Sunandita	
+19001863	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19001863	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19001868	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19001868	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19001868	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19001868	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19001868	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19001868	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19000067	MERITOR INC	Ankit Sharma	Ankit Sharma	
+19000087	MERITOR INC	Ankit Sharma	Ankit Sharma	
+19000494	MERITOR INC	Ankit Sharma	Ankit Sharma	
+19001614	MERITOR INC   FRANKFORT	Ankit Sharma	Ankit Sharma	
+19000050	DETROIT DIESEL CORP	Moumita Dey	Moumita Dey	
+19000051	OKLAHOMA TRANSMISSION	Moumita Dey	Moumita Dey	
+19000059	KOHLER CO	Ashique Ahmed	Ashique Ahmed	
+19000059	KOHLER CO	Ashique Ahmed	Ashique Ahmed	
+19000061	NTN ENTERPRISES INC	Ankit Sharma	Ankit Sharma	
+19000062	PAI AUTOMOTIVE	Ashique Ahmed	Ashique Ahmed	
+19000062	PAI AUTOMOTIVE	Ashique Ahmed	Ashique Ahmed	
+19000064	TIMKEN CO *THE	Rima Paul	Rima Paul	
+19000069	TIMKEN CO *THE	Rima Paul	Rima Paul	
+19000075	FEDERAL MOGUL OE	Somenath Saha	Somenath Saha	
+19000075	FEDERAL MOGUL OE	Somenath Saha	Somenath Saha	
+19000078	COLUMBIA GEAR CORP	Tuhin Ghosh	Tuhin Ghosh	
+19000078	COLUMBIA GEAR CORP	Tuhin Ghosh	Tuhin Ghosh	
+19000086	PACCAR	Ashique Ahmed	Ashique Ahmed	
+19000088	SPRINGFIELD REMANUFACTURI	Moumita Dey	Moumita Dey	
+19000088	SPRINGFIELD REMANUFACTURI	Moumita Dey	Moumita Dey	
+19000088	SPRINGFIELD REMANUFACTURI	Moumita Dey	Moumita Dey	
+19000088	SPRINGFIELD REMANUFACTURI	Moumita Dey	Moumita Dey	
+19000012	AUTOCRAFT INDUSTRIES	Subhadip Mukherjee	Subhadip Mukherjee	
+19000012	AUTOCRAFT INDUSTRIES	Subhadip Mukherjee	Subhadip Mukherjee	
+19000012	AUTOCRAFT INDUSTRIES	Subhadip Mukherjee	Subhadip Mukherjee	
+19000091	ATC DRIVETRAIN INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000091	ATC DRIVETRAIN INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000091	ATC DRIVETRAIN INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000060	MERCURY MARINE 14990	Ankit Sharma	Ankit Sharma	
+19000871	MERCURY MARINE	Ankit Sharma	Ankit Sharma	
+19000871	MERCURY MARINE	Ankit Sharma	Ankit Sharma	
+19000892	MERCURY MARINE 60779	Ankit Sharma	Ankit Sharma	
+19000106	INTERSTATE MCBEE LLC	Ashique Ahmed	Ashique Ahmed	
+19000106	INTERSTATE MCBEE LLC	Ashique Ahmed	Ashique Ahmed	
+19000110	HY CAPACITY INC	Tuhin Ghosh	Tuhin Ghosh	
+19000020	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19000027	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19000027	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19000027	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19000114	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19000039	FORD MOTOR CO *2003	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000121	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000383	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000384	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000384	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000384	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000384	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000385	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000385	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000386	FORD MOTOR CO STERLING	Sayantani Biswas	Saloni	
+19000387	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19000387	FORD MOTOR CO	Sayantani Biswas	Saloni	
+19001228	FORD	Sayantani Biswas	Saloni	
+19001228	FORD	Sayantani Biswas	Saloni	
+19001870	FORD MOTOR COMPANY S A DE	Sayantani Biswas	Saloni	
+19001870	FORD MOTOR COMPANY S A DE	Sayantani Biswas	Saloni	
+19001870	FORD MOTOR COMPANY S A DE	Sayantani Biswas	Saloni	
+19000028	DEERE & CO DUBUQUE WORKS	Loveleen Komal	Loveleen Komal	
+19000033	DEERE & CO   HARVESTER	Loveleen Komal	Loveleen Komal	
+19000056	DEERE & CO WORLDWIDE LOG	Loveleen Komal	Loveleen Komal	
+19000056	DEERE & CO WORLDWIDE LOG	Loveleen Komal	Loveleen Komal	
+19000056	DEERE & CO WORLDWIDE LOG	Loveleen Komal	Loveleen Komal	
+19000056	DEERE & CO WORLDWIDE LOG	Loveleen Komal	Loveleen Komal	
+19000056	DEERE & CO WORLDWIDE LOG	Loveleen Komal	Loveleen Komal	
+19000056	DEERE & CO WORLDWIDE LOG	Loveleen Komal	Loveleen Komal	
+19000082	DEERE & CO WATERLOO WORKS	Loveleen Komal	Loveleen Komal	
+19000083	DEERE & CO ENGINE WORKS	Loveleen Komal	Loveleen Komal	
+19000083	DEERE & CO ENGINE WORKS	Loveleen Komal	Loveleen Komal	
+19000083	DEERE & CO ENGINE WORKS	Loveleen Komal	Loveleen Komal	
+19000083	DEERE & CO ENGINE WORKS	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000122	DEERE & CO	Loveleen Komal	Loveleen Komal	
+19000212	JOHN DEERE REMAN-SPRINGFD	Loveleen Komal	Loveleen Komal	
+19000212	JOHN DEERE REMAN-SPRINGFD	Loveleen Komal	Loveleen Komal	
+19000212	JOHN DEERE REMAN-SPRINGFD	Loveleen Komal	Loveleen Komal	
+19000212	JOHN DEERE REMAN-SPRINGFD	Loveleen Komal	Loveleen Komal	
+19000123	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000123	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000123	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000389	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000390	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000390	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000391	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000392	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000392	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000392	NAVISTAR INC	Tuhin Ghosh	Tuhin Ghosh	
+19000074	CATERPILLAR INC	Pousali Mukherjee	Sunandita	
+19000096	CATERPILLAR REMAN	Pousali Mukherjee	Sunandita	
+19000096	CATERPILLAR REMAN	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000124	CATERPILLAR TRACTOR	Pousali Mukherjee	Sunandita	
+19000378	CATERPILLAR INC	Pousali Mukherjee	Sunandita	
+19000380	CATERPILLAR INC	Pousali Mukherjee	Sunandita	
+19000381	CATERPILLAR INC	Pousali Mukherjee	Sunandita	
+19000382	CATERPILLAR INC	Pousali Mukherjee	Sunandita	
+19000382	CATERPILLAR INC	Pousali Mukherjee	Sunandita	
+19000529	CAT REMAN DRIVETRAIN  H05	Pousali Mukherjee	Sunandita	
+19000686	CATERPILLAR ENGINE SYSTEM	Pousali Mukherjee	Sunandita	
+19001576	CATERPILLAR INC	Pousali Mukherjee	Sunandita	
+19001576	CATERPILLAR INC	Pousali Mukherjee	Sunandita	
+19001576	CATERPILLAR INC	Pousali Mukherjee	Sunandita	
+19001704	CATERPILLAR REMANUFACTURI	Pousali Mukherjee	Sunandita	
+19001704	CATERPILLAR REMANUFACTURI	Pousali Mukherjee	Sunandita	
+19001768	CATERPILLAR SHREWSBURY LTD	Pousali Mukherjee	Sunandita	
+19001794	CATERPILLAR INDIA PVT LTD	Pousali Mukherjee	Sunandita	
+19001794	CATERPILLAR INDIA PVT LTD	Pousali Mukherjee	Sunandita	
+19001794	CATERPILLAR INDIA PVT LTD	Pousali Mukherjee	Sunandita	
+19001794	CATERPILLAR INDIA PVT LTD	Pousali Mukherjee	Sunandita	
+19001794	CATERPILLAR INDIA PVT LTD	Pousali Mukherjee	Sunandita	
+19001797	CATERPILLAR INDIA PRIVATE	Pousali Mukherjee	Sunandita	
+19001797	CATERPILLAR INDIA PRIVATE	Pousali Mukherjee	Sunandita	
+19001801	PERKINS SHARED SERVICES	Pousali Mukherjee	Sunandita	
+19001801	PERKINS SHARED SERVICES	Pousali Mukherjee	Sunandita	
+19001801	PERKINS SHARED SERVICES	Pousali Mukherjee	Sunandita	
+19001992	CATERPILLAR TIANJIN LTD	Pousali Mukherjee	Sunandita	
+19001992	CATERPILLAR TIANJIN LTD	Pousali Mukherjee	Sunandita	
+19000040	HYSTER YALE MATERIALS HANDLING INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000057	HYSTER YALE MATERIALS HANDLING INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000097	HYSTER YALE MATERIALS HANDLING INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000107	HYSTER YALE MATERIALS HANDLING INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000148	HYSTER YALE MATERIALS HANDLING INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000255	GENERAL ENGINE PRODUCTS I	Subhadip Mukherjee	Subhadip Mukherjee	
+19000255	GENERAL ENGINE PRODUCTS I	Subhadip Mukherjee	Subhadip Mukherjee	
+19000255	GENERAL ENGINE PRODUCTS I	Subhadip Mukherjee	Subhadip Mukherjee	
+19000255	GENERAL ENGINE PRODUCTS I	Subhadip Mukherjee	Subhadip Mukherjee	
+19000118	EATON CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19000133	EATON CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19000133	EATON CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19001902	EATON AUTOMOTIVE COMPONEN	Subhadip Mukherjee	Subhadip Mukherjee	
+19001902	EATON AUTOMOTIVE COMPONEN	Subhadip Mukherjee	Subhadip Mukherjee	
+19000137	WABASH NATIONAL	Ankit Sharma	Ankit Sharma	
+19000144	B LINE FILTER & SUPPLY	Loveleen Komal	Loveleen Komal	
+19000117	AGCO PARTS DIVISION	Tuhin Ghosh	Tuhin Ghosh	
+19000925	CARRIER CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19000131	SPINIC MANUFACTURING	Sayantani Biswas	Saloni	
+19000181	HASTECH INC	Sayantani Biswas	Saloni	
+19000184	COMTECH MANUFACTURING	Sayantani Biswas	Saloni	
+19000184	COMTECH MANUFACTURING	Sayantani Biswas	Saloni	
+19000191	VEHCOM MANUFACTURING	Sayantani Biswas	Saloni	
+19000206	LPP MANUFACTURING	Sayantani Biswas	Saloni	
+19000206	LPP MANUFACTURING	Sayantani Biswas	Saloni	
+19000206	LPP MANUFACTURING	Sayantani Biswas	Saloni	
+19000341	ESTON MANUFACTURING	Sayantani Biswas	Saloni	
+19000831	POWERCOR MANUFACTURING	Sayantani Biswas	Saloni	
+19000831	POWERCOR MANUFACTURING	Sayantani Biswas	Saloni	
+19000832	LINAMAR DRIVELINE SYSTEMS	Sayantani Biswas	Saloni	
+19001684	LINAMAR AUTOMOTIVE SYSTEM	Sayantani Biswas	Saloni	
+19000160	NEWSTREAM ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19000160	NEWSTREAM ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19000160	NEWSTREAM ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19000160	NEWSTREAM ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19000160	NEWSTREAM ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19000160	NEWSTREAM ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19000160	NEWSTREAM ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19000162	TOYOTA MOTOR MFG USA	Moumita Dey	Moumita Dey	
+19000199	TOYOTA MOTOR MFG USA INC	Moumita Dey	Moumita Dey	
+19000199	TOYOTA MOTOR MFG USA INC	Moumita Dey	Moumita Dey	
+19000166	ENGINEERED MACHINED	Moumita Dey	Moumita Dey	
+19000189	HOLLINGSWORTH LOGISTICS	Ashique Ahmed	Ashique Ahmed	
+19000189	HOLLINGSWORTH LOGISTICS	Ashique Ahmed	Ashique Ahmed	
+19000189	HOLLINGSWORTH LOGISTICS	Ashique Ahmed	Ashique Ahmed	
+19000189	HOLLINGSWORTH LOGISTICS	Ashique Ahmed	Ashique Ahmed	
+19000189	HOLLINGSWORTH LOGISTICS	Ashique Ahmed	Ashique Ahmed	
+19000193	TRANSFORM AUTOMOTIVE	Ashique Ahmed	Ashique Ahmed	
+19000194	AMERICAN AXLE & MFG	Ashique Ahmed	Ashique Ahmed	
+19000194	AMERICAN AXLE & MFG	Ashique Ahmed	Ashique Ahmed	
+19000640	AMERICAN AXLE	Ashique Ahmed	Ashique Ahmed	
+19000640	AMERICAN AXLE	Ashique Ahmed	Ashique Ahmed	
+19000640	AMERICAN AXLE	Ashique Ahmed	Ashique Ahmed	
+19000640	AMERICAN AXLE	Ashique Ahmed	Ashique Ahmed	
+19000641	AMERICAN AXLE	Ashique Ahmed	Ashique Ahmed	
+19001675	AMERICAN AXLE DO BRAZIL	Ashique Ahmed	Ashique Ahmed	
+19001858	MPG MEXICO S de RL de CV	Ashique Ahmed	Ashique Ahmed	
+19001875	AMERICAN AXLE & MFG	Ashique Ahmed	Ashique Ahmed	
+19001875	AMERICAN AXLE & MFG	Ashique Ahmed	Ashique Ahmed	
+19000195	CATERPILLAR REMAN	Pousali Mukherjee	Sunandita	
+19000197	WORLD CLASS INDUSTRIES IN	Tuhin Ghosh	Tuhin Ghosh	
+19000197	WORLD CLASS INDUSTRIES IN	Tuhin Ghosh	Tuhin Ghosh	
+19000198	KEMP MFG	Tuhin Ghosh	Tuhin Ghosh	
+19000201	EXCEL MANUFACTURING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000213	GENERAC CORPORATION	Moumita Dey	Moumita Dey	
+19000216	ESCO INDUSTRIES INC	Tuhin Ghosh	Tuhin Ghosh	
+19000220	GROUP O INC	Moumita Dey	Moumita Dey	
+19000221	SRC AUTOMOTIVE DIVISION	Moumita Dey	Moumita Dey	
+19000221	SRC AUTOMOTIVE DIVISION	Moumita Dey	Moumita Dey	
+19000221	SRC AUTOMOTIVE DIVISION	Moumita Dey	Moumita Dey	
+19000222	INTERNATIONAL INDUSTRIA AUTOMOTIVA	Tuhin Ghosh	Tuhin Ghosh	
+19000244	MAHOMED SALES & WAREHOUSI	Moumita Dey	Moumita Dey	
+19000244	MAHOMED SALES & WAREHOUSI	Moumita Dey	Moumita Dey	
+19000244	MAHOMED SALES & WAREHOUSI	Moumita Dey	Moumita Dey	
+19000244	MAHOMED SALES & WAREHOUSI	Moumita Dey	Moumita Dey	
+19000249	ELRINGKLINGER CANADA INC.	Subhadip Mukherjee	Subhadip Mukherjee	
+19000253	LOGISTICS PROCUREMENT &	Tuhin Ghosh	Tuhin Ghosh	
+19000255	GENERAL ENGINE PRODUCTS I	Subhadip Mukherjee	Subhadip Mukherjee	
+19000257	PHB MACHINING INC	Tuhin Ghosh	Tuhin Ghosh	
+19000272	WEILER INC	Tuhin Ghosh	Tuhin Ghosh	
+19000275	SAIC	Ankit Sharma	Ankit Sharma	
+19000276	BRP INC  BOMBARDIER	Subhadip Mukherjee	Subhadip Mukherjee	
+19000278	MANCOR PA INC	Ashique Ahmed	Ashique Ahmed	
+19000279	CHAMPION AEROSPACE	Moumita Dey	Moumita Dey	
+19000300	INGERSOLL MACHINE TOOL	Moumita Dey	Moumita Dey	
+19000305	CTB INC	Tuhin Ghosh	Tuhin Ghosh	
+19000316	MANAC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000322	HYPRO L L C	Ashique Ahmed	Ashique Ahmed	
+19000325	ENGINEERED SEAL PRODUCTS	Subhadip Mukherjee	Subhadip Mukherjee	
+19000325	ENGINEERED SEAL PRODUCTS	Subhadip Mukherjee	Subhadip Mukherjee	
+19000325	ENGINEERED SEAL PRODUCTS	Subhadip Mukherjee	Subhadip Mukherjee	
+19000326	SEAL AFTERMARKET PRODUCTS	Moumita Dey	Moumita Dey	
+19000330	NATIONAL TRANSMISSION PRODUCTS LLC	Ashique Ahmed	Ashique Ahmed	
+19000334	STELLAR GROUP	Ankit Sharma	Ankit Sharma	
+19000340	DYNAMIC MANUFACTURING CO	Tuhin Ghosh	Tuhin Ghosh	
+19000340	DYNAMIC MANUFACTURING CO	Tuhin Ghosh	Tuhin Ghosh	
+19000340	DYNAMIC MANUFACTURING CO	Tuhin Ghosh	Tuhin Ghosh	
+19000352	MERITOR INDUSTRIAL PRODUCTS	Ankit Sharma	Ankit Sharma	
+19000359	CLEVELAND CLIFFS	Tuhin Ghosh	Tuhin Ghosh	
+19000366	MSM TESMA	Loveleen Komal	Loveleen Komal	
+19000369	SKYWAY PRECISION INC	Tuhin Ghosh	Tuhin Ghosh	
+19000371	ACTON TECHNOLOGIES	Ashique Ahmed	Ashique Ahmed	
+19000376	CUMMINS INC	Pousali Mukherjee	Sunandita	
+19000401	MECHANICAL DEVICES COMPAN	Tuhin Ghosh	Tuhin Ghosh	
+19000404	AURORA PARTS & ACCESSORIE	Moumita Dey	Moumita Dey	
+19000411	HDT VEHICLE COMPONENT	Tuhin Ghosh	Tuhin Ghosh	
+19000417	KEM KREST	Tuhin Ghosh	Tuhin Ghosh	
+19000417	KEM KREST	Tuhin Ghosh	Tuhin Ghosh	
+19000417	KEM KREST	Tuhin Ghosh	Tuhin Ghosh	
+19000422	AEROSTAR MANUFACTURING	Tuhin Ghosh	Tuhin Ghosh	
+19000422	AEROSTAR MANUFACTURING	Tuhin Ghosh	Tuhin Ghosh	
+19000426	FEDERAL MOGUL TP LINERS INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000438	PASLODE CORP	Tuhin Ghosh	Tuhin Ghosh	
+19000447	WHIPPLE IND INC	Tuhin Ghosh	Tuhin Ghosh	
+19000452	JNB MACHINING COMPANY	Tuhin Ghosh	Tuhin Ghosh	
+19000457	T & T AUTOMATION CONTROLS	Tuhin Ghosh	Tuhin Ghosh	
+19000464	HYUNDAI TRANSLEAD	Ashique Ahmed	Ashique Ahmed	
+19000480	DANA COMMERCIAL VEHICLE P	Loveleen Komal	Loveleen Komal	
+19000480	DANA COMMERCIAL VEHICLE P	Loveleen Komal	Loveleen Komal	
+19000482	DANA SEALING MANUFACTURIN	Loveleen Komal	Loveleen Komal	
+19000483	DANA LIGHT AXLE MFG.	Loveleen Komal	Loveleen Komal	
+19000484	DANA COMMERCIAL VEHICLE M	Loveleen Komal	Loveleen Komal	
+19000485	DANA OFF HIGHWAY PRODUCTS	Loveleen Komal	Loveleen Komal	
+19000486	DANA HOLDING CORPORATION	Loveleen Komal	Loveleen Komal	
+19000488	DANA AUTOMOTIVE SYS GROUP	Loveleen Komal	Loveleen Komal	
+19000495	DY PISTON USA INC	Ashique Ahmed	Ashique Ahmed	
+19000505	WATLOW ELECTRIC	Moumita Dey	Moumita Dey	
+19000514	THE PHOENIX GROUP LLC	Ashique Ahmed	Ashique Ahmed	
+19000514	THE PHOENIX GROUP LLC	Ashique Ahmed	Ashique Ahmed	
+19000514	THE PHOENIX GROUP LLC	Ashique Ahmed	Ashique Ahmed	
+19000514	THE PHOENIX GROUP LLC	Ashique Ahmed	Ashique Ahmed	
+19000515	WSI INDUSTRIES	Ankit Sharma	Ankit Sharma	
+19000532	VANGUARD NATIONAL TRAILER	Ankit Sharma	Ankit Sharma	
+19000540	DMAX LTD	Rikshit Ghosh	Sayan	
+19000540	DMAX LTD	Rikshit Ghosh	Sayan	
+19000540	DMAX LTD	Rikshit Ghosh	Sayan	
+19000540	DMAX LTD	Rikshit Ghosh	Sayan	
+19000541	WATSON & CHALIN MFG	Ankit Sharma	Ankit Sharma	
+19000550	PRECISION RESOURCE CANADA	Ashique Ahmed	Ashique Ahmed	
+19000552	ALLISON TRANSMISSION INC	Tuhin Ghosh	Tuhin Ghosh	
+19000552	ALLISON TRANSMISSION INC	Tuhin Ghosh	Tuhin Ghosh	
+19000553	NICHIRIN COUPLER TEC USA	Tuhin Ghosh	Tuhin Ghosh	
+19000554	COUPLED PRODUCTS LLC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000555	APROTECH POWERTRAIN LLC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000558	PHILLIPS COMPANY INC THE	Tuhin Ghosh	Tuhin Ghosh	
+19000565	INVESTMENT GROUP INC *THE	Subhadip Mukherjee	Subhadip Mukherjee	
+19000582	SKILLED MANUFACTURING INC	Ashique Ahmed	Ashique Ahmed	
+19000584	MAGNA POWERTRAIN	Loveleen Komal	Loveleen Komal	
+19001589	MPT MUNCIE EAST	Loveleen Komal	Loveleen Komal	
+19001860	MAGNA POWERTRAIN DE MEXIC	Loveleen Komal	Loveleen Komal	
+19000589	PIERCE MANUFACTURING	Ankit Sharma	Ankit Sharma	
+19000595	MPI INTERNATIONAL LLC	Ankit Sharma	Ankit Sharma	
+19000616	ACCURCAST INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000619	FCA US	Rima Paul	Rima Paul	
+19000619	FCA US	Rima Paul	Rima Paul	
+19000620	FCA US	Rima Paul	Rima Paul	
+19000620	FCA US	Rima Paul	Rima Paul	
+19000620	FCA US	Rima Paul	Rima Paul	
+19000620	FCA US	Rima Paul	Rima Paul	
+19000620	FCA US	Rima Paul	Rima Paul	
+19000623	FCA US	Rima Paul	Rima Paul	
+19000623	FCA US	Rima Paul	Rima Paul	
+19000623	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000625	FCA US	Rima Paul	Rima Paul	
+19000626	FCA US	Rima Paul	Rima Paul	
+19000626	FCA US	Rima Paul	Rima Paul	
+19000626	FCA US	Rima Paul	Rima Paul	
+19000626	FCA US	Rima Paul	Rima Paul	
+19000626	FCA US	Rima Paul	Rima Paul	
+19000626	FCA US	Rima Paul	Rima Paul	
+19000627	FCA US	Rima Paul	Rima Paul	
+19000627	FCA US	Rima Paul	Rima Paul	
+19000627	FCA US	Rima Paul	Rima Paul	
+19000628	FCA US	Rima Paul	Rima Paul	
+19000628	FCA US	Rima Paul	Rima Paul	
+19000629	FCA US	Rima Paul	Rima Paul	
+19000639	AAM NORTH AMERICA INC	Moumita Dey	Moumita Dey	
+19000639	AAM NORTH AMERICA INC	Moumita Dey	Moumita Dey	
+19000073	GM DE MEXICO	Rikshit Ghosh	Sayan	
+19000073	GM DE MEXICO	Rikshit Ghosh	Sayan	
+19000073	GM DE MEXICO	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000643	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19000644	GM CCA	Rikshit Ghosh	Sayan	
+19000644	GM CCA	Rikshit Ghosh	Sayan	
+19000644	GM CCA	Rikshit Ghosh	Sayan	
+19000644	GM CCA	Rikshit Ghosh	Sayan	
+19000646	GMPT BALTIMORE	Rikshit Ghosh	Sayan	
+19000649	GENERAL MOTORS	Rikshit Ghosh	Sayan	
+19000650	GENERAL MOTORS	Rikshit Ghosh	Sayan	
+19000650	GENERAL MOTORS	Rikshit Ghosh	Sayan	
+19000650	GENERAL MOTORS	Rikshit Ghosh	Sayan	
+19000652	GENERAL MOTORS	Rikshit Ghosh	Sayan	
+19000652	GENERAL MOTORS	Rikshit Ghosh	Sayan	
+19000652	GENERAL MOTORS	Rikshit Ghosh	Sayan	
+19000653	GENERAL MOTORS	Rikshit Ghosh	Sayan	
+19000655	GENERAL MOTORS CORPORATIO	Rikshit Ghosh	Sayan	
+19000657	GENERAL MOTORS CORPORATIO	Rikshit Ghosh	Sayan	
+19001821	GM KOREA COMPANY	Rikshit Ghosh	Sayan	
+19001821	GM KOREA COMPANY	Rikshit Ghosh	Sayan	
+19001821	GM KOREA COMPANY	Rikshit Ghosh	Sayan	
+19001821	GM KOREA COMPANY	Rikshit Ghosh	Sayan	
+19001821	GM KOREA COMPANY	Rikshit Ghosh	Sayan	
+19000658	MAGNA POWERTRAIN PULLMATI	Loveleen Komal	Loveleen Komal	
+19001095	COOPER STANDARD AUTOMOTIV	Subhadip Mukherjee	Subhadip Mukherjee	
+19000683	POWER SOLUTION	Ashique Ahmed	Ashique Ahmed	
+19000683	POWER SOLUTION	Ashique Ahmed	Ashique Ahmed	
+19000684	JBE INCORPORATED	Moumita Dey	Moumita Dey	
+19000684	JBE INCORPORATED	Moumita Dey	Moumita Dey	
+19000697	HANON SYSTEMS EFP CANADA LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19000709	RYAN INDUSTRIES	Tuhin Ghosh	Tuhin Ghosh	
+19000710	PUREM NOVI INC	Tuhin Ghosh	Tuhin Ghosh	
+19000400	NEMAK USA INC	Moumita Dey	Moumita Dey	
+19000813	CONSOLIDATED METCO	Subhadip Mukherjee	Subhadip Mukherjee	
+19000808	BOLEY TOOL & MACHINE WORK	Subhadip Mukherjee	Subhadip Mukherjee	
+19000820	ILJIN USA CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19000859	FACULTATIEVE TECHNOLOGIES	Subhadip Mukherjee	Subhadip Mukherjee	
+19000861	HARLEY DAVIDSON MOTOR CO	Ankit Sharma	Ankit Sharma	
+19000861	HARLEY DAVIDSON MOTOR CO	Ankit Sharma	Ankit Sharma	
+19000862	HARLEY DAVIDSON MOTOR CO	Ankit Sharma	Ankit Sharma	
+19000862	HARLEY DAVIDSON MOTOR CO	Ankit Sharma	Ankit Sharma	
+19001235	HARLEY DAVIDSON INC	Ankit Sharma	Ankit Sharma	
+19000048	PRECISION INTERNATIONAL	Ashique Ahmed	Ashique Ahmed	
+19000864	PRECISION INTERNATIONAL	Ashique Ahmed	Ashique Ahmed	
+19000869	JACOBS VEHICLE EQUIPMENT	Tuhin Ghosh	Tuhin Ghosh	
+19000877	INNIO WAUKESHA GAS ENGINES INC	Moumita Dey	Moumita Dey	
+19000877	INNIO WAUKESHA GAS ENGINES INC	Moumita Dey	Moumita Dey	
+19000884	KAWASAKI MOTOR MANUFACTURING	Subhadip Mukherjee	Subhadip Mukherjee	
+19000884	KAWASAKI MOTOR MANUFACTURING	Subhadip Mukherjee	Subhadip Mukherjee	
+19000492	MAHLE AFTERMARKET INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000700	NISSAN NORTH AMERICA	Rima Paul	Rima Paul	
+19000700	NISSAN NORTH AMERICA	Rima Paul	Rima Paul	
+19000700	NISSAN NORTH AMERICA	Rima Paul	Rima Paul	
+19000886	NISSAN MOTOR	Rima Paul	Rima Paul	
+19000899	ENGINE SERVICE & SUPPLY	Subhadip Mukherjee	Subhadip Mukherjee	
+19000908	WAUKESHA PEARCE IND INC	Moumita Dey	Moumita Dey	
+19000909	DOWNINS   EAST TEXAS INC	Moumita Dey	Moumita Dey	
+19000910	GLOBAL COMPRESSION SERVICES	Loveleen Komal	Loveleen Komal	
+19000912	E S GALLAGHER SALES LIMI	Subhadip Mukherjee	Subhadip Mukherjee	
+19000915	FULTON BOILER WORKS	Tuhin Ghosh	Tuhin Ghosh	
+19000916	MAXON CORPORATION	Tuhin Ghosh	Tuhin Ghosh	
+19000918	FIVES NORTH AMERICAN	Tuhin Ghosh	Tuhin Ghosh	
+19000920	CROWN ENGINEERING CORPORA	Tuhin Ghosh	Tuhin Ghosh	
+19000921	AMETEK AUTOMATION & PROCE	Tuhin Ghosh	Tuhin Ghosh	
+19000922	BLOOM ENGINEERING CO IN	Tuhin Ghosh	Tuhin Ghosh	
+19000924	JOHN ZINK COMPANY	Tuhin Ghosh	Tuhin Ghosh	
+19000926	CHICAGO DRYER	Tuhin Ghosh	Tuhin Ghosh	
+19000927	CLEAVER BROOKS	Moumita Dey	Moumita Dey	
+19000929	N W L TRANSFORMERS	Moumita Dey	Moumita Dey	
+19000932	BG SERVICE CO INC *THE	Tuhin Ghosh	Tuhin Ghosh	
+19000935	MARSHALL W NELSON ASSOC	Tuhin Ghosh	Tuhin Ghosh	
+19000938	STROMQUIST & CO INC	Tuhin Ghosh	Tuhin Ghosh	
+19000945	R J MANN & ASSOCIATES	Ankit Sharma	Ankit Sharma	
+19000951	SELLERS MANUFACTURING	Moumita Dey	Moumita Dey	
+19000953	DOUGLAS MACHINES	Moumita Dey	Moumita Dey	
+19000958	FIREYE INC	Tuhin Ghosh	Tuhin Ghosh	
+19000965	ABB POWER T & D CO INC	Loveleen Komal	Loveleen Komal	
+19000965	ABB POWER T & D CO INC	Loveleen Komal	Loveleen Komal	
+19000966	TURCK INC	Tuhin Ghosh	Tuhin Ghosh	
+19000971	HARTZELL AIR MOVEMENT	Tuhin Ghosh	Tuhin Ghosh	
+19000980	AFC HOLCROFT	Tuhin Ghosh	Tuhin Ghosh	
+19000986	SCHULTZ INSTALLATION & SE	Tuhin Ghosh	Tuhin Ghosh	
+19000998	Spartan Controls Ltd	Loveleen Komal	Loveleen Komal	
+19001046	ROLLS-ROYCE SOLUTIONS AMERICA INC	Loveleen Komal	Loveleen Komal	
+19001046	ROLLS-ROYCE SOLUTIONS AMERICA INC	Loveleen Komal	Loveleen Komal	
+19001046	ROLLS-ROYCE SOLUTIONS AMERICA INC	Loveleen Komal	Loveleen Komal	
+19001046	ROLLS-ROYCE SOLUTIONS AMERICA INC	Loveleen Komal	Loveleen Komal	
+19001046	ROLLS-ROYCE SOLUTIONS AMERICA INC	Loveleen Komal	Loveleen Komal	
+19001046	ROLLS-ROYCE SOLUTIONS AMERICA INC	Loveleen Komal	Loveleen Komal	
+19001049	GSI	Tuhin Ghosh	Tuhin Ghosh	
+19001050	CAMBRIDGE ENGINEERING	Moumita Dey	Moumita Dey	
+19001067	TE CONNECTIVITY	Ankit Sharma	Ankit Sharma	
+19000108	PARKER HANNIFIN	Ashique Ahmed	Ashique Ahmed	
+19001198	WORLD CLASS INDUSTRIES INC	Tuhin Ghosh	Tuhin Ghosh	
+19001014	WACKER NEUSON CORP	Tuhin Ghosh	Tuhin Ghosh	
+19001236	SKF USA INC	Ankit Sharma	Ankit Sharma	
+19001236	SKF USA INC	Ankit Sharma	Ankit Sharma	
+19001806	SKF INDUSTRIE SPA	Ankit Sharma	Ankit Sharma	
+19001238	DEXTER AXLE	Ashique Ahmed	Ashique Ahmed	
+19001239	HENDRICKSON TRAILER	Subhadip Mukherjee	Subhadip Mukherjee	
+19001698	HENDRICKSON CHINA VEHICLE	Subhadip Mukherjee	Subhadip Mukherjee	
+19001248	POWERTRAIN ROCKFORD INC	Ankit Sharma	Ankit Sharma	
+19001254	S & S CYCLE INC	Ankit Sharma	Ankit Sharma	
+19001256	MOODYS ENGINE SERVICE	Ankit Sharma	Ankit Sharma	
+19001388	SCHAEFFLER GROUP USA INC	Ankit Sharma	Ankit Sharma	
+19001490	GEISLER COMPANY	Subhadip Mukherjee	Subhadip Mukherjee	
+19001497	KS KOLBENSCHMIDT US INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19001558	UTILITY TRAILER MANUFACTURING	Ankit Sharma	Ankit Sharma	
+19001673	MAXON INTERNATIONAL BVBA	Tuhin Ghosh	Tuhin Ghosh	
+19001567	POLARIS INDUSTRIES INC	Ankit Sharma	Ankit Sharma	
+19001579	WILSON TRAILER COMPANY	Subhadip Mukherjee	Subhadip Mukherjee	
+19000430	BENDIX COMMERCIAL VEHICLE	Ashique Ahmed	Ashique Ahmed	
+19000430	BENDIX COMMERCIAL VEHICLE	Ashique Ahmed	Ashique Ahmed	
+19001587	EPPLER COMPANY	Tuhin Ghosh	Tuhin Ghosh	
+19001669	SKF AUSTRALIA PTY LTD	Ankit Sharma	Ankit Sharma	
+19001670	GEISLINGER GMBH	Subhadip Mukherjee	Subhadip Mukherjee	
+19001672	TWIN DISC INTERNATIONAL	Subhadip Mukherjee	Subhadip Mukherjee	
+19001676	THYSSENKRUPP METALURGICA	Moumita Dey	Moumita Dey	
+19001688	BRIGGS & STRATTON (CHONGQING) ENGIN	Moumita Dey	Moumita Dey	
+19001688	BRIGGS & STRATTON (CHONGQING) ENGIN	Moumita Dey	Moumita Dey	
+19001690	CHONGQING ZHICHENG	Subhadip Mukherjee	Subhadip Mukherjee	
+19001695	GUANGDONG HONGTEO TECHNOLOGY	Subhadip Mukherjee	Subhadip Mukherjee	
+19001695	GUANGDONG HONGTEO TECHNOLOGY	Subhadip Mukherjee	Subhadip Mukherjee	
+19001695	GUANGDONG HONGTEO TECHNOLOGY	Subhadip Mukherjee	Subhadip Mukherjee	
+19001697	HUNAN OIL PUMP CO LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19001697	HUNAN OIL PUMP CO LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19001699	JINAN QINGQI KR MOTORCYCLE CO LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19001707	SAIC GENERAL MOTORS CORP LTD	Rikshit Ghosh	Sayan	
+19001715	XUZHOU MERITOR AXLE CO LT	Ankit Sharma	Ankit Sharma	
+19001716	SCHAEFFLER CO LTD	Ankit Sharma	Ankit Sharma	
+19001722	ROLLS-ROYCE SOLUTIONS GmbH	Loveleen Komal	Loveleen Komal	
+19001733	OPEL AUTOMOBILE GMBH	Rima Paul	Rima Paul	
+19001736	SCHAEFFLER KG	Subhadip Mukherjee	Subhadip Mukherjee	
+19001745	SOMECAB	Moumita Dey	Moumita Dey	
+19001753	PUNCH POWERGLIDE STRASBOURG S.A.S	Ankit Sharma	Ankit Sharma	
+19001754	SPIT SAS	Ankit Sharma	Ankit Sharma	
+19001755	PARKER HANNIFIN SWISS SAR	Ashique Ahmed	Ashique Ahmed	
+19001727	FORD MOTOR CO LTD	Sayantani Biswas	Saloni	
+19001727	FORD MOTOR CO LTD	Sayantani Biswas	Saloni	
+19001735	FORD WERKE A G	Sayantani Biswas	Saloni	
+19001735	FORD WERKE A G	Sayantani Biswas	Saloni	
+19001735	FORD WERKE A G	Sayantani Biswas	Saloni	
+19001735	FORD WERKE A G	Sayantani Biswas	Saloni	
+19001742	FORD MOTOR CO SPAIN	Sayantani Biswas	Saloni	
+19001742	FORD MOTOR CO SPAIN	Sayantani Biswas	Saloni	
+19001756	ASTON MARTIN LAGONDA LTD	Sayantani Biswas	Saloni	
+19001756	ASTON MARTIN LAGONDA LTD	Sayantani Biswas	Saloni	
+19001757	FORD MOTOR CO LTD	Sayantani Biswas	Saloni	
+19005014	FORD BRIDGEND ENGINE PLANT	Sayantani Biswas	Saloni	
+19001766	HYSTER YALE UK LIMITED	Subhadip Mukherjee	Subhadip Mukherjee	
+19001781	CATERPILLAR MARINE POWER	Pousali Mukherjee	Sunandita	
+19001790	SCHAEFFLER INDIA LIMITED	Ankit Sharma	Ankit Sharma	
+19001792	AUTOMOTIVE AXLES LIMITED	Subhadip Mukherjee	Subhadip Mukherjee	
+19001795	DYNAMATIC TECHNOLOGIES LT	Subhadip Mukherjee	Subhadip Mukherjee	
+19001804	MERITOR HVS CAMERI SPA	Ankit Sharma	Ankit Sharma	
+19001804	MERITOR HVS CAMERI SPA	Ankit Sharma	Ankit Sharma	
+19001815	MITSUBISHI CABLE INDUSTRI	Ankit Sharma	Ankit Sharma	
+19001815	MITSUBISHI CABLE INDUSTRI	Ankit Sharma	Ankit Sharma	
+19001824	HYUNDAI MOTOR COMPANY	Ashique Ahmed	Ashique Ahmed	
+19001832	NISSAN MEXICANA S A DE C	Rima Paul	Rima Paul	
+19001832	NISSAN MEXICANA S A DE C	Rima Paul	Rima Paul	
+19001849	VOLKSWAGEN DE MEXICO SA D	Rima Paul	Rima Paul	
+19001868	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19001883	MOTORES JOHN DEERE SA DE	Loveleen Komal	Loveleen Komal	
+19001883	MOTORES JOHN DEERE SA DE	Loveleen Komal	Loveleen Komal	
+19001883	MOTORES JOHN DEERE SA DE	Loveleen Komal	Loveleen Komal	
+19001883	MOTORES JOHN DEERE SA DE	Loveleen Komal	Loveleen Komal	
+19001883	MOTORES JOHN DEERE SA DE	Loveleen Komal	Loveleen Komal	
+19001883	MOTORES JOHN DEERE SA DE	Loveleen Komal	Loveleen Komal	
+19001890	HATRACO TECHNISCHE	Subhadip Mukherjee	Subhadip Mukherjee	
+19000031	MACK TRUCKS INC	Loveleen Komal	Loveleen Komal	
+19000035	MACK TRUCKS INC CN54	Loveleen Komal	Loveleen Komal	
+19000100	VOLVO ROAD MACHINERY	Loveleen Komal	Loveleen Komal	
+19000115	MACK TRUCKS INC	Loveleen Komal	Loveleen Komal	
+19000115	MACK TRUCKS INC	Loveleen Komal	Loveleen Komal	
+19000115	MACK TRUCKS INC	Loveleen Komal	Loveleen Komal	
+19000115	MACK TRUCKS INC	Loveleen Komal	Loveleen Komal	
+19000115	MACK TRUCKS INC	Loveleen Komal	Loveleen Komal	
+19000130	VOLVO NORTH AMERICA CO	Loveleen Komal	Loveleen Komal	
+19000130	VOLVO NORTH AMERICA CO	Loveleen Komal	Loveleen Komal	
+19000501	MACK TRUCKS INC CN54	Loveleen Komal	Loveleen Komal	
+19000590	VOLVO CONSTRUCTION EQUIP	Loveleen Komal	Loveleen Komal	
+19001912	VOLVO PARTS CORP	Loveleen Komal	Loveleen Komal	
+19001912	VOLVO PARTS CORP	Loveleen Komal	Loveleen Komal	
+19001915	HUSQVARNA A B	Moumita Dey	Moumita Dey	
+19000030	DAIMLER TRUCKS N AMERICA	Moumita Dey	Moumita Dey	
+19000050	DETROIT DIESEL CORP	Moumita Dey	Moumita Dey	
+19000050	DETROIT DIESEL CORP	Moumita Dey	Moumita Dey	
+19000050	DETROIT DIESEL CORP	Moumita Dey	Moumita Dey	
+19000050	DETROIT DIESEL CORP	Moumita Dey	Moumita Dey	
+19000050	DETROIT DIESEL CORP	Moumita Dey	Moumita Dey	
+19000050	DETROIT DIESEL CORP	Moumita Dey	Moumita Dey	
+19000050	DETROIT DIESEL CORP	Moumita Dey	Moumita Dey	
+19000050	DETROIT DIESEL CORP	Moumita Dey	Moumita Dey	
+19000050	DETROIT DIESEL CORP	Moumita Dey	Moumita Dey	
+19000050	DETROIT DIESEL CORP	Moumita Dey	Moumita Dey	
+19000050	DETROIT DIESEL CORP	Moumita Dey	Moumita Dey	
+19001953	DAIMLER AG	Moumita Dey	Moumita Dey	
+19001997	MERITOR HVS INDIA LIMITED	Ankit Sharma	Ankit Sharma	
+19002015	GENERAL MOTORS DO BRASIL	Rikshit Ghosh	Sayan	
+19002027	GM POWERTRAIN UZBEKISTAN	Rikshit Ghosh	Sayan	
+19002437	PACCAR OF CANADA	Ashique Ahmed	Ashique Ahmed	
+19002442	TIG DISTRIBUTING	Ankit Sharma	Ankit Sharma	
+19002442	TIG DISTRIBUTING	Ankit Sharma	Ankit Sharma	
+19002442	TIG DISTRIBUTING	Ankit Sharma	Ankit Sharma	
+19002442	TIG DISTRIBUTING	Ankit Sharma	Ankit Sharma	
+19002442	TIG DISTRIBUTING	Ankit Sharma	Ankit Sharma	
+19002442	TIG DISTRIBUTING	Ankit Sharma	Ankit Sharma	
+19002459	FCC ADAMS LLC	Subhadip Mukherjee	Subhadip Mukherjee	
+19002465	REAGAN EQUIPMENT	Ankit Sharma	Ankit Sharma	
+19002467	ADVANCED GAS ENGINE SOLUTIONS	Subhadip Mukherjee	Subhadip Mukherjee	
+19002493	CAMTAC MANUFACTURING	Tuhin Ghosh	Tuhin Ghosh	
+19002493	CAMTAC MANUFACTURING	Tuhin Ghosh	Tuhin Ghosh	
+19002498	Stackpole International	Ankit Sharma	Ankit Sharma	
+19002498	Stackpole International	Ankit Sharma	Ankit Sharma	
+19002505	BLUE OCEAN CAPITAL VENTURES	Subhadip Mukherjee	Subhadip Mukherjee	
+19002511	Pak Rite Industries	Ankit Sharma	Ankit Sharma	
+19002511	Pak Rite Industries	Ankit Sharma	Ankit Sharma	
+19002511	Pak Rite Industries	Ankit Sharma	Ankit Sharma	
+19002511	Pak Rite Industries	Ankit Sharma	Ankit Sharma	
+19002511	Pak Rite Industries	Ankit Sharma	Ankit Sharma	
+19002514	NEMAK MONTERRAY CDT	Moumita Dey	Moumita Dey	
+19002544	PROGRESS RAIL SERVICES	Ankit Sharma	Ankit Sharma	
+19002606	CUMMINS LTD	Pousali Mukherjee	Sunandita	
+19002609	CUMMINS ENGINE CO INC	Pousali Mukherjee	Sunandita	
+19002623	MOTORES JOHN DEERE	Loveleen Komal	Loveleen Komal	
+19002623	MOTORES JOHN DEERE	Loveleen Komal	Loveleen Komal	
+19002630	DEERE & COMPANY	Loveleen Komal	Loveleen Komal	
+19002630	DEERE & COMPANY	Loveleen Komal	Loveleen Komal	
+19002678	CUMMINS   INC. (SEYMOUR)	Pousali Mukherjee	Sunandita	
+19002692	ENGINEERED MACHINE PRODUCTS  INC.	Ashique Ahmed	Ashique Ahmed	
+19002697	FMC TECHNOLOGIES	Tuhin Ghosh	Tuhin Ghosh	
+19002735	John Deere GmbH & Co. KG	Loveleen Komal	Loveleen Komal	
+19002764	OLSEN ENGINEERING  L.P.	Ashique Ahmed	Ashique Ahmed	
+19002772	JOHN DEERE REMAN-SPRINGFIELD	Loveleen Komal	Loveleen Komal	
+19002778	SCHAFER GEAR WORKS ROCKFORD  LLC	Ankit Sharma	Ankit Sharma	
+19002810	FCA US LLC	Rima Paul	Rima Paul	
+19002828	RPM WHOLESALE DISTRIBUTING  INC.	Ankit Sharma	Ankit Sharma	
+19002828	RPM WHOLESALE DISTRIBUTING  INC.	Ankit Sharma	Ankit Sharma	
+19002835	VOLKSWAGEN DE MEXICO	Rima Paul	Rima Paul	
+19002835	VOLKSWAGEN DE MEXICO	Rima Paul	Rima Paul	
+19002847	DAIMLER TRUCKS NORTH AMERICA	Moumita Dey	Moumita Dey	
+19002852	SRC. AUTOMOTIVE INC.	Moumita Dey	Moumita Dey	
+19002931	Spinic Mfg Co Ltd	Tuhin Ghosh	Tuhin Ghosh	
+19002937	ATC DRIVETRAIN	Subhadip Mukherjee	Subhadip Mukherjee	
+19002937	ATC DRIVETRAIN	Subhadip Mukherjee	Subhadip Mukherjee	
+19002944	INDUSTRIAS JOHN DEERE	Loveleen Komal	Loveleen Komal	
+19002963	ROLLS-ROYCE SOLUTIONS GmbH	Loveleen Komal	Loveleen Komal	
+19002986	DANFOSS POWER SOLUTIONS II LLC	Subhadip Mukherjee	Subhadip Mukherjee	
+19003018	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19003030	WOODS EQUIPMENT COMPANY	Ashique Ahmed	Ashique Ahmed	
+19003038	BRIGHTON NC MACHINE CORPORATION	Tuhin Ghosh	Tuhin Ghosh	
+19003041	FORD MOTOR CO.	Sayantani Biswas	Saloni	
+19003058	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19003058	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19003058	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19003058	CMI GROUP HOLDINGS B.V.	Pousali Mukherjee	Sunandita	
+19003060	LINAMAR DE MEXICO SA DE CV	Sayantani Biswas	Saloni	
+19003074	NEWSTREAM  ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19003099	TRANE TECHNOLOGIES S.R.O.	Ashique Ahmed	Ashique Ahmed	
+19003118	JOHN DEERE PDC DEPT 001  GATE 001.	Loveleen Komal	Loveleen Komal	
+19003133	ESTON MFG.	Tuhin Ghosh	Tuhin Ghosh	
+19003139	THYSSENKRUPP METALURGICA DE MEXICO	Moumita Dey	Moumita Dey	
+19003150	CATERPILLAR MEXICO	Pousali Mukherjee	Sunandita	
+19003155	DYNAMIC MANUFACTURING  INC	Tuhin Ghosh	Tuhin Ghosh	
+19003161	LINAMAR PERFORMANCE CENTRE	Sayantani Biswas	Saloni	
+19003177	JOHN DEERE ENGINE WORKS PO BOX  880	Loveleen Komal	Loveleen Komal	
+19003179	JOHN DEERE DES MOINES WORKS PO BOX	Loveleen Komal	Loveleen Komal	
+19003189	JOHN  DEERE LOGISTICS SUPPORT CENTE	Loveleen Komal	Loveleen Komal	
+19003205	CATERPILLAR INC.	Pousali Mukherjee	Sunandita	
+19003207	AGCO PARTS DIVISION BATAVIA KIT ASS	Tuhin Ghosh	Tuhin Ghosh	
+19003208	AER MFG.  INC	Tuhin Ghosh	Tuhin Ghosh	
+19003208	AER MFG.  INC	Tuhin Ghosh	Tuhin Ghosh	
+19003212	CEVA Logistics/Cummnins JV kitting	Pousali Mukherjee	Sunandita	
+19003213	FCA US LLC	Rima Paul	Rima Paul	
+19003215	FORD MOTOR CO.	Sayantani Biswas	Saloni	
+19003220	GENERAL MOTORS CORP	Rikshit Ghosh	Sayan	
+19003222	CUMMINS	Pousali Mukherjee	Sunandita	
+19003224	GM CUSTOMER CARE AND AFTERSALES	Rikshit Ghosh	Sayan	
+19003226	NISSAN MEXICANA	Rima Paul	Rima Paul	
+19003226	NISSAN MEXICANA	Rima Paul	Rima Paul	
+19003230	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19003236	BENDIX COMMERCIAL VEHICLE	Ashique Ahmed	Ashique Ahmed	
+19003242	AM GENERAL CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19003248	DYNAMIC MFG	Tuhin Ghosh	Tuhin Ghosh	
+19003249	FREIGHTLINER CORP	Loveleen Komal	Loveleen Komal	
+19003251	MERCURY MARINE	Ankit Sharma	Ankit Sharma	
+19003270	ROCTEL MANUFACTURING	Tuhin Ghosh	Tuhin Ghosh	
+19003284	LUK TRANSMISSION SYSTEMS LLC	Ashique Ahmed	Ashique Ahmed	
+19003300	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19003302	R & B GRINDING CO.  INC.	Tuhin Ghosh	Tuhin Ghosh	
+19003314	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19003314	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19003317	FORD RACING TECHNOLOGY	Sayantani Biswas	Saloni	
+19003319	FCC (ADAMS)  LLC C/O FCC (INDIANA)	Subhadip Mukherjee	Subhadip Mukherjee	
+19003320	CATERPILLAR INDIA PRIVATE LIMITED P	Pousali Mukherjee	Sunandita	
+19003322	POLARIS INDUSTRIES	Ankit Sharma	Ankit Sharma	
+19003329	FUSION INC	Ashique Ahmed	Ashique Ahmed	
+19003348	NATIONAL OILWELL VARCO	Ashique Ahmed	Ashique Ahmed	
+19003349	ZF  STANKOV  S.R.O.	Ashique Ahmed	Ashique Ahmed	
+19003350	SHANGHAI DONG FENG MOTOR	Ankit Sharma	Ankit Sharma	
+19003359	TRANE TECHNOLOGIES INTERNATIONAL LI	Ashique Ahmed	Ashique Ahmed	
+19003363	Camtac Mfg	Tuhin Ghosh	Tuhin Ghosh	
+19003366	ZHEJIANG SHUANGHUAN	Ashique Ahmed	Ashique Ahmed	
+19003369	THE HI-TECH GEARS LTD	Ashique Ahmed	Ashique Ahmed	
+19003376	XPAC EXPORT PACKAGING CO.	Loveleen Komal	Loveleen Komal	
+19003386	CATERPILLAR MEXICO	Pousali Mukherjee	Sunandita	
+19003391	HOLLINGSWORTH LOGISTICS	Ashique Ahmed	Ashique Ahmed	
+19003392	SOMASCHINI SPA	Ankit Sharma	Ankit Sharma	
+19003396	GREEN INDUSTRIAL SUPPLY  INC.	Tuhin Ghosh	Tuhin Ghosh	
+19003401	CUMMINS	Pousali Mukherjee	Sunandita	
+19003404	INGERSOLL RAND(CHINA) INDUSTRIAL	Subhadip Mukherjee	Subhadip Mukherjee	
+19003407	CROWN EQUIPMENT CORPORATION	Ashique Ahmed	Ashique Ahmed	
+19003412	DANFOSS (Tianjin) Ltd.	Subhadip Mukherjee	Subhadip Mukherjee	
+19003415	LINAMAR GEAR	Sayantani Biswas	Saloni	
+19003416	AUTOCOM MANUFACTURING	Tuhin Ghosh	Tuhin Ghosh	
+19003417	BORGWARNER  INC.	Subhadip Mukherjee	Subhadip Mukherjee	
+19003418	NEMAK USA Inc.	Moumita Dey	Moumita Dey	
+19003425	ZF POWERTRAIN MODULES SALTILLO	Ashique Ahmed	Ashique Ahmed	
+19003434	VOLKSWAGEN DO BRASIL LTDA	Rima Paul	Rima Paul	
+19003437	CUMMINS BRASIL LTDA	Pousali Mukherjee	Sunandita	
+19003454	MERITOR  INC	Ankit Sharma	Ankit Sharma	
+19003456	JOHN DEERE IBERICA  S.A.	Loveleen Komal	Loveleen Komal	
+19003458	COLUMBUS MCKINNON CORP A/P	Tuhin Ghosh	Tuhin Ghosh	
+19003463	JOHN DEERE USINE DE SARAN.	Loveleen Komal	Loveleen Komal	
+19003463	JOHN DEERE USINE DE SARAN.	Loveleen Komal	Loveleen Komal	
+19003463	JOHN DEERE USINE DE SARAN.	Loveleen Komal	Loveleen Komal	
+19003465	MOTORENFABRIK HATZ GMBH	Ankit Sharma	Ankit Sharma	
+19003473	RIGHT WAY IND.CO. LTD	Ankit Sharma	Ankit Sharma	
+19003483	SCHULZ S.A	Tuhin Ghosh	Tuhin Ghosh	
+19003485	HI TECH ENGINEERING SYSTEMS	Subhadip Mukherjee	Subhadip Mukherjee	
+19003486	PACCAR PARTS	Ashique Ahmed	Ashique Ahmed	
+19003487	PACCAR PARTS DIVISION	Ashique Ahmed	Ashique Ahmed	
+19003491	GENERAL MOTORS DE  MEXICO	Rikshit Ghosh	Sayan	
+19003493	CATERPILLAR INC.	Pousali Mukherjee	Sunandita	
+19003493	CATERPILLAR INC.	Pousali Mukherjee	Sunandita	
+19003501	Pankl Engine Systems GmbH & Co KG	Ankit Sharma	Ankit Sharma	
+19003509	OSHKOSH TRUCK CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19003510	VOLVO CONSTRUCTION EQUIPMENT	Loveleen Komal	Loveleen Komal	
+19003511	VOLVO TRUCKS NORTH AMERICA  IN	Loveleen Komal	Loveleen Komal	
+19003515	GARDNER DENVER INC	Ashique Ahmed	Ashique Ahmed	
+19003517	VCST IP MEXICAN BRANCH	Ankit Sharma	Ankit Sharma	
+19003543	OSHKOSH TRUCK CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19003563	AGCO PARTS DIVISION	Tuhin Ghosh	Tuhin Ghosh	
+19003570	ARVINMERITOR AUTOMOTIVE  INC.	Ankit Sharma	Ankit Sharma	
+19003570	ARVINMERITOR AUTOMOTIVE  INC.	Ankit Sharma	Ankit Sharma	
+19003575	PRECISION INTERNATIONAL AUTOMOTIVE	Ashique Ahmed	Ashique Ahmed	
+19003595	CHRYSLER MOTORS CORP.	Rima Paul	Rima Paul	
+19003600	DANA CORPORATION	Loveleen Komal	Loveleen Komal	
+19003606	DANA HOLDING COMPANY	Loveleen Komal	Loveleen Komal	
+19003608	DANA  CORPORATION	Loveleen Komal	Loveleen Komal	
+19003614	DEXTER AXLE	Ashique Ahmed	Ashique Ahmed	
+19003623	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19003626	FREUDENBERG-NOK G.P.	Ashique Ahmed	Ashique Ahmed	
+19003652	HYSTER YALE UK LIMITED	Subhadip Mukherjee	Subhadip Mukherjee	
+19003653	HYSTER YALE MATERIALS HANDLING INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19003660	P.A.I. INDUSTRIES  INC.	Ashique Ahmed	Ashique Ahmed	
+19003677	TRANSMISIONES Y EQUIPOS MECANICOS	Ashique Ahmed	Ashique Ahmed	
+19003686	AXLETECH INTERNATIONAL	Tuhin Ghosh	Tuhin Ghosh	
+19003688	GARDNER DENVER  INC.	Ashique Ahmed	Ashique Ahmed	
+19003689	STELLAR GROUP  INC.	Ankit Sharma	Ankit Sharma	
+19003708	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19003758	INTL TRUCK & ENGINE CORP	Subhadip Mukherjee	Subhadip Mukherjee	
+19003779	HYSTER YALE MATERIALS HANDLING INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19003790	NAVISTAR INTL. TRANSP. CORP	Tuhin Ghosh	Tuhin Ghosh	
+19003801	SKF USA INC.	Ankit Sharma	Ankit Sharma	
+19003840	MACK TRUCKS INC.	Loveleen Komal	Loveleen Komal	
+19003854	HDT VEHICLE COMPONENT SALES INC.	Tuhin Ghosh	Tuhin Ghosh	
+19003895	NTN-BOWER CORP	Ankit Sharma	Ankit Sharma	
+19003915	THE TIMKEN COMPANY	Rima Paul	Rima Paul	
+19003921	TWIN DISC INCORPORATED	Ankit Sharma	Ankit Sharma	
+19003928	PROGRESS RAIL INTERNATIONAL	Ankit Sharma	Ankit Sharma	
+19003931	VIKING PUMP INC	Tuhin Ghosh	Tuhin Ghosh	
+19003934	CUMMINS POWER GENERATION	Pousali Mukherjee	Sunandita	
+19003941	WHIRLPOOL COORPORATION	Ashique Ahmed	Ashique Ahmed	
+19003949	CATERPILLAR INC	Pousali Mukherjee	Sunandita	
+19003962	CATERPILLAR INC BRAZIL DEST:DT1128	Pousali Mukherjee	Sunandita	
+19003964	TRANSTAR INDUSTRIES INC	Tuhin Ghosh	Tuhin Ghosh	
+19003978	OSHKOSH TRUCK CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19003987	INTERNATIONAL TRADE WINDS	Ashique Ahmed	Ashique Ahmed	
+19004016	MAGNA DRIVETRAIN OF AMERICA  INC. /	Loveleen Komal	Loveleen Komal	
+19004019	PARKER-SEAL AFTERMARKET PRODUCTS	Ashique Ahmed	Ashique Ahmed	
+19004029	CATERPILLAR PAVING PRODUCTS	Pousali Mukherjee	Sunandita	
+19004031	TECNOLOGIA MODIFICADA  SA DE CV	Subhadip Mukherjee	Subhadip Mukherjee	
+19004037	PARKER HANNIFIN CORPORATION	Ashique Ahmed	Ashique Ahmed	
+19004038	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19004046	GENERAL FASTENERS COMPANY	Ashique Ahmed	Ashique Ahmed	
+19004047	ALLISON TRANSMISSION BUSINESS PROCE	Tuhin Ghosh	Tuhin Ghosh	
+19004050	ARVINMERITOR AUTOMOTIVE  INC.	Ankit Sharma	Ankit Sharma	
+19004050	ARVINMERITOR AUTOMOTIVE  INC.	Ankit Sharma	Ankit Sharma	
+19004052	FORD PARTS & SERVICE OPERATION	Sayantani Biswas	Saloni	
+19004053	INTERSTATE-MCBEE  LLC	Ashique Ahmed	Ashique Ahmed	
+19004071	SOLAR TURBINES INCORPORATED /	Tuhin Ghosh	Tuhin Ghosh	
+19004073	MCNEILUS COMPANIES	Subhadip Mukherjee	Subhadip Mukherjee	
+19004076	ROLLS-ROYCE SOLUTIONS AMERICA INC	Loveleen Komal	Loveleen Komal	
+19004078	NAVISTAR MEXICO	Tuhin Ghosh	Tuhin Ghosh	
+19004081	EATON LTDA	Subhadip Mukherjee	Subhadip Mukherjee	
+19004083	FORD MOTOR CO.	Sayantani Biswas	Saloni	
+19004091	CATERPILLAR (CHINA) MACHINERY	Pousali Mukherjee	Sunandita	
+19004098	BORG WARNER	Subhadip Mukherjee	Subhadip Mukherjee	
+19004109	CURRIE ENTERPRISES	Tuhin Ghosh	Tuhin Ghosh	
+19004116	DETROIT DIESEL CORPORATION	Moumita Dey	Moumita Dey	
+19004124	GM SERVICE PARTS OPERATION	Rikshit Ghosh	Sayan	
+19004125	CATERPILLAR INC	Pousali Mukherjee	Sunandita	
+19004134	CATERPILLAR REMANUFACTURING	Pousali Mukherjee	Sunandita	
+19004136	ARVINMERITOR  XMAL	Ankit Sharma	Ankit Sharma	
+19004136	ARVINMERITOR  XMAL	Ankit Sharma	Ankit Sharma	
+19004139	TELAMON CORPORATION	Ashique Ahmed	Ashique Ahmed	
+19004142	GREEN INDUSTRIAL SUPPLY  INC	Tuhin Ghosh	Tuhin Ghosh	
+19004143	LINAMAR AUTOMOTIVE SYSTEMS	Sayantani Biswas	Saloni	
+19004151	PIERCE MANUFACTURING INC	Ankit Sharma	Ankit Sharma	
+19004158	DEXTER AXLE	Ashique Ahmed	Ashique Ahmed	
+19004162	DANA LIGHT AXLE MANUFACTURING	Loveleen Komal	Loveleen Komal	
+19004163	DANA GLOBAL PRODUCTS	Loveleen Komal	Loveleen Komal	
+19004166	ESP INTERNATIONAL	Tuhin Ghosh	Tuhin Ghosh	
+19004168	CNH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19004173	PACCAR PARTS DIVISION	Ashique Ahmed	Ashique Ahmed	
+19004174	FCA US LLC	Rima Paul	Rima Paul	
+19004178	DEXTER AXLE	Ashique Ahmed	Ashique Ahmed	
+19004191	NISSAN MEXICANA	Rima Paul	Rima Paul	
+19004244	CATERPILLAR INC. MOSSVILLE	Pousali Mukherjee	Sunandita	
+19004274	GM FLINT PC	Rikshit Ghosh	Sayan	
+19004295	FORD FIELD ACCOUNTING	Sayantani Biswas	Saloni	
+19004308	AER MFG.  INC	Tuhin Ghosh	Tuhin Ghosh	
+19004325	NISSAN MEXICANA	Rima Paul	Rima Paul	
+19004326	BMW AG	Tuhin Ghosh	Tuhin Ghosh	
+19004331	TWIN DISC INTERNATIONAL  SA	Ankit Sharma	Ankit Sharma	
+19004337	FORD MOTOR  COMPANY LTD	Sayantani Biswas	Saloni	
+19004348	EATON CORPORATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19004350	HOLLINGSWORTH LOGISTICS	Ashique Ahmed	Ashique Ahmed	
+19004355	HANS & GRACE PARTNERS CO LTD	Loveleen Komal	Loveleen Komal	
+19004370	Hollingsworth Logistics	Ashique Ahmed	Ashique Ahmed	
+19004377	BOCAR LERMA	Ashique Ahmed	Ashique Ahmed	
+19004377	BOCAR LERMA	Ashique Ahmed	Ashique Ahmed	
+19004380	FCA US LLC	Rima Paul	Rima Paul	
+19004380	FCA US LLC	Rima Paul	Rima Paul	
+19004381	FCA US LLC	Rima Paul	Rima Paul	
+19004382	STELLANTIS MEXICO	Rima Paul	Rima Paul	
+19004389	PUREM NOVI INC	Tuhin Ghosh	Tuhin Ghosh	
+19004390	FAURECIA  LLC  (DEXTER)	Ashique Ahmed	Ashique Ahmed	
+19004391	FAURECIA LLC	Ashique Ahmed	Ashique Ahmed	
+19004396	FORD MOTOR CO LTD	Sayantani Biswas	Saloni	
+19004400	FORD MOTOR COMPANY  LIMITED	Sayantani Biswas	Saloni	
+19004410	GENERAL MOTORS DE MEXICO	Rikshit Ghosh	Sayan	
+19004426	MAGNA POWERTRAIN DE MEXICO	Loveleen Komal	Loveleen Komal	
+19004428	NISSAN MEXICANA	Rima Paul	Rima Paul	
+19004451	ATC DRIVETRAIN	Subhadip Mukherjee	Subhadip Mukherjee	
+19004452	CUMMINS INC.	Pousali Mukherjee	Sunandita	
+19004456	FORD COMPONENTS SALES LLC	Sayantani Biswas	Saloni	
+19004457	FORD MOTOR COMPANY (U.S.)	Sayantani Biswas	Saloni	
+19004458	FORD MOTOR COMPANY FCSD	Sayantani Biswas	Saloni	
+19004460	GENERAL MOTORS DE MEXICO	Rikshit Ghosh	Sayan	
+19004461	GM SERVICE PARTS OPERATIONS	Rikshit Ghosh	Sayan	
+19004464	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19004467	NISSAN-SMYRNA	Rima Paul	Rima Paul	
+19004478	MELLING AUTOMOTIVE PRODUCTS	Ashique Ahmed	Ashique Ahmed	
+19004479	GUANGDONG HONGTU TECHNOLOGY	Subhadip Mukherjee	Subhadip Mukherjee	
+19004484	General Motors LLC	Rikshit Ghosh	Sayan	
+19004484	General Motors LLC	Rikshit Ghosh	Sayan	
+19004491	MERCEDES BENZ U.S. INTERNATIONAL  I	Loveleen Komal	Loveleen Komal	
+19004495	CUMMINS INC	Pousali Mukherjee	Sunandita	
+19004497	NISSAN PARTS RE-DISTRIBUTION CENTER	Rima Paul	Rima Paul	
+19004501	FORD ESPANA SL	Sayantani Biswas	Saloni	
+19004501	FORD ESPANA SL	Sayantani Biswas	Saloni	
+19004506	AER MFG.  INC	Tuhin Ghosh	Tuhin Ghosh	
+19004507	JAGUAR LAND ROVER LIMITED	Ashique Ahmed	Ashique Ahmed	
+19004522	HWASUNG ENGINEERING CO LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19004527	BLUE DIAMOND TRUCK	Subhadip Mukherjee	Subhadip Mukherjee	
+19004533	WHATEVER IT TAKES TRANSMISSION	Ankit Sharma	Ankit Sharma	
+19004539	PERKINS ENGINES CO LIMITED	Pousali Mukherjee	Sunandita	
+19004541	UD TRUCKS CORPORATION	Loveleen Komal	Loveleen Komal	
+19004555	STELLANTIS MEXICO	Rima Paul	Rima Paul	
+19004563	SANDVIK LOGISTICS	Ankit Sharma	Ankit Sharma	
+19004569	RANGER BEARINGS	Ankit Sharma	Ankit Sharma	
+19004578	BAXY ENGINEERING LIMITED	Subhadip Mukherjee	Subhadip Mukherjee	
+19004600	PGI MFG LLC	Ashique Ahmed	Ashique Ahmed	
+19004606	DIVERSIFIED MACHINE INC DIP	Tuhin Ghosh	Tuhin Ghosh	
+19004609	TSM CORPORATION	Moumita Dey	Moumita Dey	
+19004609	TSM CORPORATION	Moumita Dey	Moumita Dey	
+19004609	TSM CORPORATION	Moumita Dey	Moumita Dey	
+19004611	TOYOTA MOTOR SALES USA INC	Moumita Dey	Moumita Dey	
+19004613	PURVIS INDUSTRIES	Tuhin Ghosh	Tuhin Ghosh	
+19004621	ANDERTON MACHINING, LLC	Subhadip Mukherjee	Subhadip Mukherjee	
+19004641	OPTIMAS OE SOLUTIONS LLC	Tuhin Ghosh	Tuhin Ghosh	
+19004641	OPTIMAS OE SOLUTIONS LLC	Tuhin Ghosh	Tuhin Ghosh	
+19004641	OPTIMAS OE SOLUTIONS LLC	Tuhin Ghosh	Tuhin Ghosh	
+19004642	BORGWARNER PDS IRAPUATO	Subhadip Mukherjee	Subhadip Mukherjee	
+19004643	SISTEMAS AUTOMOTRICES DE MEXICO	Rima Paul	Rima Paul	
+19004653	ZF DO BRASIL LTDA	Ashique Ahmed	Ashique Ahmed	
+19004667	HYUNDAI WIA MEXICO	Ashique Ahmed	Ashique Ahmed	
+19004668	ENERFLEX LTD	Loveleen Komal	Loveleen Komal	
+19004694	POWERCOR MANUFACTURING	Tuhin Ghosh	Tuhin Ghosh	
+19004696	Husqvarna Zenoah Changzhou Machiner	Moumita Dey	Moumita Dey	
+19004697	ACCURCAST INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19004698	RIDEWELL SUSPENSIONS	Subhadip Mukherjee	Subhadip Mukherjee	
+19004708	CAPITAL CORE INC	Moumita Dey	Moumita Dey	
+19004710	GENERAL MOTORS INDONESIA	Rikshit Ghosh	Sayan	
+19004725	HENDRICKSON AUXILLARY AXLE SYSTEMS	Subhadip Mukherjee	Subhadip Mukherjee	
+19004727	HD CONSTRUCTION EQUIPMENT CO LTD	Ashique Ahmed	Ashique Ahmed	
+19004743	FORD OF EUROPE INS	Sayantani Biswas	Saloni	
+19004755	HENDRICKSON	Subhadip Mukherjee	Subhadip Mukherjee	
+19004771	EVERGREEN PACKAGING EQUIPMENT	Subhadip Mukherjee	Subhadip Mukherjee	
+19004773	DR MOBILITY	Subhadip Mukherjee	Subhadip Mukherjee	
+19004775	KEM KREST	Tuhin Ghosh	Tuhin Ghosh	
+19004792	RENAULT TRUCKS	Loveleen Komal	Loveleen Komal	
+19004798	FCSD EUROPE	Sayantani Biswas	Saloni	
+19004820	CP CARRILLO INC	Tuhin Ghosh	Tuhin Ghosh	
+19004821	MERRIT TRAILERS	Ankit Sharma	Ankit Sharma	
+19004822	CATERPILLAR INC	Pousali Mukherjee	Sunandita	
+19004824	HII MISSION TECHNOLOGIES	Subhadip Mukherjee	Subhadip Mukherjee	
+19004825	MERIDIAN LIGHTWEIGHT TECHNOLOGI	Ankit Sharma	Ankit Sharma	
+19004829	HANJOO METAL CO LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19004838	INDUSTRIAL HORSEPOWER	Tuhin Ghosh	Tuhin Ghosh	
+19004840	KRAFT POWER	Tuhin Ghosh	Tuhin Ghosh	
+19004846	TRANSTAR INDUSTRIES	Tuhin Ghosh	Tuhin Ghosh	
+19004848	KEM KREST CO TELAMON	Tuhin Ghosh	Tuhin Ghosh	
+19004868	BATESVILLE TOOL & DIE INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19004949	HASTECH MANUFACTURING	Tuhin Ghosh	Tuhin Ghosh	
+19004950	CINCINNATI GEARING SYSTEMS	Tuhin Ghosh	Tuhin Ghosh	
+19004961	DANA WUXI TECHNOLOGY CO LTD	Loveleen Komal	Loveleen Komal	
+19004967	CONSOLIDATED METCO INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19004970	XIAN FC INTELLIGENCE TRANSMISSION	Pousali Mukherjee	Sunandita	
+19004972	YASUNAGA MEXICO SA DE CV	Moumita Dey	Moumita Dey	
+19004974	METALDYNE EUROPE	Ankit Sharma	Ankit Sharma	
+19004978	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19004984	FSX RECONDITIONING INC	Tuhin Ghosh	Tuhin Ghosh	
+19004988	VE COMMERCIAL VEHICLES LTD	Ankit Sharma	Ankit Sharma	
+19004989	HENDRICKSON TRUCK SUSPENSION	Subhadip Mukherjee	Subhadip Mukherjee	
+19005000	HART ACQUISITION COMPANY LLC	Tuhin Ghosh	Tuhin Ghosh	
+19005005	TECHNOCAST	Rima Paul	Rima Paul	
+19005010	MERITOR HEAVY VEHICLE SYSTEMS	Ankit Sharma	Ankit Sharma	
+19005017	DEEPAK INDUSTRIES LIMITED	Subhadip Mukherjee	Subhadip Mukherjee	
+19005020	GENERAL MOTORS COMPONENTS	Rikshit Ghosh	Sayan	
+19005027	KOHLER TRADING MEXICO	Ashique Ahmed	Ashique Ahmed	
+19005038	ELGIN INDUSTRIES INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19005041	FLORIDA ORDNANCE CORPORATION	Tuhin Ghosh	Tuhin Ghosh	
+19005044	INTERNATIONAL INDUSTRIA	Tuhin Ghosh	Tuhin Ghosh	
+19005049	MITSUBISHI HEAVY INDUSTRIES	Ankit Sharma	Ankit Sharma	
+19005050	SB INTERNATIONAL INC	Moumita Dey	Moumita Dey	
+19005053	INNIO WAUKESHA GAS ENGINES INC	Moumita Dey	Moumita Dey	
+19005066	RENAULT KOREA MOTORS LTD	Loveleen Komal	Loveleen Komal	
+19005067	STECKER MACHINE COMPANY	Ankit Sharma	Ankit Sharma	
+19005071	GUANGDONG HONGTU (NANTONG)	Subhadip Mukherjee	Subhadip Mukherjee	
+19005073	PRICOL LIMITED	Ankit Sharma	Ankit Sharma	
+19005074	GKN WHEELS AND STRUCTURES	Subhadip Mukherjee	Subhadip Mukherjee	
+19005076	GENERAL MOTORS LLC	Rikshit Ghosh	Sayan	
+19005096	FORD MOTOR CO BRASIL LTDA	Sayantani Biswas	Saloni	
+19005107	LINAMAR LINERGY	Sayantani Biswas	Saloni	
+19005112	BBI SPARTA MAIN	Tuhin Ghosh	Tuhin Ghosh	
+19005112	BBI SPARTA MAIN	Tuhin Ghosh	Tuhin Ghosh	
+19005118	NISSAN MEXICANA	Rima Paul	Rima Paul	
+19005122	GENERAL MOTORS DE ARGENTINA SRL	Rikshit Ghosh	Sayan	
+19005132	MOBIS ALABAMA LLC	Ankit Sharma	Ankit Sharma	
+19005132	MOBIS ALABAMA LLC	Ankit Sharma	Ankit Sharma	
+19005134	MAHINDRA & MAHINDRA LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19005134	MAHINDRA & MAHINDRA LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19005140	GENERAL MOTORS LLC CUSTOMER CARE	Rikshit Ghosh	Sayan	
+19005140	GENERAL MOTORS LLC CUSTOMER CARE	Rikshit Ghosh	Sayan	
+19005140	GENERAL MOTORS LLC CUSTOMER CARE	Rikshit Ghosh	Sayan	
+19005155	PT MULTI PRIMA SEJAHTERA Tbk	Subhadip Mukherjee	Subhadip Mukherjee	
+19005157	HYUNDAI WIA MEXICO S DE RL DE CV	Ashique Ahmed	Ashique Ahmed	
+19005168	INNIO WAUKESHA CANADA CORPORATION	Moumita Dey	Moumita Dey	
+19005168	INNIO WAUKESHA CANADA CORPORATION	Moumita Dey	Moumita Dey	
+19005168	INNIO WAUKESHA CANADA CORPORATION	Moumita Dey	Moumita Dey	
+19005175	GM KOREA COMPANY	Rikshit Ghosh	Sayan	
+19005183	FORD MOTOR COMPANY OF CANADA	Sayantani Biswas	Saloni	
+19005183	FORD MOTOR COMPANY OF CANADA	Sayantani Biswas	Saloni	
+19005283	Mack Trucks Inc.	Loveleen Komal	Loveleen Komal	
+19005283	Mack Trucks Inc.	Loveleen Komal	Loveleen Komal	
+19005293	GENERAL MOTORS OF CANADA	Rikshit Ghosh	Sayan	
+19005329	DEUTZ AKTIENGESELLCHAFT	Ashique Ahmed	Ashique Ahmed	
+19005589	DEUTZ SPAIN S.A.	Ashique Ahmed	Ashique Ahmed	
+19005685	AUTO TRANSTECH INC	Tuhin Ghosh	Tuhin Ghosh	
+19005703	HANON SYSTEMS EFP CANADA LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19005708	MARSHALL ENGINES	Tuhin Ghosh	Tuhin Ghosh	
+19005709	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19005709	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19005794	Ford Otosan A S	Sayantani Biswas	Saloni	
+19005815	CHONGQING JAITAI PRECISION	Subhadip Mukherjee	Subhadip Mukherjee	
+19005828	FORD MOTOR COMPANY	Sayantani Biswas	Saloni	
+19008402	PERKINS ENGINES CO LIMITED	Pousali Mukherjee	Sunandita	
+19008633	CATERPILLAR MEXICO,S.A. de C.V.	Pousali Mukherjee	Sunandita	
+19008644	SANSERA ENGINEERING PVT LTD	Ankit Sharma	Ankit Sharma	
+19008679	ERIKS SEALING AND POLYMER	Tuhin Ghosh	Tuhin Ghosh	
+19008684	NTN EUROPE	Ankit Sharma	Ankit Sharma	
+19008687	MARVAL S.P.A.	Subhadip Mukherjee	Subhadip Mukherjee	
+19008695	FORD MOTOR COMPANY - HPFLA	Sayantani Biswas	Saloni	
+19008703	PROLEC GE USA LLC	Ankit Sharma	Ankit Sharma	
+19008704	WASCO (AUSTRALIA) PTY LTD	Moumita Dey	Moumita Dey	
+19008708	VALMEC SERVICES PTY LTD	Ankit Sharma	Ankit Sharma	
+19008716	BRIGGS & STRATTON LLC	Moumita Dey	Moumita Dey	
+19008716	BRIGGS & STRATTON LLC	Moumita Dey	Moumita Dey	
+19008716	BRIGGS & STRATTON LLC	Moumita Dey	Moumita Dey	
+19008716	BRIGGS & STRATTON LLC	Moumita Dey	Moumita Dey	
+19008716	BRIGGS & STRATTON LLC	Moumita Dey	Moumita Dey	
+19008720	B & J TECH	Tuhin Ghosh	Tuhin Ghosh	
+19008721	MARELLI AUTOMOTIVE LIGHTING	Moumita Dey	Moumita Dey	
+19008978	PERKINS INDIA PRIVATE LTD	Pousali Mukherjee	Sunandita	
+19008978	PERKINS INDIA PRIVATE LTD	Pousali Mukherjee	Sunandita	
+19008978	PERKINS INDIA PRIVATE LTD	Pousali Mukherjee	Sunandita	
+19008978	PERKINS INDIA PRIVATE LTD	Pousali Mukherjee	Sunandita	
+19008978	PERKINS INDIA PRIVATE LTD	Pousali Mukherjee	Sunandita	
+19009014	COOPER MACHINERY SERVICES	Subhadip Mukherjee	Subhadip Mukherjee	
+19009025	ADVANCE DIE CAST LLC	Ashique Ahmed	Ashique Ahmed	
+19009039	VALEO KAPEC NORTH AMERICA INC	Rima Paul	Rima Paul	
+19009049	R W BECKETT CORPORATION	Loveleen Komal	Loveleen Komal	
+19009090	SULZER TURBO SERVICES NEW ORLEANS	Loveleen Komal	Loveleen Komal	
+19009091	ABOVE & BEYOND COMPRESSION INC	Loveleen Komal	Loveleen Komal	
+19009108	VGV S.R.L.	Moumita Dey	Moumita Dey	
+19009119	KSUS INTERNATIONAL LLCK	Subhadip Mukherjee	Subhadip Mukherjee	
+19009307	CIE CELAYA	Ashique Ahmed	Ashique Ahmed	
+19009314	WIPRO ENTERPRISES (P) LTD	Ashique Ahmed	Ashique Ahmed	
+19009323	GMPT OEM SALES & ENGINE DRESS	Rikshit Ghosh	Sayan	
+19009329	NEMAK MEXICO	Moumita Dey	Moumita Dey	
+19009331	GPC ASIA PACIFIC PTY LTD	Tuhin Ghosh	Tuhin Ghosh	
+19009336	HUSQVARNA DO BRASIL LTDA	Moumita Dey	Moumita Dey	
+19009340	HUSQVARNA CONSTRUCTION PRODUCTS	Moumita Dey	Moumita Dey	
+19009355	NIGNBO SPEY TECHNOLOGIES CO LTD	Ankit Sharma	Ankit Sharma	
+19009361	HUSQVARNA AB	Moumita Dey	Moumita Dey	
+19009362	WABTEC CORPORATION	Ankit Sharma	Ankit Sharma	
+19009363	TRANE TECHNOLOGIES	Ashique Ahmed	Ashique Ahmed	
+19009364	GENERAL MOTORS OVERSEAS	Rikshit Ghosh	Sayan	
+19009389	MODERN ENGINEERING SOLUTIONS	Ankit Sharma	Ankit Sharma	
+19009399	GIBSON ACCUMULATOR LLC	Tuhin Ghosh	Tuhin Ghosh	
+19009411	MEXALLOYS	Ashique Ahmed	Ashique Ahmed	
+19009425	STELLANTIS MEXICO	Rima Paul	Rima Paul	
+19009437	ALPHA PRECISION GROUP	Subhadip Mukherjee	Subhadip Mukherjee	
+19009438	GEN MAR SOLUTIONS LLC	Tuhin Ghosh	Tuhin Ghosh	
+19009442	MAGNA PT POWERTRAIN (JIANGXI) CO LT	Loveleen Komal	Loveleen Komal	
+19009443	BOCAR GROUP	Ashique Ahmed	Ashique Ahmed	
+19009462	G W LISK COMPANY	Tuhin Ghosh	Tuhin Ghosh	
+19009465	AHRESTY MEXICANA	Tuhin Ghosh	Tuhin Ghosh	
+19009473	STECKER MACHINE CO INC	Ankit Sharma	Ankit Sharma	
+19009474	VOLVO CAR USA LLC	Loveleen Komal	Loveleen Komal	
+19009495	AAM GERMANY GmbH	Moumita Dey	Moumita Dey	
+19009496	DAIMLER TRUCK NORTH AMERCIA LLC	Moumita Dey	Moumita Dey	
+19009496	DAIMLER TRUCK NORTH AMERCIA LLC	Moumita Dey	Moumita Dey	
+19009496	DAIMLER TRUCK NORTH AMERCIA LLC	Moumita Dey	Moumita Dey	
+19009496	DAIMLER TRUCK NORTH AMERCIA LLC	Moumita Dey	Moumita Dey	
+19009496	DAIMLER TRUCK NORTH AMERCIA LLC	Moumita Dey	Moumita Dey	
+19009497	FORD MOTOR CO LTD GN06A	Sayantani Biswas	Saloni	
+19009499	CATERPILLAR INDIA PRIVATE LIMITED	Pousali Mukherjee	Sunandita	
+19009499	CATERPILLAR INDIA PRIVATE LIMITED	Pousali Mukherjee	Sunandita	
+19009507	MESTEK INDIA	Ankit Sharma	Ankit Sharma	
+19009513	INNOVATIVE MACHINING LLC	Tuhin Ghosh	Tuhin Ghosh	
+19009516	INDUSTRIAL TECHNOLOGIES AND SERVICE	Tuhin Ghosh	Tuhin Ghosh	
+19009526	SUNDARAM CLAYTON LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19009536	TRANE TECHNOLOGIES LATIN AMERICA BV	Ashique Ahmed	Ashique Ahmed	
+19009541	GKN SINTER METALS LLC	Subhadip Mukherjee	Subhadip Mukherjee	
+19009552	PT SCHAEFFLER SOLUTIONS INDONESIA	Subhadip Mukherjee	Subhadip Mukherjee	
+19009553	HENDRICKSON DISTRIBUTION	Subhadip Mukherjee	Subhadip Mukherjee	
+19009555	TESLA INC	Ashique Ahmed	Ashique Ahmed	
+19009575	PERKINS ENGINES COMPANY LTD	Pousali Mukherjee	Sunandita	
+19009581	GARDNER DENVER INC	Ashique Ahmed	Ashique Ahmed	
+19009585	FLUID TRANSFER TECHNOLOGY INC	Tuhin Ghosh	Tuhin Ghosh	
+19009589	CUMMINS INC	Pousali Mukherjee	Sunandita	
+19009590	GENERAL MOTORS LLC	Rikshit Ghosh	Sayan	
+19009590	GENERAL MOTORS LLC	Rikshit Ghosh	Sayan	
+19009592	GENERAL MOTORS LLC BAY CITY	Rikshit Ghosh	Sayan	
+19009592	GENERAL MOTORS LLC BAY CITY	Rikshit Ghosh	Sayan	
+19009593	DMAX BROOKVILLE	Rikshit Ghosh	Sayan	
+19009601	FALCON MANUFACTURING LLC	Tuhin Ghosh	Tuhin Ghosh	
+19009603	GHATGE PATIL INDUSTRIES LTD.	Moumita Dey	Moumita Dey	
+19009605	HYDRABLAST TECHNOLOGIES INC	Tuhin Ghosh	Tuhin Ghosh	
+19009609	DEXTER AXLE P04	Ashique Ahmed	Ashique Ahmed	
+19009614	FEDERAL MOGUL POWERTRAIN	Somenath Saha	Somenath Saha	
+19009617	JOHN DEERE MEXICO SARL	Loveleen Komal	Loveleen Komal	
+19009621	HEMA ENDUSTRI AS	Ashique Ahmed	Ashique Ahmed	
+19009623	TEMPEST AERO GROUP	Moumita Dey	Moumita Dey	
+19009637	CUMMINS BRASIL LTDA	Pousali Mukherjee	Sunandita	
+19009638	CUMMINS LTD (DAR)	Pousali Mukherjee	Sunandita	
+19009648	CRAFTSMAN AUTOMATION LIMITED	Ashique Ahmed	Ashique Ahmed	
+19009649	RENAULT MEXICO SA DE CV	Loveleen Komal	Loveleen Komal	
+19009653	SCHAEFFLER MANUFACTURING THAILAND C	Ankit Sharma	Ankit Sharma	
+19009656	ITOCHU INTERNATIONAL INC	Ashique Ahmed	Ashique Ahmed	
+19009656	ITOCHU INTERNATIONAL INC	Ashique Ahmed	Ashique Ahmed	
+19009657	YOKOHAMA TWS NORTH AMERICA INC	Ankit Sharma	Ankit Sharma	
+19009658	ITOCHU INTERNATIONAL INC	Ashique Ahmed	Ashique Ahmed	
+19009676	PERKINS INDIA PRIVATE LIMITED	Pousali Mukherjee	Sunandita	
+19009676	PERKINS INDIA PRIVATE LIMITED	Pousali Mukherjee	Sunandita	
+19009679	UAV ENGINES LIMITED	Subhadip Mukherjee	Subhadip Mukherjee	
+19009680	PHOENIX ASSEMBLY LLC	Ashique Ahmed	Ashique Ahmed	
+19009680	PHOENIX ASSEMBLY LLC	Ashique Ahmed	Ashique Ahmed	
+19009680	PHOENIX ASSEMBLY LLC	Ashique Ahmed	Ashique Ahmed	
+19009681	JBE INC	Moumita Dey	Moumita Dey	
+19009682	FAIRFIELD MANUFACTURING COMPANY INC	Ankit Sharma	Ankit Sharma	
+19009686	CATERPILLAR INDIA PRIVATE LIMITED	Pousali Mukherjee	Sunandita	
+19009697	MERITOR INDUSTRIAL PRODUCTS LLC	Ankit Sharma	Ankit Sharma	
+19009701	PHOENIX ASSEMBLY LLC	Ashique Ahmed	Ashique Ahmed	
+19009701	PHOENIX ASSEMBLY LLC	Ashique Ahmed	Ashique Ahmed	
+19009721	ANCHOR HARVEY	Subhadip Mukherjee	Subhadip Mukherjee	
+19009723	FORD FIELD ACCOUNTING DEPARTMENT	Sayantani Biswas	Saloni	
+19009723	FORD FIELD ACCOUNTING DEPARTMENT	Sayantani Biswas	Saloni	
+19009728	CUMMINS INC	Pousali Mukherjee	Sunandita	
+19009530	PEORIA PRODUCTION SOLUTIONS	Tuhin Ghosh	Tuhin Ghosh	
+19000308	GRAYBAR ELECTRIC CO INC	Tuhin Ghosh	Tuhin Ghosh	
+19008627	DONG YANG PISTON MEXICO	Ashique Ahmed	Ashique Ahmed	
+19000636	WARREN INDUSTRIES INC	Moumita Dey	Moumita Dey	
+19005081	NECO DRYERS	Subhadip Mukherjee	Subhadip Mukherjee	
+19000511	KIRBY RISK CORPRATION	Subhadip Mukherjee	Subhadip Mukherjee	
+19000308	GRAYBAR ELECTRIC CO INC	Tuhin Ghosh	Tuhin Ghosh	
+19009515	QUALITY METAL PRODUCTS INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19001819	YURA TECH CO LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19003419	MPT MUNCIE EAST	Loveleen Komal	Loveleen Komal	
+19004828	ILJIN BEARING ART	Subhadip Mukherjee	Subhadip Mukherjee	
+19001907	PUTERA RESOURCES PTE LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19009435	GAS FUEL TECHNOLOGIES PTY LTD	Tuhin Ghosh	Tuhin Ghosh	
+19005035	CFR MANUFACTURING INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19008597	ARGOS GPS NORTH AMERICA INDY	Tuhin Ghosh	Tuhin Ghosh	
+19002024	FRED & JEAN ENGINEERING C	Subhadip Mukherjee	Subhadip Mukherjee	
+19000964	SHARON MANUFACTURING CO	Tuhin Ghosh	Tuhin Ghosh	
+19009404	IGW INDIA TECHNOLOGIES PRIVATE LIMI	Moumita Dey	Moumita Dey	
+19009725	SIAP SPA	Ankit Sharma	Ankit Sharma	
+19008621	PROVEEDORA DE SEGURIDAD INDUSTRIAL	Ashique Ahmed	Ashique Ahmed	
+19009886	HATFIELD AND COMPANY, INC.	Moumita Dey	Moumita Dey	
+19000849	COMPONENTS COMPANY INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19000913	SEASTAR SOLUTIONS	Moumita Dey	Moumita Dey	
+19000963	SHIVVERS CORP	Ankit Sharma	Ankit Sharma	
+19000969	HARTZELL ENGINE TECH	Tuhin Ghosh	Tuhin Ghosh	
+19009449	WALKER PRODUCTS INC	Loveleen Komal	Loveleen Komal	
+19009613	ALLIES INTERNATIONAL FZ LLC	Moumita Dey	Moumita Dey	
+19009672	INPRO/SEAL LLC	Moumita Dey	Moumita Dey	
+19009469	BULLFINCH	Tuhin Ghosh	Tuhin Ghosh	
+19009582	VOLVO GROUP NORTH AMERICA LLC	Loveleen Komal	Loveleen Komal	
+19000379	CATERPILLAR INC	Pousali Mukherjee	Sunandita	
+19009887	HENGST FILTRATION	Ankit Sharma	Ankit Sharma	
+19001805	GILARDONI VITTORIO SRL	Subhadip Mukherjee	Subhadip Mukherjee	
+19009831	BEKAERT HLOHOVEC, A.S.	Moumita Dey	Moumita Dey	
+19004564	SPECIALITY AUTO PARTS USA INC	Tuhin Ghosh	Tuhin Ghosh	
+19009893	INDIAN MOTORCYCLE LLC	Ankit Sharma	Ankit Sharma	
+19004530	ALABASTER SUPPLY INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19009726	VOLVO GROUP NA LLC	Loveleen Komal	Loveleen Komal	
+19001371	PROGRESS RAIL SERVICES	Ankit Sharma	Ankit Sharma	
+19004999	YEHLIN TRADING CO	Ankit Sharma	Ankit Sharma	
+19003218	CUMMINS ENGINE CO INC REC LOC 053	Pousali Mukherjee	Sunandita	
+19004148	AAM NORTH AMERICA INC	Subhadip Mukherjee	Subhadip Mukherjee	
+19009890	NSM SPECIAL PRODUCTS	Ankit Sharma	Ankit Sharma	
+19009427	SCHAEFFLER ROMANIA	Ankit Sharma	Ankit Sharma	
+19009895	KOREA R&D CO LTD	Moumita Dey	Moumita Dey	
+19001601	ENERFLEX SERVICE	Loveleen Komal	Loveleen Komal	
+19000919	MEGTEC SYSTEMS	Moumita Dey	Moumita Dey	
+19008963	CIMC REFRIGERATED TRAILER CO LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19009888	HONGTEO TECHNOLOGY CO LTD	Subhadip Mukherjee	Subhadip Mukherjee	
+19002830	ZF PASSAU GMBH / WERK 2	Subhadip Mukherjee	Subhadip Mukherjee	
+19000241	ANDERSON PACKAGING LLC	Ashique Ahmed	Ashique Ahmed	
+19001906	IAN KEMP ENTERPRISES	Subhadip Mukherjee	Subhadip Mukherjee	
+19003970	ERIKS MIDWEST	Tuhin Ghosh	Tuhin Ghosh	
+19000021	PROGRESS RAIL LOCOMOTIVE INC	Ankit Sharma	Ankit Sharma	
+19000271	SPECIALTY RESOURCES	Tuhin Ghosh	Tuhin Ghosh	
+19004746	LODE-KING INDUSTRIES	Tuhin Ghosh	Tuhin Ghosh	
+19000127	VOLVO CONSTRUCTION EQUIP	Loveleen Komal	Loveleen Komal	
+19009040	POLARIS HEAVY EQUIPMENT & SPARE	Ankit Sharma	Ankit Sharma	
+19000139	BUHLER INDUSTRIES INC	Moumita Dey	Moumita Dey	
+19000823	SCSI LLC	Ankit Sharma	Ankit Sharma	
+19002031	LUFAPAK GMBH	Subhadip Mukherjee	Subhadip Mukherjee	
+19001979	FIAT AUTO MECHANICS BRANC	Moumita Dey	Moumita Dey	
+19010297	SKF USA INC	Ankit Sharma	Ankit Sharma	
+19009337	HUSQVARNA POLAND Z.O.O.	Moumita Dey	Moumita Dey	
+19009615	PT SIGMA KREASI INSTRUMENT	Tuhin Ghosh	Tuhin Ghosh	
+9098	J&R METALSAND ALLOYS S DE R	Plant	Plant	
+23000-00	CATERPILLAR	Pousali Mukherjee	Sunandita	
+23001-00	CATERPILLAR	Pousali Mukherjee	Sunandita	
+24004-00	Daimler	Moumita Dey	Moumita Dey	
+25000-00	HYUNDAI	Ashique Ahmed	Ashique Ahmed	
+35001-00	GM	Rikshit Ghosh	Sayan	
+35009-00	GM	Rikshit Ghosh	Sayan	
+35015-00	GENERAL MOTORS POWERTRAIN	Rikshit Ghosh	Sayan	
+35016-00	GM	Rikshit Ghosh	Sayan	
+35020-00	GM	Rikshit Ghosh	Sayan	
+74001-00	VOLKSWAGEN	Rima Paul	Rima Paul	
+89122-00	Comtech	Sayantani Biswas	Saloni	
+89201-00	AER	Tuhin Ghosh	Tuhin Ghosh	
+89215-00	FORD	Sayantani Biswas	Saloni	
+89216-00	FORD	Sayantani Biswas	Saloni	
+89228-00	CATERPILLAR S.A.R.L.	Pousali Mukherjee	Sunandita	
+89220-00	FORD	Sayantani Biswas	Saloni	
+89220-00	BRIGGS & STRATTON	Moumita Dey	Moumita Dey	
+24006-00	Daimler	Moumita Dey	Moumita Dey	
+27003-00	CUMMINS	Pousali Mukherjee	Sunandita	
+89203-00	FORD	Sayantani Biswas	Saloni	
+22002-00	TECHNOCAST SA DE CV	Rima Paul	Rima Paul	
+90029-00	NAVISTAR	Tuhin Ghosh	Tuhin Ghosh	
+89106-00	ATC	Tuhin Ghosh	Tuhin Ghosh	
+25001-00	HYUNDAI	Ashique Ahmed	Ashique Ahmed	
+89202-00	FORD	Sayantani Biswas	Saloni	
+89181-00	KAWASAKI	Subhadip Mukherjee	Subhadip Mukherjee	
+89133-00	CATERPILLAR	Pousali Mukherjee	Sunandita	
+89131-00	SRC	Moumita Dey	Moumita Dey	
+89219-00	NISSAN	Rima Paul	Rima Paul	
+89221-00	MOBIS	Subhadip Mukherjee	Subhadip Mukherjee	
+25002-00	HYUNDAI	Ashique Ahmed	Ashique Ahmed	
+89132-00	CATERPILLAR	Pousali Mukherjee	Sunandita	
