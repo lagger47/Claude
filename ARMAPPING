@@ -1,0 +1,28 @@
+Unique	New Category	Data Value
+DR01	Invoice	Any
+RV01	Invoice	Any
+AB06	Deduction for AR	Any
+DB06	Deduction for AR	Any
+DB16	Overpayment	Any
+AB16	Overpayment	Any
+DG11	Credit Memo	Any
+AB14	Overpayment	Any
+DB15	Unapplied Cash	Any
+RW11	Credit Memo	Any
+DA06	Deduction for AR	Any
+RV11	Credit Memo	Any
+AB04	Deduction for AR	Any
+DB11	Credit Memo	Any
+DB14	Overpayment	Any
+DZ15	Overpayment	Any
+DZ05	Deduction for AR	Any
+DA16	Overpayment	Any
+DB04	Deduction for AR	Any
+AB01	Invoice	Any
+RV12	Overpayment	Any
+DB02	Deduction for AR	Any
+I	Invoice	Any
+M	Deduction for AR	Positive values
+M	Overpayment	Negative Values
+U	Deduction for AR	Negative
+U	Overpayment	Positive values
