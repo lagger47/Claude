@@ -1,0 +1,8 @@
+G/L	CoCd	Account	Name 1	BusA	SG	Alt Reference Number	Reference	Assignment	DocumentNo	Bill.Doc.	Block	User name	Type	PK	PayT	D/C	Clrng doc.	Reason code	AR pledg.	Transaction Code	Text	Ref. Key 1	Ref. Key 2	Reference Key 3	Ref.key (header) 1	Ref.key (header) 2	Year/month	Plnt	Pstng Date	Doc. Date	Amount in DC	Curr.	Amount in LC	Net due dt	Clearing
+
+
+
+QAD file columns which i map here are 
+Factura	LDM	T	Efectiva	Vencido	Fcha	Térms Cr	 Total Monto 	Signo	Entidad #	Cust Num	CustName	Grupo	Currency	Dias Trans	Aging	 All in USD 	 Entity Currency 
+
+here Effectiva is the Net Due date and All in USD is the amount and T is the document type there is no posting key here but in the mapping sheet according to its Doctype i have given the category so althiugh it does not have the posting key in Unique column it comes as I, U , M and for that i have mentioned the new category 
